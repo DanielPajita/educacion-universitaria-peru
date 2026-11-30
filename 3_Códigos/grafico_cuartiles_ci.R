@@ -4,7 +4,7 @@ invisible(lapply(paquetes, \(p) if (!require(p, character.only = TRUE)) install.
 invisible(lapply(paquetes, library, character.only = TRUE))
 
 # Carpetas y rutas de trabajo
-Proyect <- "D:/Daniel_Pajita/1_Proyectos/Research/Educacion superior"
+Proyect <- "D:/Daniel_Pajita/1_Proyectos/Research/Educacion/Educacion superior"
 Rimput  <- file.path(Proyect, "1_BD/2_analiticas")
 Rtable  <- file.path(Proyect, "4_Salidas/1_tablas")
 Rgraph  <- file.path(Proyect, "4_Salidas/2_graficos")
@@ -20,7 +20,7 @@ enaho <- enaho %>%
   mutate(
     r_matr = matri_pre * 100,
     cuartil_gas = as.numeric(cuartil_gas),
-    anio = as.numeric(anio),
+    aniorec = as.numeric(aniorec),
     conglome = as.numeric(conglome),
     estrato = as.numeric(estrato),
     factora07 = as.numeric(factora07)
@@ -59,7 +59,7 @@ diseno_tm <- subset(
 # Calcular media e IC 95% por anio y cuartil
 tm_cuartiles_ci <- svyby(
   ~r_matr,
-  ~anio + cuartil_gas,
+  ~aniorec + cuartil_gas,
   design = diseno_tm,
   FUN = svymean,
   vartype = c("se", "ci"),
@@ -79,13 +79,13 @@ tm_cuartiles_ci <- svyby(
       labels = c("Cuartil 1", "C2", "C3", "Cuartil 4")
     )
   ) %>%
-  arrange(cuartil_gas, anio)
+  arrange(cuartil_gas, aniorec)
 
 # Grafico de lineas con bandas de confianza
 p <- ggplot(
   tm_cuartiles_ci,
   aes(
-    x = anio,
+    x = aniorec,
     y = r_matr,
     color = cuartil_gas,
     fill = cuartil_gas,
