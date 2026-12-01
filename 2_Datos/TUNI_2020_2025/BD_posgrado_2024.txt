@@ -43219,15 +43219,15 @@ Universidad San Pedro|Privado|Femenino|41|MAESTRIA EN CIENCIAS DE LA SALUD CON M
 Universidad San Pedro|Privado|Femenino|42|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|131|Educación Superior y Tecnológica|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|43|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA Y GESTION DE LA CALIDAD|Maestría|1|Educación|191|Gestión y Calidad Educativa|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|44|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|131|Educación Superior y Tecnológica|1|Con correspondencia
-Universidad San Pedro|Privado|Femenino|45|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA E INVESTIGACION PEDAGOGICA|Maestría|1|Educación|131|Educación Superior y Tecnológica|1|Con correspondencia
-Universidad San Pedro|Privado|Femenino|47|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA E INVESTIGACION PEDAGOGICA|Maestría|1|Educación|131|Educación Superior y Tecnológica|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|45|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA E INVESTIGACION PEDAGOGICA|Maestría|1|Educación|124|Educación Superior y Tecnológica|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|47|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA E INVESTIGACION PEDAGOGICA|Maestría|1|Educación|124|Educación Superior y Tecnológica|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|47|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|131|Educación Superior y Tecnológica|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|50|MAESTRIA EN DERECHO CON MENCION EN DERECHO CIVIL EMPRESARIAL|Maestría|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|50|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|131|Educación Superior y Tecnológica|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|54|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA Y GESTION DE LA CALIDAD|Maestría|1|Educación|191|Gestión y Calidad Educativa|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|54|MAESTRIA EN GESTION PUBLICA|Maestría|4|Ciencias Administrativas y Derecho|417|Administración Pública|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|59|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA Y GESTION DE LA CALIDAD|Maestría|1|Educación|191|Gestión y Calidad Educativa|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|60|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA E INVESTIGACION PEDAGOGICA|Maestría|1|Educación|131|Educación Superior y Tecnológica|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|60|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA E INVESTIGACION PEDAGOGICA|Maestría|1|Educación|124|Educación Superior y Tecnológica|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|62|MAESTRIA EN DERECHO CON MENCION EN DERECHO PENAL Y CIENCIAS CRIMINOLOGICAS|Maestría|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|65|DOCTORADO EN DERECHO|Doctorado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|67|DOCTORADO EN EDUCACION CON MENCION EN GESTION Y CIENCIAS DE LA EDUCACION|Doctorado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
