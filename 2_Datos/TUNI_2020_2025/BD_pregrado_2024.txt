@@ -74861,19 +74861,19 @@ Universidad José Carlos Mariátegui|Privado|Femenino|22|CARRERA PROFESIONAL DE 
 Universidad José Carlos Mariátegui|Privado|Femenino|23|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|4|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|23|CARRERA PROFESIONAL DE INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|23|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|23|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|23|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|23|CARRERA PROFESIONAL DE PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|24|CARRERA PROFESIONAL DE CIENCIAS ADMINISTRATIVAS Y MARKETING ESTRATEGICO|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|24|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|5|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|24|CARRERA PROFESIONAL DE ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|24|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|24|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|24|CARRERA PROFESIONAL DE ODONTOLOGIA|Pregrado|9|Salud y bienestar|911|Odontología|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|25|CARRERA PROFESIONAL DE CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|25|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|26|CARRERA PROFESIONAL DE CIENCIAS ADMINISTRATIVAS Y MARKETING ESTRATEGICO|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|26|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|26|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|26|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|26|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|26|CARRERA PROFESIONAL DE PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|27|CARRERA PROFESIONAL DE ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|27|CARRERA PROFESIONAL DE CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
@@ -74912,7 +74912,7 @@ Universidad José Carlos Mariátegui|Privado|Masculino|22|CARRERA PROFESIONAL DE
 Universidad José Carlos Mariátegui|Privado|Masculino|22|CARRERA PROFESIONAL DE PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|23|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|23|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|23|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|23|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|23|CARRERA PROFESIONAL DE INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|23|CARRERA PROFESIONAL DE ODONTOLOGIA|Pregrado|9|Salud y bienestar|911|Odontología|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|24|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
@@ -74941,17 +74941,17 @@ Universidad José Carlos Mariátegui|Privado|Masculino|32|CARRERA PROFESIONAL DE
 Universidad José Carlos Mariátegui|Privado|Masculino|33|CARRERA PROFESIONAL DE ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|33|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|33|CARRERA PROFESIONAL DE ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|33|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|33|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|34|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|34|CARRERA PROFESIONAL DE ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|34|CARRERA PROFESIONAL DE INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|35|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|35|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|35|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|35|CARRERA PROFESIONAL DE ODONTOLOGIA|Pregrado|9|Salud y bienestar|911|Odontología|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|35|INGENIERIA AGRONOMICA|Pregrado|8|Agricultura, Silvicultura, Pesca y Veterinaria|811|Producción Agrícola y Ganadera|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|36|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|36|CARRERA PROFESIONAL DE INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|37|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|37|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|38|CARRERA PROFESIONAL DE CIENCIAS ADMINISTRATIVAS Y MARKETING ESTRATEGICO|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|38|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|39|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
@@ -74969,7 +74969,7 @@ Universidad José Carlos Mariátegui|Privado|Masculino|46|CARRERA PROFESIONAL DE
 Universidad José Carlos Mariátegui|Privado|Masculino|47|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|48|CARRERA PROFESIONAL DE CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|48|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|48|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|48|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|50|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|50|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|51|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
@@ -74979,7 +74979,7 @@ Universidad José Carlos Mariátegui|Privado|Masculino|56|CARRERA PROFESIONAL DE
 Universidad José Carlos Mariátegui|Privado|Masculino|58|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|60|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|62|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|65|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|65|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad Le Cordon Bleu S.A.C.|Privado|Femenino|17|GESTION DE NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|1|Con correspondencia
 Universidad Le Cordon Bleu S.A.C.|Privado|Femenino|18|GESTION DE NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|1|Con correspondencia
 Universidad Le Cordon Bleu S.A.C.|Privado|Femenino|20|GESTION DE NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|1|Con correspondencia
