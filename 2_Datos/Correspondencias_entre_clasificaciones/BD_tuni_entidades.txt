@@ -1,243 +1,243 @@
-﻿codigo_inei|nombre_entidad|tipo_entidad|tipo_autorizacion|tipo_constitucion|tipo_gestion|nombre_entidad_original
-160000027|126|Universidad|Licenciada|Público|Público|126
-160000034|129|Universidad|Licenciada|Público|Público|129
-260000043|24|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|24
-260000055|28|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|28
-160000128|55|Universidad|Licenciada|Público|Público|55
-160000812|ACADEMIA DIPLOMATICA DEL PERU JAVIER PEREZ DE CUELLAR|Escuela Superior|Ley de Creación|Público|Público|Academia Diplomática del Perú Javier Pérez de Cuellar
-260000097|ASOCIACION CIVIL UNIVERSIDAD DE CIENCIAS Y HUMANIDADES|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Asociación Civil Universidad de Ciencias y Humanidades
-160000801|CENTRO DE ALTOS ESTUDIOS NACIONALES CAEN|Escuela Superior|Ley de Creación|Público|Público|Centro de Altos Estudios Nacionales - CAEN
-160000805|CONSERVATORIO NACIONAL DE MUSICA|Escuela Superior|Ley de Creación|Público|Público|Conservatorio Nacional de Música
-160000819|CONSERVATORIO REGIONAL DE MUSICA DEL NORTE PUBLICO CARLOS VALDERRAMA|Escuela Superior|Ley de Creación|Público|Público|"Conservatorio Regional de Música del Norte Público ""Carlos Valderrama"""
-160000820|CONSERVATORIO REGIONAL DE MUSICA LUIS DUNCKER LAVALLE|Escuela Superior|Ley de Creación|Público|Público|Conservatorio Regional de Música Luis Duncker Lavalle
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PRIVADA CALIDAD EN REDES DE APRENDIZAJE CREA|Escuela Superior|Licenciada por MINEDU|Asociativa- Sin fines de lucro|Privado|"Escuela de Educación Superior Pedagógica Privada ""Calidad en Redes de Aprendizaje"" - CREA"
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PRIVADA ITS INNOVA TEACHING SCHOOL|Escuela Superior|Licenciada por MINEDU|Asociativa- Sin fines de lucro|Privado|"Escuela de Educación Superior Pedagógica Privada ""ITS INNOVA TEACHING SCHOOL"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PRIVADA MARIA MONTESSORI|Escuela Superior|Licenciada por MINEDU|Otros|Privado|"Escuela de Educación Superior Pedagógica Privada ""María Montessori"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PRIVADA PUKLLASUNCHIS|Escuela Superior|Licenciada por MINEDU|Asociativa- Sin fines de lucro|Privado|"Escuela de Educación Superior Pedagógica Privada ""Pukllasunchis"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA AREQUIPA|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Arequipa"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA ARISTIDES MERINO MERINO|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Arístides Merino Merino"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA CHIMBOTE|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Chimbote"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA DAVID SANCHEZ INFANTE|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""David Sánchez Infante"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA EMILIA BARCIA BONIFFATTI|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Emilia Barcia Boniffatti"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA GAMANIEL BLANCO MURILLO|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Gamaniel Blanco Murillo"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA GENERALISIMO JOSE DE SAN MARTIN|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Generalísimo José de San Martín"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA IGNACIO AMADEO RAMOS OLIVERA|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Ignacio Amadeo Ramos Olivera"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA INDOAMERICA|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""INDOAMÉRICA"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA JOSE JIMENEZ BORJA|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""José Jiménez Borja"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA JOSE SALVADOR CAVERO OVALLE|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""José Salvador Cavero Ovalle"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA JULIACA|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Juliaca"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA LA INMACULADA|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""La Inmaculada"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA LA SALLE DE ABANCAY|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""La Salle"" de Abancay"
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA LAMAS|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Lamas"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA LORETO|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Loreto"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MANUEL GONZALEZ PRADA|Escuela Superior|Licenciada por MINEDU|Público|Público|Escuela de Educación Superior Pedagógica Pública Manuel González Prada
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MARCOS DURAN MARTEL|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Marcos Durán Martel"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MERCEDES CABELLO DE CARBONERA|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Mercedes Cabello de Carbonera"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MONSENOR ELIAS OLAZAR|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Monseñor Elías Olázar"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MONSENOR FRANCISCO GONZALES BURGA|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Monseñor Francisco Gonzáles Burga"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MONTERRICO|Escuela Superior|Licenciada por MINEDU|Público|Público|Escuela de Educación Superior Pedagógica pública “Monterrico”
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA NUESTRA SENORA DE CHOTA|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Nuestra Señora de Chota"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA PIURA|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Piura"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA SAN FRANCISCO DE ASIS|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""San Francisco de Asis"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA SANTA ROSA|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Santa Rosa"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA TARAPOTO|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Tarapoto"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA TUPAC AMARU|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Túpac Amaru"""
-|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA VICTOR ANDRES BELAUNDE|Escuela Superior|Licenciada por MINEDU|Público|Público|"Escuela de Educación Superior Pedagógica Pública ""Víctor Andrés Belaunde"""
-|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA CENTRO DE LA IMAGEN|Escuela Superior|Licenciada por MINEDU|Societaria- Con fines de lucro|Privado|"Escuela de Educación Superior Tecnológica Privada ""CENTRO DE LA IMAGEN"""
-|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA CERTUS|Escuela Superior|Licenciada por MINEDU|Otros|Privado|"Escuela de Educación Superior Tecnológica Privada ""CERTUS"""
-|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA CORRIENTE ALTERNA|Escuela Superior|Licenciada por MINEDU|Otros|Privado|"Escuela de Educación Superior Tecnológica Privada ""Corriente Alterna"""
-|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA KHIPU|Escuela Superior|Licenciada por MINEDU|Societaria- Con fines de lucro|Privado|"Escuela de Educación Superior Tecnológica Privada ""KHIPU"""
-|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA LA PONTIFICIA|Escuela Superior|Licenciada por MINEDU|Societaria- Con fines de lucro|Privado|"Escuela de Educación Superior Tecnológica Privada ""LA PONTIFICIA"""
-|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA SAN IGNACIO DE LOYOLA ESCUELA ISIL|Escuela Superior|Licenciada por MINEDU|Societaria- Con fines de lucro|Privado|"Escuela de Educación Superior Tecnológica Privada ""San Ignacio de Loyola - Escuela ISIL"""
-|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA TOULOUSE LAUTREC|Escuela Superior|Licenciada por MINEDU|Societaria- Con fines de lucro|Privado|"Escuela de Educación Superior Tecnológica Privada ""Toulouse Lautrec"""
-|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA ZEGEL IPAE|Escuela Superior|Licenciada por MINEDU|Societaria- Con fines de lucro|Privado|"Escuela de Educación Superior Tecnológica Privada ""ZEGEL IPAE"""
-160000809|ESCUELA DE OFICIALES DE LA FUERZA AEREA DEL PERU|Escuela Superior|Ley de Creación|Público|Público|Escuela de Oficiales de la Fuerza Aérea del Perú
-16000802A|ESCUELA DE OFICIALES DE LA POLICIA NACIONAL DEL PERU|Escuela Superior|Ley de Creación|Público|Público|Escuela de Oficiales de la Policía Nacional del Perú
-16000821A|ESCUELA DE POSGRADO DE LA POLICIA NACIONAL DEL PERU|Escuela Superior|Ley de Creación|Público|Público|Escuela de Posgrado de la Policía Nacional del Perú
-26000844A|ESCUELA DE POSGRADO NEWMAN S A C|Escuela de Posgrado|Licenciada|Societaria- Con fines de lucro|Privado|Escuela de Posgrado Newman S.A.C.
-260000843|ESCUELA DE POSTGRADO GERENS S A|Escuela de Posgrado|Licenciada|Societaria- Con fines de lucro|Privado|Escuela de Postgrado Gerens S.A.
-26000844A|ESCUELA DE POSTGRADO NEUMANN BUSINESS SCHOOL S A C|Escuela de Posgrado|Licenciada|Societaria- Con fines de lucro|Privado|Escuela de Postgrado Neumann Business School S.A.C.
-260000844|ESCUELA DE POSTGRADO NEUMANN S A C|Escuela de Posgrado|Licenciada|Societaria- Con fines de lucro|Privado|Escuela de Postgrado Neumann S.A.C.
-|ESCUELA DE POSTGRADO SAN FRANCISCO XAVIER ESCUELA DE NEGOCIOS SFX S A C|Escuela de Posgrado|Licencia Denegada|Societaria- Con fines de lucro|Privado|Escuela de Postgrado San Francisco Xavier Escuela de Negocios SFX S.A.C.
-|ESCUELA INTERNACIONAL DE POSGRADO S A C|Escuela de Posgrado|Licencia Denegada|Societaria- Con fines de lucro|Privado|Escuela Internacional de Posgrado S.A.C.
-160000810|ESCUELA MILITAR DE CHORRILLOS CORONEL FRANCISCO BOLOGNESI|Escuela Superior|Ley de Creación|Público|Público|Escuela Militar de Chorrillos “Coronel Francisco Bolognesi”
-160000851|ESCUELA NACIONAL DE ADMINISTRACION PUBLICA ENAP|Escuela Superior|Ley de Creación|Pública|Público|Escuela Nacional de Administración Pública (ENAP)
-160000846|ESCUELA NACIONAL DE ARTE CARLOS BACA FLOR DE AREQUIPA|Escuela Superior|Ley de Creación|Público|Público|Escuela Nacional de Arte Carlos Baca Flor de Arequipa
-160000853|ESCUELA NACIONAL DE CONTROL|Escuela Superior|Ley de Creación|Público|Público|Escuela Nacional de Control
-160000807|ESCUELA NACIONAL DE MARINA MERCANTE ALMIRANTE MIGUEL GRAU|Escuela Superior|Ley de Creación|Público|Público|"Escuela Nacional de Marina Mercante ""Almirante Miguel Grau"""
-16000852A|ESCUELA NACIONAL DE SALUD PUBLICA|Escuela Superior|Ley de Creación|Pública|Público|Escuela Nacional de Salud Pública
-160000803|ESCUELA NACIONAL SUPERIOR AUTONOMA DE BELLAS ARTES DEL PERU|Escuela Superior|Ley de Creación|Público|Público|Escuela Nacional Superior Autónoma de Bellas Artes del Perú
-160000825|ESCUELA NACIONAL SUPERIOR DE ARTE DRAMATICO GUILLERMO UGARTE CHAMORRO|Escuela Superior|Ley de Creación|Público|Público|"Escuela Nacional Superior de Arte Dramático ""Guillermo Ugarte Chamorro"""
-160000838|ESCUELA NACIONAL SUPERIOR DE BALLET|Escuela Superior|Ley de Creación|Público|Público|Escuela Nacional Superior de Ballet
-160000806|ESCUELA NACIONAL SUPERIOR DE FOLKLORE JOSE MARIA ARGUEDAS|Escuela Superior|Ley de Creación|Público|Público|Escuela Nacional Superior de Folklore José María Arguedas
-160000808|ESCUELA NAVAL DEL PERU|Escuela Superior|Ley de Creación|Público|Público|Escuela Naval del Perú
-160000804|ESCUELA SUPERIOR AUTONOMA DE BELLAS ARTES DIEGO QUISPE TITO DEL CUSCO|Escuela Superior|Ley de Creación|Público|Público|"Escuela Superior Autónoma de Bellas Artes ""Diego Quispe Tito"" del Cusco"
-160000817|ESCUELA SUPERIOR DE ARTE DRAMATICO VIRGILIO RODRIGUEZ NACHE|Escuela Superior|Ley de Creación|Público|Público|"Escuela Superior de Arte Dramático ""Virgilio Rodríguez Nache"""
-160000839|ESCUELA SUPERIOR DE ARTE PUBLICA IGNACIO MERINO DE PIURA|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Arte Pública Ignacio Merino de Piura
-160000837|ESCUELA SUPERIOR DE FORMACION ARTISTICA CONSERVATORIO DE LIMA JOSAFAT ROEL PINEDA|Escuela Superior|Ley de Creación|Asociativa- Sin fines de lucro|Privado|Escuela Superior de Formación Artística Conservatorio de Lima Josafat Roel Pineda
-160000848|ESCUELA SUPERIOR DE FORMACION ARTISTICA DEL DISTRITO DE SAN PEDRO DE CAJAS|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Formación Artística del Distrito de San Pedro de Cajas
-160000835|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA CONDORCUNCA DE AYACUCHO|Escuela Superior|Ley de Creación|Público|Público|"Escuela Superior de Formación Artística Pública ""Condorcunca de Ayacucho"""
-160000816|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA DE ANCASH ESFAP ANCASH|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Formación Artística Pública de Áncash (ESFAP-ANCASH)
-160000836|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA DE JULIACA ESFAP JULIACA|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Formación Artística Pública de Juliaca (ESFAP-Juliaca)
-160000826|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA DE PUNO ESFAP PUNO|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Formación Artística Pública de Puno (ESFAP-PUNO)
-160000832|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA ERNESTO LOPEZ MINDREAU|Escuela Superior|Ley de Creación|Público|Público|"Escuela Superior de Formación Artística Pública ""Ernesto López Mindreau"""
-160000830|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA FELIPE GUAMAN POMA DE AYALA DE AYACUCHO|Escuela Superior|Ley de Creación|Público|Público|"Escuela Superior de Formación Artística Pública ""Felipe Guamán Poma de Ayala de Ayacucho"""
-160000841|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA FRANCISCO LASO DE TACNA|Escuela Superior|Ley de Creación|Público|Público|"Escuela Superior de Formación Artística Pública ""Francisco Laso"" de Tacna"
-160000818|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA MACEDONIO DE LA TORRE|Escuela Superior|Ley de Creación|Público|Público|"Escuela Superior de Formación Artística Pública ""Macedonio de la Torre"""
-160000847|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA MARIO URTEAGA ALVARADO DE CAJAMARCA|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Formación Artística Pública Mario Urteaga Alvarado de Cajamarca
-160000833|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA PILCUYO ILAVE DE PUNO|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Formación Artística Pública Pilcuyo - Ilave de Puno
-160000827|ESCUELA SUPERIOR DE FORMACION ARTISTICA SERVULO GUTIERREZ ALARCON DE ICA|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Formación Artística Sérvulo Gutiérrez Alarcón de Ica
-160000823|ESCUELA SUPERIOR DE GUERRA AEREA|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Guerra Aérea
-160000824|ESCUELA SUPERIOR DE GUERRA DEL EJERCITO|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Guerra del Ejército
-160000822|ESCUELA SUPERIOR DE GUERRA NAVAL|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Guerra Naval
-160000828|ESCUELA SUPERIOR DE MUSICA PUBLICA FRANCISCO PEREZ ANAMPA|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Música Pública Francisco Pérez Anampa
-160000840|ESCUELA SUPERIOR DE MUSICA PUBLICA JOSE MARIA VALLE RIESTRA DE PIURA|Escuela Superior|Ley de Creación|Público|Público|Escuela Superior de Música Pública José María Valle Riestra de Piura
-260000849|FACULTAD DE FILOSOFIA REDEMPTORIS MATER|Escuela Superior|Ley de Creación|Asociativa- Sin fines de lucro|Privado|Facultad de Filosofía Redemptoris Mater
-26000149A|FACULTAD DE TEOLOGIA PONTIFICIA Y CIVIL DE LIMA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Facultad de Teología Pontificia y Civil de Lima
-260000850|FACULTAD DE TEOLOGIA REDEMPTORIS MATER|Escuela Superior|Ley de Creación|Asociativa- Sin fines de lucro|Privado|Facultad de Teología Redemptoris Mater
-26000063A|GRUPO EDUCATIVO UNIVERSIDAD PRIVADA DE ICA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Grupo Educativo Universidad Privada de Ica S.A.C.
-160000813|INSTITUTO CIENTIFICO Y TECNOLOGICO DEL EJERCITO|Instituto|Ley de Creación|Público|Público|Instituto Científico y Tecnológico del Ejército
-|INSTITUTO PEDAGOGICO NACIONAL DE MONTERRICO|Escuela Superior|Licenciada por MINEDU|Público|Público|Instituto Pedagógico Nacional de Monterrico
-160000845|INSTITUTO SUPERIOR DE MUSICA PUBLICO ACOLLA JAUJA JUNIN|Instituto|Ley de Creación|Público|Público|Instituto Superior de Música Público Acolla-Jauja-Junín
-160000815|INSTITUTO SUPERIOR DE MUSICA PUBLICO DANIEL ALOMIA ROBLES DE HUANUCO|Instituto|Ley de Creación|Público|Público|Instituto Superior de Música Público Daniel Alomía Robles de Huánuco
-160000842|INSTITUTO SUPERIOR DE MUSICA PUBLICO LEANDRO ALVINA MIRANDA DEL CUSCO|Instituto|Ley de Creación|Público|Público|Instituto Superior de Música Público Leandro Alviña Miranda del Cusco
-260000008|PONTIFICIA UNIVERSIDAD CATOLICA DEL PERU|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Pontificia Universidad Católica del Perú
-260000059|UNIVERSIDAD ALAS PERUANAS S A|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Alas Peruanas S.A.
-260000039|UNIVERSIDAD ANDINA DEL CUSCO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Andina del Cusco
-260000036|UNIVERSIDAD ANDINA NESTOR CACERES VELASQUEZ|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado|Universidad Andina Néstor Cáceres Velásquez
-260000080|UNIVERSIDAD ANTONIO RUIZ DE MONTOYA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Antonio Ruiz de Montoya
-26000087A|UNIVERSIDAD AUTONOMA DE ICA S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Autónoma de Ica S.A.C.
-260000096|UNIVERSIDAD AUTONOMA DEL PERU S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Autónoma del Perú S.A.C.
-260000115|UNIVERSIDAD AUTONOMA SAN FRANCISCO S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Autónoma San Francisco S.A.C.
-260000015|UNIVERSIDAD CATOLICA DE SANTA MARIA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Católica de Santa María
-26000074A|UNIVERSIDAD CATOLICA DE TRUJILLO BENEDICTO XVI|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Católica de Trujillo Benedicto XVI
-26000053A|UNIVERSIDAD CATOLICA LOS ANGELES DE CHIMBOTE|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Católica Los Ángeles de Chimbote
-260000062|UNIVERSIDAD CATOLICA SAN PABLO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Católica San Pablo
-260000069|UNIVERSIDAD CATOLICA SANTO TORIBIO DE MOGROVEJO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Católica Santo Toribio de Mogrovejo
-260000071|UNIVERSIDAD CATOLICA SEDES SAPIENTIAE|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Católica Sedes Sapientiae
-260000052|UNIVERSIDAD CESAR VALLEJO S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad César Vallejo S.A.C.
-260000111|UNIVERSIDAD CIENCIAS DE LA SALUD S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Ciencias de la Salud S.A.C.
-26000050A|UNIVERSIDAD CIENTIFICA DEL PERU|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado|Universidad Científica del Perú
-260000068|UNIVERSIDAD CIENTIFICA DEL SUR S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Científica del Sur S.A.C.
-26000067A|UNIVERSIDAD CONTINENTAL DE CIENCIA E INGENIERIA|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Continental de Ciencia e Ingeniería
-26000067A|UNIVERSIDAD CONTINENTAL S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Continental S.A.C.
-260000112|UNIVERSIDAD DE AYACUCHO FEDERICO FROEBEL S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad de Ayacucho Federico Froebel S.A.C.
-260000108|UNIVERSIDAD DE CIENCIAS Y ARTES DE AMERICA LATINA S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad de Ciencias y Artes de América Latina S.A.C.
-260000047|UNIVERSIDAD DE HUANUCO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad de Huánuco
-260000132|UNIVERSIDAD DE INGENIERIA Y TECNOLOGIA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad de Ingeniería y Tecnología
-|UNIVERSIDAD DE LAMBAYEQUE S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad de Lambayeque S.A.C.
-260000018|UNIVERSIDAD DE LIMA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad de Lima
-260000029|UNIVERSIDAD DE PIURA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad de Piura
-260000019|UNIVERSIDAD DE SAN MARTIN DE PORRES|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad de San Martín de Porres
-260000017|UNIVERSIDAD DEL PACIFICO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad del Pacífico
-260000079|UNIVERSIDAD ESAN|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad ESAN
-260000020|UNIVERSIDAD FEMENINA DEL SAGRADO CORAZON|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Femenina del Sagrado Corazón
-260000144|UNIVERSIDAD GLOBAL DEL CUSCO S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Global del Cusco S.A.C.
-260000024|UNIVERSIDAD INCA GARCILASO DE LA VEGA ASOCIACION CIVIL|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado|Universidad Inca Garcilaso de la Vega Asociación Civil
-260000117|UNIVERSIDAD INTERAMERICANA PARA EL DESARROLLO S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Interamericana para el Desarrollo S.A.C.
-26000100A|UNIVERSIDAD JAIME BAUSATE Y MEZA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Jaime Bausate y Meza
-26000048A|UNIVERSIDAD JOSE CARLOS MARIATEGUI|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad José Carlos Mariátegui
-260000133|UNIVERSIDAD LA SALLE|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad La Salle
-260000134|UNIVERSIDAD LATINOAMERICANA CIMA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Latinoamericana CIMA S.A.C.
-260000104|UNIVERSIDAD LE CORDON BLEU S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Le Cordon Bleu S.A.C.
-260000049|UNIVERSIDAD MARCELINO CHAMPAGNAT|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Marcelino Champagnat
-260000136|UNIVERSIDAD MARIA AUXILIADORA S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad María Auxiliadora S.A.C.
-260000141|UNIVERSIDAD MARITIMA DEL PERU S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Marítima del Perú S.A.C.
-160000022|UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA|Universidad|Licenciada|Público|Público|Universidad Nacional Agraria de la Selva
-160000007|UNIVERSIDAD NACIONAL AGRARIA LA MOLINA|Universidad|Licenciada|Público|Público|Universidad Nacional Agraria La Molina
-160000075|UNIVERSIDAD NACIONAL AMAZONICA DE MADRE DE DIOS|Universidad|Licenciada|Público|Público|Universidad Nacional Amazónica de Madre de Dios
-160000127|UNIVERSIDAD NACIONAL AUTONOMA ALTOANDINA DE TARMA|Universidad|Licenciada|Público|Público|Universidad Nacional Autónoma Altoandina de Tarma
-160000126|UNIVERSIDAD NACIONAL AUTONOMA DE ALTO AMAZONAS|Universidad|Licenciada|Público|Público|Universidad Nacional Autónoma de Alto Amazonas
-160000120|UNIVERSIDAD NACIONAL AUTONOMA DE CHOTA|Universidad|Licenciada|Público|Público|Universidad Nacional Autónoma de Chota
-160000128|UNIVERSIDAD NACIONAL AUTONOMA DE HUANTA|Universidad|Licenciada|Público|Público|Universidad Nacional Autónoma de Huanta
-160000138|UNIVERSIDAD NACIONAL AUTONOMA DE TAYACAJA DANIEL HERNANDEZ MORILLO|Universidad|Licenciada|Público|Público|Universidad Nacional Autónoma de Tayacaja Daniel Hernández Morillo
-160000139|UNIVERSIDAD NACIONAL CIRO ALEGRIA|Universidad|Licenciada|Pública|Público|Universidad Nacional Ciro Alegría
-160000026|UNIVERSIDAD NACIONAL DANIEL ALCIDES CARRION|Universidad|Licenciada|Público|Público|Universidad Nacional Daniel Alcides Carrión
-160000121|UNIVERSIDAD NACIONAL DE BARRANCA|Universidad|Licenciada|Público|Público|Universidad Nacional de Barranca
-160000016|UNIVERSIDAD NACIONAL DE CAJAMARCA|Universidad|Licenciada|Público|Público|Universidad Nacional de Cajamarca
-160000122|UNIVERSIDAD NACIONAL DE CANETE|Universidad|Licenciada|Público|Público|Universidad Nacional de Cañete
-160000025|UNIVERSIDAD NACIONAL DE EDUCACION ENRIQUE GUZMAN Y VALLE|Universidad|Licenciada|Público|Público|Universidad Nacional de Educación Enrique Guzmán y Valle
-160000106|UNIVERSIDAD NACIONAL DE FRONTERA|Universidad|Licenciada|Público|Público|Universidad Nacional de Frontera
-160000051|UNIVERSIDAD NACIONAL DE HUANCAVELICA|Universidad|Licenciada|Público|Público|Universidad Nacional de Huancavelica
-160000006|UNIVERSIDAD NACIONAL DE INGENIERIA|Universidad|Licenciada|Público|Público|Universidad Nacional de Ingeniería
-160000101|UNIVERSIDAD NACIONAL DE JAEN|Universidad|Licenciada|Público|Público|Universidad Nacional de Jaén
-160000098|UNIVERSIDAD NACIONAL DE JULIACA|Universidad|Licenciada|Público|Público|Universidad Nacional de Juliaca
-160000011|UNIVERSIDAD NACIONAL DE LA AMAZONIA PERUANA|Universidad|Licenciada|Público|Público|Universidad Nacional de la Amazonía Peruana
-160000095|UNIVERSIDAD NACIONAL DE MOQUEGUA|Universidad|Licenciada|Público|Público|Universidad Nacional de Moquegua
-160000013|UNIVERSIDAD NACIONAL DE PIURA|Universidad|Licenciada|Público|Público|Universidad Nacional de Piura
-160000005|UNIVERSIDAD NACIONAL DE SAN AGUSTIN DE AREQUIPA|Universidad|Licenciada|Público|Público|Universidad Nacional de San Agustín de Arequipa
-160000003|UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO|Universidad|Licenciada|Público|Público|Universidad Nacional de San Antonio Abad del Cusco
-160000002|UNIVERSIDAD NACIONAL DE SAN CRISTOBAL DE HUAMANGA|Universidad|Licenciada|Público|Público|Universidad Nacional de San Cristóbal de Huamanga
-160000034|UNIVERSIDAD NACIONAL DE SAN MARTIN|Universidad|Licenciada|Público|Público|Universidad Nacional de San Martín
-160000004|UNIVERSIDAD NACIONAL DE TRUJILLO|Universidad|Licenciada|Público|Público|Universidad Nacional de Trujillo
-160000041|UNIVERSIDAD NACIONAL DE TUMBES|Universidad|Licenciada|Público|Público|Universidad Nacional de Tumbes
-160000035|UNIVERSIDAD NACIONAL DE UCAYALI|Universidad|Licenciada|Público|Público|Universidad Nacional de Ucayali
-160000012|UNIVERSIDAD NACIONAL DEL ALTIPLANO|Universidad|Licenciada|Público|Público|Universidad Nacional del Altiplano
-160000027|UNIVERSIDAD NACIONAL DEL CALLAO|Universidad|Licenciada|Público|Público|Universidad Nacional del Callao
-160000010|UNIVERSIDAD NACIONAL DEL CENTRO DEL PERU|Universidad|Licenciada|Público|Público|Universidad Nacional del Centro del Perú
-160000042|UNIVERSIDAD NACIONAL DEL SANTA|Universidad|Licenciada|Público|Público|Universidad Nacional del Santa
-160000021|UNIVERSIDAD NACIONAL FEDERICO VILLARREAL|Universidad|Licenciada|Público|Público|Universidad Nacional Federico Villarreal
-160000023|UNIVERSIDAD NACIONAL HERMILIO VALDIZAN DE HUANUCO|Universidad|Licenciada|Público|Público|Universidad Nacional Hermilio Valdizán de Huánuco
-160000084|UNIVERSIDAD NACIONAL INTERCULTURAL DE LA AMAZONIA|Universidad|Licenciada|Público|Público|Universidad Nacional Intercultural de la Amazonía
-160000124|UNIVERSIDAD NACIONAL INTERCULTURAL DE LA SELVA CENTRAL JUAN SANTOS ATAHUALPA|Universidad|Licenciada|Público|Público|Universidad Nacional Intercultural de la Selva Central Juan Santos Atahualpa
-160000125|UNIVERSIDAD NACIONAL INTERCULTURAL DE QUILLABAMBA|Universidad|Licenciada|Público|Público|Universidad Nacional Intercultural de Quillabamba
-160000123|UNIVERSIDAD NACIONAL INTERCULTURAL FABIOLA SALAZAR LEGUIA DE BAGUA|Universidad|Licenciada|Público|Público|Universidad Nacional Intercultural Fabiola Salazar Leguía de Bagua
-160000032|UNIVERSIDAD NACIONAL JORGE BASADRE GROHMANN|Universidad|Licenciada|Público|Público|Universidad Nacional Jorge Basadre Grohmann
-160000028|UNIVERSIDAD NACIONAL JOSE FAUSTINO SANCHEZ CARRION|Universidad|Licenciada|Público|Público|Universidad Nacional José Faustino Sánchez Carrión
-160000089|UNIVERSIDAD NACIONAL JOSE MARIA ARGUEDAS|Universidad|Licenciada|Público|Público|Universidad Nacional José María Arguedas
-160000001|UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS|Universidad|Licenciada|Público|Público|Universidad Nacional Mayor de San Marcos
-160000077|UNIVERSIDAD NACIONAL MICAELA BASTIDAS DE APURIMAC|Universidad|Licenciada|Público|Público|Universidad Nacional Micaela Bastidas de Apurímac
-160000031|UNIVERSIDAD NACIONAL PEDRO RUIZ GALLO|Universidad|Licenciada|Público|Público|Universidad Nacional Pedro Ruiz Gallo
-160000009|UNIVERSIDAD NACIONAL SAN LUIS GONZAGA|Universidad|Licenciada|Público|Público|Universidad Nacional San Luis Gonzaga
-160000009|UNIVERSIDAD NACIONAL SAN LUIS GONZAGA DE ICA|Universidad|Licenciada|Público|Público|Universidad Nacional San Luis Gonzaga de Ica
-160000033|UNIVERSIDAD NACIONAL SANTIAGO ANTUNEZ DE MAYOLO|Universidad|Licenciada|Público|Público|Universidad Nacional Santiago Antúnez de Mayolo
-16000088A|UNIVERSIDAD NACIONAL TECNOLOGICA DE LIMA SUR|Universidad|Licenciada|Público|Público|Universidad Nacional Tecnológica de Lima Sur
-160000076|UNIVERSIDAD NACIONAL TORIBIO RODRIGUEZ DE MENDOZA DE AMAZONAS|Universidad|Licenciada|Público|Público|Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas
-260000082|UNIVERSIDAD PARA EL DESARROLLO ANDINO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad para el Desarrollo Andino
-260000044|UNIVERSIDAD PARTICULAR DE CHICLAYO|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado|Universidad Particular de Chiclayo
-260000114|UNIVERSIDAD PERUANA AUSTRAL DEL CUSCO S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Peruana Austral del Cusco S.A.C.
-260000014|UNIVERSIDAD PERUANA CAYETANO HEREDIA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Peruana Cayetano Heredia
-|UNIVERSIDAD PERUANA DE ARTE ORVAL S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Peruana de Arte Orval S.A.C.
-260000054|UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Peruana de Ciencias Aplicadas S.A.C.
-260000081|UNIVERSIDAD PERUANA DE CIENCIAS E INFORMATICA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Peruana de Ciencias e Informática S.A.C.
-260000093|UNIVERSIDAD PERUANA DE INTEGRACION GLOBAL S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Peruana de Integración Global S.A.C.
-260000113|UNIVERSIDAD PERUANA DE INVESTIGACION Y NEGOCIOS S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Peruana de Investigación y Negocios S.A.C.
-260000078|UNIVERSIDAD PERUANA DE LAS AMERICAS S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Peruana de las Américas S.A.C.
-260000102|UNIVERSIDAD PERUANA DEL CENTRO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Peruana del Centro
-260000094|UNIVERSIDAD PERUANA DEL ORIENTE S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Peruana del Oriente S.A.C.
-260000037|UNIVERSIDAD PERUANA LOS ANDES|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Peruana Los Andes
-260000145|UNIVERSIDAD PERUANA SANTO TOMAS DE AQUINO DE CIENCIA E INTEGRACION S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Peruana Santo Tomás de Aquino de Ciencia e Integración S.A.C.
-260000092|UNIVERSIDAD PERUANA SIMON BOLIVAR S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Peruana Simón Bolívar S.A.C.
-260000038|UNIVERSIDAD PERUANA UNION|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Peruana Unión
-26000137A|UNIVERSIDAD POLITECNICA AMAZONICA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Politécnica Amazónica S.A.C.
-260000046|UNIVERSIDAD PRIVADA ANTENOR ORREGO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Privada Antenor Orrego
-260000070|UNIVERSIDAD PRIVADA ANTONIO GUILLERMO URRELO S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Privada Antonio Guillermo Urrelo S.A.C.
-260000103|UNIVERSIDAD PRIVADA ARZOBISPO LOAYZA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Privada Arzobispo Loayza S.A.C.
-260000135|UNIVERSIDAD PRIVADA AUTONOMA DEL SUR S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Privada Autónoma del Sur S.A.C.
-260000052|UNIVERSIDAD PRIVADA CESAR VALLEJO|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Privada César Vallejo
-260000105|UNIVERSIDAD PRIVADA DE HUANCAYO FRANKLIN ROOSEVELT S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Privada de Huancayo Franklin Roosevelt S.A.C.
-26000110A|UNIVERSIDAD PRIVADA DE LA SELVA PERUANA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Privada de la Selva Peruana S.A.C.
-260000086|UNIVERSIDAD PRIVADA DE PUCALLPA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Privada de Pucallpa S.A.C.
-260000043|UNIVERSIDAD PRIVADA DE TACNA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Privada de Tacna
-260000090|UNIVERSIDAD PRIVADA DE TRUJILLO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Privada de Trujillo
-260000055|UNIVERSIDAD PRIVADA DEL NORTE S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Privada del Norte S.A.C.
-260000099|UNIVERSIDAD PRIVADA JUAN MEJIA BACA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Privada Juan Mejía Baca S.A.C.
-|UNIVERSIDAD PRIVADA JUAN PABLO II S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Privada Juan Pablo II S.A.C.
-|UNIVERSIDAD PRIVADA LEONARDO DA VINCI S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Privada Leonardo Da Vinci S.A.C.
-260000142|UNIVERSIDAD PRIVADA LIDER PERUANA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Privada Líder Peruana S.A.C.
-260000061|UNIVERSIDAD PRIVADA NORBERT WIENER S A|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Privada Norbert Wiener S.A.
-260000091|UNIVERSIDAD PRIVADA SAN CARLOS S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Privada San Carlos S.A.C.
-260000064|UNIVERSIDAD PRIVADA SAN JUAN BAUTISTA S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Privada San Juan Bautista S.A.C.
-260000085|UNIVERSIDAD PRIVADA SERGIO BERNALES S A|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Privada Sergio Bernales S.A.
-260000083|UNIVERSIDAD PRIVADA TELESUP S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Privada Telesup S.A.C.
-260000030|UNIVERSIDAD RICARDO PALMA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Ricardo Palma
-260000116|UNIVERSIDAD SAN ANDRES S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad San Andrés S.A.C.
-260000057|UNIVERSIDAD SAN IGNACIO DE LOYOLA S A|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad San Ignacio de Loyola S.A.
-260000057|UNIVERSIDAD SAN IGNACIO DE LOYOLA S R L|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad San Ignacio de Loyola S.R.L.
-26000045A|UNIVERSIDAD SAN PEDRO|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado|Universidad San Pedro
-260000140|UNIVERSIDAD SANTO DOMINGO DE GUZMAN S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|Universidad Santo Domingo de Guzmán S.A.C.
-260000148|UNIVERSIDAD SEMINARIO BIBLICO ANDINO|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado|Universidad Seminario Bíblico Andino
-260000147|UNIVERSIDAD SEMINARIO EVANGELICO DE LIMA|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado|Universidad Seminario Evangélico de Lima
-260000072|UNIVERSIDAD SENOR DE SIPAN S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Señor de Sipán S.A.C.
-260000040|UNIVERSIDAD TECNOLOGICA DE LOS ANDES|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|Universidad Tecnológica de los Andes
-260000065|UNIVERSIDAD TECNOLOGICA DEL PERU S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|Universidad Tecnológica del Perú S.A.C.
+﻿codigo_inei|nombre_entidad|tipo_entidad|tipo_autorizacion|tipo_constitucion|tipo_gestion|fecha_entidad|nombre_entidad_original
+160000027|126|Universidad|Licenciada|Público|Público|02/09/1966|126
+160000034|129|Universidad|Licenciada|Público|Público|18/12/1979|129
+260000043|24|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|03/01/1985|24
+260000055|28|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|03/01/1994|28
+160000128|55|Universidad|Licenciada|Público|Público|28/01/2011|55
+160000812|ACADEMIA DIPLOMATICA DEL PERU JAVIER PEREZ DE CUELLAR|Escuela Superior|Ley de Creación|Pública|Público|13/12/2008|Academia Diplomática del Perú Javier Pérez de Cuellar
+260000097|ASOCIACION CIVIL UNIVERSIDAD DE CIENCIAS Y HUMANIDADES|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|16/12/2006|Asociación Civil Universidad de Ciencias y Humanidades
+160000801|CENTRO DE ALTOS ESTUDIOS NACIONALES CAEN|Escuela Superior|Ley de Creación|Pública|Público|23/07/2006|Centro de Altos Estudios Nacionales - CAEN
+160000805|CONSERVATORIO NACIONAL DE MUSICA|Escuela Superior|Ley de Creación|Pública|Público|13/12/2008|Conservatorio Nacional de Música
+160000819|CONSERVATORIO REGIONAL DE MUSICA DEL NORTE PUBLICO CARLOS VALDERRAMA|Escuela Superior|Ley de Creación|Pública|Público|08/10/2010|"Conservatorio Regional de Música del Norte Público ""Carlos Valderrama"""
+160000820|CONSERVATORIO REGIONAL DE MUSICA LUIS DUNCKER LAVALLE|Escuela Superior|Ley de Creación|Pública|Público|08/10/2010|Conservatorio Regional de Música Luis Duncker Lavalle
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PRIVADA CALIDAD EN REDES DE APRENDIZAJE CREA|Escuela Superior|Licenciada por MINEDU|Asociativa- Sin fines de lucro|Privado||"Escuela de Educación Superior Pedagógica Privada ""Calidad en Redes de Aprendizaje"" - CREA"
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PRIVADA ITS INNOVA TEACHING SCHOOL|Escuela Superior|Licenciada por MINEDU|Asociativa- Sin fines de lucro|Privado||"Escuela de Educación Superior Pedagógica Privada ""ITS INNOVA TEACHING SCHOOL"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PRIVADA MARIA MONTESSORI|Escuela Superior|Licenciada por MINEDU|Otros|Privado||"Escuela de Educación Superior Pedagógica Privada ""María Montessori"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PRIVADA PUKLLASUNCHIS|Escuela Superior|Licenciada por MINEDU|Asociativa- Sin fines de lucro|Privado||"Escuela de Educación Superior Pedagógica Privada ""Pukllasunchis"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA AREQUIPA|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Arequipa"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA ARISTIDES MERINO MERINO|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Arístides Merino Merino"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA CHIMBOTE|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Chimbote"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA DAVID SANCHEZ INFANTE|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""David Sánchez Infante"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA EMILIA BARCIA BONIFFATTI|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Emilia Barcia Boniffatti"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA GAMANIEL BLANCO MURILLO|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Gamaniel Blanco Murillo"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA GENERALISIMO JOSE DE SAN MARTIN|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Generalísimo José de San Martín"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA IGNACIO AMADEO RAMOS OLIVERA|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Ignacio Amadeo Ramos Olivera"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA INDOAMERICA|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""INDOAMÉRICA"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA JOSE JIMENEZ BORJA|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""José Jiménez Borja"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA JOSE SALVADOR CAVERO OVALLE|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""José Salvador Cavero Ovalle"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA JULIACA|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Juliaca"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA LA INMACULADA|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""La Inmaculada"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA LA SALLE DE ABANCAY|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""La Salle"" de Abancay"
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA LAMAS|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Lamas"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA LORETO|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Loreto"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MANUEL GONZALEZ PRADA|Escuela Superior|Licenciada por MINEDU|Público|Público||Escuela de Educación Superior Pedagógica Pública Manuel González Prada
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MARCOS DURAN MARTEL|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Marcos Durán Martel"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MERCEDES CABELLO DE CARBONERA|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Mercedes Cabello de Carbonera"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MONSENOR ELIAS OLAZAR|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Monseñor Elías Olázar"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MONSENOR FRANCISCO GONZALES BURGA|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Monseñor Francisco Gonzáles Burga"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MONTERRICO|Escuela Superior|Licenciada por MINEDU|Público|Público||Escuela de Educación Superior Pedagógica pública “Monterrico”
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA NUESTRA SENORA DE CHOTA|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Nuestra Señora de Chota"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA PIURA|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Piura"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA SAN FRANCISCO DE ASIS|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""San Francisco de Asis"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA SANTA ROSA|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Santa Rosa"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA TARAPOTO|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Tarapoto"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA TUPAC AMARU|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Túpac Amaru"""
+|ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA VICTOR ANDRES BELAUNDE|Escuela Superior|Licenciada por MINEDU|Público|Público||"Escuela de Educación Superior Pedagógica Pública ""Víctor Andrés Belaunde"""
+|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA CENTRO DE LA IMAGEN|Escuela Superior|Licenciada por MINEDU|Societaria- Con fines de lucro|Privado||"Escuela de Educación Superior Tecnológica Privada ""CENTRO DE LA IMAGEN"""
+|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA CERTUS|Escuela Superior|Licenciada por MINEDU|Otros|Privado||"Escuela de Educación Superior Tecnológica Privada ""CERTUS"""
+|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA CORRIENTE ALTERNA|Escuela Superior|Licenciada por MINEDU|Otros|Privado||"Escuela de Educación Superior Tecnológica Privada ""Corriente Alterna"""
+|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA KHIPU|Escuela Superior|Licenciada por MINEDU|Societaria- Con fines de lucro|Privado||"Escuela de Educación Superior Tecnológica Privada ""KHIPU"""
+|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA LA PONTIFICIA|Escuela Superior|Licenciada por MINEDU|Societaria- Con fines de lucro|Privado||"Escuela de Educación Superior Tecnológica Privada ""LA PONTIFICIA"""
+|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA SAN IGNACIO DE LOYOLA ESCUELA ISIL|Escuela Superior|Licenciada por MINEDU|Societaria- Con fines de lucro|Privado||"Escuela de Educación Superior Tecnológica Privada ""San Ignacio de Loyola - Escuela ISIL"""
+|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA TOULOUSE LAUTREC|Escuela Superior|Licenciada por MINEDU|Societaria- Con fines de lucro|Privado||"Escuela de Educación Superior Tecnológica Privada ""Toulouse Lautrec"""
+|ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA ZEGEL IPAE|Escuela Superior|Licenciada por MINEDU|Societaria- Con fines de lucro|Privado||"Escuela de Educación Superior Tecnológica Privada ""ZEGEL IPAE"""
+160000809|ESCUELA DE OFICIALES DE LA FUERZA AEREA DEL PERU|Escuela Superior|Ley de Creación|Público|Público|13/12/2008|Escuela de Oficiales de la Fuerza Aérea del Perú
+16000802A|ESCUELA DE OFICIALES DE LA POLICIA NACIONAL DEL PERU|Escuela Superior|Ley de Creación|Pública|Público|13/12/2008|Escuela de Oficiales de la Policía Nacional del Perú
+16000821A|ESCUELA DE POSGRADO DE LA POLICIA NACIONAL DEL PERU|Escuela Superior|Ley de Creación|Público|Público|13/12/2008|Escuela de Posgrado de la Policía Nacional del Perú
+26000844A|ESCUELA DE POSGRADO NEWMAN S A C|Escuela de Posgrado|Licenciada|Societaria- Con fines de lucro|Privado|25/07/2012|Escuela de Posgrado Newman S.A.C.
+260000843|ESCUELA DE POSTGRADO GERENS S A|Escuela de Posgrado|Licenciada|Societaria- Con fines de lucro|Privado|25/07/2012|Escuela de Postgrado Gerens S.A.
+26000844A|ESCUELA DE POSTGRADO NEUMANN BUSINESS SCHOOL S A C|Escuela de Posgrado|Licenciada|Societaria- Con fines de lucro|Privado|25/07/2012|Escuela de Postgrado Neumann Business School S.A.C.
+260000844|ESCUELA DE POSTGRADO NEUMANN S A C|Escuela de Posgrado|Licenciada|Societaria- Con fines de lucro|Privado||Escuela de Postgrado Neumann S.A.C.
+|ESCUELA DE POSTGRADO SAN FRANCISCO XAVIER ESCUELA DE NEGOCIOS SFX S A C|Escuela de Posgrado|Licencia Denegada|Societaria- Con fines de lucro|Privado||Escuela de Postgrado San Francisco Xavier Escuela de Negocios SFX S.A.C.
+|ESCUELA INTERNACIONAL DE POSGRADO S A C|Escuela de Posgrado|Licencia Denegada|Societaria- Con fines de lucro|Privado||Escuela Internacional de Posgrado S.A.C.
+160000810|ESCUELA MILITAR DE CHORRILLOS CORONEL FRANCISCO BOLOGNESI|Escuela Superior|Ley de Creación|Público|Público|13/12/2008|Escuela Militar de Chorrillos “Coronel Francisco Bolognesi”
+160000851|ESCUELA NACIONAL DE ADMINISTRACION PUBLICA ENAP|Escuela Superior|Ley de Creación|Pública|Público|09/07/2014|Escuela Nacional de Administración Pública (ENAP)
+160000846|ESCUELA NACIONAL DE ARTE CARLOS BACA FLOR DE AREQUIPA|Escuela Superior|Ley de Creación|Pública|Público|14/04/2012|Escuela Nacional de Arte Carlos Baca Flor de Arequipa
+160000853|ESCUELA NACIONAL DE CONTROL|Escuela Superior|Ley de Creación|Pública|Público|23/07/2002|Escuela Nacional de Control
+160000807|ESCUELA NACIONAL DE MARINA MERCANTE ALMIRANTE MIGUEL GRAU|Escuela Superior|Ley de Creación|Pública|Público|13/12/2008|"Escuela Nacional de Marina Mercante ""Almirante Miguel Grau"""
+16000852A|ESCUELA NACIONAL DE SALUD PUBLICA|Escuela Superior|Ley de Creación|Pública|Público|13/12/2008|Escuela Nacional de Salud Pública
+160000803|ESCUELA NACIONAL SUPERIOR AUTONOMA DE BELLAS ARTES DEL PERU|Escuela Superior|Ley de Creación|Pública|Público|13/12/2008|Escuela Nacional Superior Autónoma de Bellas Artes del Perú
+160000825|ESCUELA NACIONAL SUPERIOR DE ARTE DRAMATICO GUILLERMO UGARTE CHAMORRO|Escuela Superior|Ley de Creación|Pública|Público|11/12/2010|"Escuela Nacional Superior de Arte Dramático ""Guillermo Ugarte Chamorro"""
+160000838|ESCUELA NACIONAL SUPERIOR DE BALLET|Escuela Superior|Ley de Creación|Pública|Público|11/12/2010|Escuela Nacional Superior de Ballet
+160000806|ESCUELA NACIONAL SUPERIOR DE FOLKLORE JOSE MARIA ARGUEDAS|Escuela Superior|Ley de Creación|Pública|Público|13/12/2008|Escuela Nacional Superior de Folklore José María Arguedas
+160000808|ESCUELA NAVAL DEL PERU|Escuela Superior|Ley de Creación|Público|Público|13/12/2008|Escuela Naval del Perú
+160000804|ESCUELA SUPERIOR AUTONOMA DE BELLAS ARTES DIEGO QUISPE TITO DEL CUSCO|Escuela Superior|Ley de Creación|Pública|Público|13/12/2008|"Escuela Superior Autónoma de Bellas Artes ""Diego Quispe Tito"" del Cusco"
+160000817|ESCUELA SUPERIOR DE ARTE DRAMATICO VIRGILIO RODRIGUEZ NACHE|Escuela Superior|Ley de Creación|Pública|Público|08/10/2010|"Escuela Superior de Arte Dramático ""Virgilio Rodríguez Nache"""
+160000839|ESCUELA SUPERIOR DE ARTE PUBLICA IGNACIO MERINO DE PIURA|Escuela Superior|Ley de Creación|Pública|Público|03/06/2011|Escuela Superior de Arte Pública Ignacio Merino de Piura
+160000837|ESCUELA SUPERIOR DE FORMACION ARTISTICA CONSERVATORIO DE LIMA JOSAFAT ROEL PINEDA|Escuela Superior|Ley de Creación|Asociativa- Sin fines de lucro|Privado|27/07/2011|Escuela Superior de Formación Artística Conservatorio de Lima Josafat Roel Pineda
+160000848|ESCUELA SUPERIOR DE FORMACION ARTISTICA DEL DISTRITO DE SAN PEDRO DE CAJAS|Escuela Superior|Ley de Creación|Público|Público|09/07/2014|Escuela Superior de Formación Artística del Distrito de San Pedro de Cajas
+160000835|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA CONDORCUNCA DE AYACUCHO|Escuela Superior|Ley de Creación|Pública|Público|03/06/2011|"Escuela Superior de Formación Artística Pública ""Condorcunca de Ayacucho"""
+160000816|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA DE ANCASH ESFAP ANCASH|Escuela Superior|Ley de Creación|Pública|Público|03/07/2010|Escuela Superior de Formación Artística Pública de Áncash (ESFAP-ANCASH)
+160000836|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA DE JULIACA ESFAP JULIACA|Escuela Superior|Ley de Creación|Pública|Público|03/06/2011|Escuela Superior de Formación Artística Pública de Juliaca (ESFAP-Juliaca)
+160000826|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA DE PUNO ESFAP PUNO|Escuela Superior|Ley de Creación|Pública|Público|03/06/2011|Escuela Superior de Formación Artística Pública de Puno (ESFAP-PUNO)
+160000832|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA ERNESTO LOPEZ MINDREAU|Escuela Superior|Ley de Creación|Pública|Público|27/07/2011|"Escuela Superior de Formación Artística Pública ""Ernesto López Mindreau"""
+160000830|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA FELIPE GUAMAN POMA DE AYALA DE AYACUCHO|Escuela Superior|Ley de Creación|Pública|Público|03/06/2011|"Escuela Superior de Formación Artística Pública ""Felipe Guamán Poma de Ayala de Ayacucho"""
+160000841|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA FRANCISCO LASO DE TACNA|Escuela Superior|Ley de Creación|Pública|Público|03/06/2011|"Escuela Superior de Formación Artística Pública ""Francisco Laso"" de Tacna"
+160000818|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA MACEDONIO DE LA TORRE|Escuela Superior|Ley de Creación|Pública|Público|08/10/2010|"Escuela Superior de Formación Artística Pública ""Macedonio de la Torre"""
+160000847|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA MARIO URTEAGA ALVARADO DE CAJAMARCA|Escuela Superior|Ley de Creación|Pública|Público|09/07/2014|Escuela Superior de Formación Artística Pública Mario Urteaga Alvarado de Cajamarca
+160000833|ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA PILCUYO ILAVE DE PUNO|Escuela Superior|Ley de Creación|Pública|Público|27/07/2011|Escuela Superior de Formación Artística Pública Pilcuyo - Ilave de Puno
+160000827|ESCUELA SUPERIOR DE FORMACION ARTISTICA SERVULO GUTIERREZ ALARCON DE ICA|Escuela Superior|Ley de Creación|Pública|Público|03/06/2011|Escuela Superior de Formación Artística Sérvulo Gutiérrez Alarcón de Ica
+160000823|ESCUELA SUPERIOR DE GUERRA AEREA|Escuela Superior|Ley de Creación|Pública|Público|13/12/2008|Escuela Superior de Guerra Aérea
+160000824|ESCUELA SUPERIOR DE GUERRA DEL EJERCITO|Escuela Superior|Ley de Creación|Público|Público|13/12/2008|Escuela Superior de Guerra del Ejército
+160000822|ESCUELA SUPERIOR DE GUERRA NAVAL|Escuela Superior|Ley de Creación|Pública|Público|13/12/2008|Escuela Superior de Guerra Naval
+160000828|ESCUELA SUPERIOR DE MUSICA PUBLICA FRANCISCO PEREZ ANAMPA|Escuela Superior|Ley de Creación|Pública|Público|03/06/2011|Escuela Superior de Música Pública Francisco Pérez Anampa
+160000840|ESCUELA SUPERIOR DE MUSICA PUBLICA JOSE MARIA VALLE RIESTRA DE PIURA|Escuela Superior|Ley de Creación|Pública|Público|03/06/2011|Escuela Superior de Música Pública José María Valle Riestra de Piura
+260000849|FACULTAD DE FILOSOFIA REDEMPTORIS MATER|Escuela Superior|Ley de Creación|Asociativa- Sin fines de lucro|Privado|09/07/2014|Facultad de Filosofía Redemptoris Mater
+26000149A|FACULTAD DE TEOLOGIA PONTIFICIA Y CIVIL DE LIMA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|12/05/1550|Facultad de Teología Pontificia y Civil de Lima
+260000850|FACULTAD DE TEOLOGIA REDEMPTORIS MATER|Escuela Superior|Ley de Creación|Asociativa- Sin fines de lucro|Privado|09/07/2014|Facultad de Teología Redemptoris Mater
+26000063A|GRUPO EDUCATIVO UNIVERSIDAD PRIVADA DE ICA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Grupo Educativo Universidad Privada de Ica S.A.C.
+160000813|INSTITUTO CIENTIFICO Y TECNOLOGICO DEL EJERCITO|Instituto|Ley de Creación|Público|Público|23/04/1980|Instituto Científico y Tecnológico del Ejército
+|INSTITUTO PEDAGOGICO NACIONAL DE MONTERRICO|Escuela Superior|Licenciada por MINEDU|Público|Público||Instituto Pedagógico Nacional de Monterrico
+160000845|INSTITUTO SUPERIOR DE MUSICA PUBLICO ACOLLA JAUJA JUNIN|Instituto|Ley de Creación|Pública|Público|27/07/2011|Instituto Superior de Música Público Acolla-Jauja-Junín
+160000815|INSTITUTO SUPERIOR DE MUSICA PUBLICO DANIEL ALOMIA ROBLES DE HUANUCO|Instituto|Ley de Creación|Pública|Público|24/11/2009|Instituto Superior de Música Público Daniel Alomía Robles de Huánuco
+160000842|INSTITUTO SUPERIOR DE MUSICA PUBLICO LEANDRO ALVINA MIRANDA DEL CUSCO|Instituto|Ley de Creación|Pública|Público|03/06/2011|Instituto Superior de Música Público Leandro Alviña Miranda del Cusco
+260000008|PONTIFICIA UNIVERSIDAD CATOLICA DEL PERU|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|24/03/1917|Pontificia Universidad Católica del Perú
+260000059|UNIVERSIDAD ALAS PERUANAS S A|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Alas Peruanas S.A.
+260000039|UNIVERSIDAD ANDINA DEL CUSCO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|23/05/1984|Universidad Andina del Cusco
+260000036|UNIVERSIDAD ANDINA NESTOR CACERES VELASQUEZ|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado||Universidad Andina Néstor Cáceres Velásquez
+260000080|UNIVERSIDAD ANTONIO RUIZ DE MONTOYA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|05/03/2003|Universidad Antonio Ruiz de Montoya
+26000087A|UNIVERSIDAD AUTONOMA DE ICA S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|29/05/2006|Universidad Autónoma de Ica S.A.C.
+260000096|UNIVERSIDAD AUTONOMA DEL PERU S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|12/12/2007|Universidad Autónoma del Perú S.A.C.
+260000115|UNIVERSIDAD AUTONOMA SAN FRANCISCO S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Autónoma San Francisco S.A.C.
+260000015|UNIVERSIDAD CATOLICA DE SANTA MARIA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|06/12/1961|Universidad Católica de Santa María
+26000074A|UNIVERSIDAD CATOLICA DE TRUJILLO BENEDICTO XVI|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|13/11/2000|Universidad Católica de Trujillo Benedicto XVI
+26000053A|UNIVERSIDAD CATOLICA LOS ANGELES DE CHIMBOTE|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|10/06/1985|Universidad Católica Los Ángeles de Chimbote
+260000062|UNIVERSIDAD CATOLICA SAN PABLO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|10/01/1997|Universidad Católica San Pablo
+260000069|UNIVERSIDAD CATOLICA SANTO TORIBIO DE MOGROVEJO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|14/10/1998|Universidad Católica Santo Toribio de Mogrovejo
+260000071|UNIVERSIDAD CATOLICA SEDES SAPIENTIAE|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|31/05/1998|Universidad Católica Sedes Sapientiae
+260000052|UNIVERSIDAD CESAR VALLEJO S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|12/11/1991|Universidad César Vallejo S.A.C.
+260000111|UNIVERSIDAD CIENCIAS DE LA SALUD S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Ciencias de la Salud S.A.C.
+26000050A|UNIVERSIDAD CIENTIFICA DEL PERU|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado||Universidad Científica del Perú
+260000068|UNIVERSIDAD CIENTIFICA DEL SUR S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|05/02/1998|Universidad Científica del Sur S.A.C.
+26000067A|UNIVERSIDAD CONTINENTAL DE CIENCIA E INGENIERIA|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|30/06/1998|Universidad Continental de Ciencia e Ingeniería
+26000067A|UNIVERSIDAD CONTINENTAL S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|30/06/1998|Universidad Continental S.A.C.
+260000112|UNIVERSIDAD DE AYACUCHO FEDERICO FROEBEL S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad de Ayacucho Federico Froebel S.A.C.
+260000108|UNIVERSIDAD DE CIENCIAS Y ARTES DE AMERICA LATINA S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|14/01/2010|Universidad de Ciencias y Artes de América Latina S.A.C.
+260000047|UNIVERSIDAD DE HUANUCO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|19/06/1989|Universidad de Huánuco
+260000132|UNIVERSIDAD DE INGENIERIA Y TECNOLOGIA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|12/08/2011|Universidad de Ingeniería y Tecnología
+|UNIVERSIDAD DE LAMBAYEQUE S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad de Lambayeque S.A.C.
+260000018|UNIVERSIDAD DE LIMA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|25/04/1962|Universidad de Lima
+260000029|UNIVERSIDAD DE PIURA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|02/06/1968|Universidad de Piura
+260000019|UNIVERSIDAD DE SAN MARTIN DE PORRES|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|17/05/1962|Universidad de San Martín de Porres
+260000017|UNIVERSIDAD DEL PACIFICO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|28/02/1962|Universidad del Pacífico
+260000079|UNIVERSIDAD ESAN|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|10/07/2003|Universidad ESAN
+260000020|UNIVERSIDAD FEMENINA DEL SAGRADO CORAZON|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|24/12/1962|Universidad Femenina del Sagrado Corazón
+260000144|UNIVERSIDAD GLOBAL DEL CUSCO S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Global del Cusco S.A.C.
+260000024|UNIVERSIDAD INCA GARCILASO DE LA VEGA ASOCIACION CIVIL|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado||Universidad Inca Garcilaso de la Vega Asociación Civil
+260000117|UNIVERSIDAD INTERAMERICANA PARA EL DESARROLLO S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|08/04/2010|Universidad Interamericana para el Desarrollo S.A.C.
+26000100A|UNIVERSIDAD JAIME BAUSATE Y MEZA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|13/11/2008|Universidad Jaime Bausate y Meza
+26000048A|UNIVERSIDAD JOSE CARLOS MARIATEGUI|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|24/12/1989|Universidad José Carlos Mariátegui
+260000133|UNIVERSIDAD LA SALLE|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|12/08/2011|Universidad La Salle
+260000134|UNIVERSIDAD LATINOAMERICANA CIMA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Latinoamericana CIMA S.A.C.
+260000104|UNIVERSIDAD LE CORDON BLEU S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|08/05/2009|Universidad Le Cordon Bleu S.A.C.
+260000049|UNIVERSIDAD MARCELINO CHAMPAGNAT|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|05/01/1990|Universidad Marcelino Champagnat
+260000136|UNIVERSIDAD MARIA AUXILIADORA S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|22/12/2011|Universidad María Auxiliadora S.A.C.
+260000141|UNIVERSIDAD MARITIMA DEL PERU S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Marítima del Perú S.A.C.
+160000022|UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA|Universidad|Licenciada|Pública|Público|17/02/1964|Universidad Nacional Agraria de la Selva
+160000007|UNIVERSIDAD NACIONAL AGRARIA LA MOLINA|Universidad|Licenciada|Pública|Público|08/04/1960|Universidad Nacional Agraria La Molina
+160000075|UNIVERSIDAD NACIONAL AMAZONICA DE MADRE DE DIOS|Universidad|Licenciada|Pública|Público|05/07/2000|Universidad Nacional Amazónica de Madre de Dios
+160000127|UNIVERSIDAD NACIONAL AUTONOMA ALTOANDINA DE TARMA|Universidad|Licenciada|Pública|Público|14/01/2011|Universidad Nacional Autónoma Altoandina de Tarma
+160000126|UNIVERSIDAD NACIONAL AUTONOMA DE ALTO AMAZONAS|Universidad|Licenciada|Pública|Público|11/01/2011|Universidad Nacional Autónoma de Alto Amazonas
+160000120|UNIVERSIDAD NACIONAL AUTONOMA DE CHOTA|Universidad|Licenciada|Pública|Público|11/05/2010|Universidad Nacional Autónoma de Chota
+160000128|UNIVERSIDAD NACIONAL AUTONOMA DE HUANTA|Universidad|Licenciada|Pública|Público|28/01/2011|Universidad Nacional Autónoma de Huanta
+160000138|UNIVERSIDAD NACIONAL AUTONOMA DE TAYACAJA DANIEL HERNANDEZ MORILLO|Universidad|Licenciada|Pública|Público|22/06/2011|Universidad Nacional Autónoma de Tayacaja Daniel Hernández Morillo
+160000139|UNIVERSIDAD NACIONAL CIRO ALEGRIA|Universidad|Licenciada|Pública|Público|17/07/2011|Universidad Nacional Ciro Alegría
+160000026|UNIVERSIDAD NACIONAL DANIEL ALCIDES CARRION|Universidad|Licenciada|Pública|Público|23/04/1965|Universidad Nacional Daniel Alcides Carrión
+160000121|UNIVERSIDAD NACIONAL DE BARRANCA|Universidad|Licenciada|Pública|Público|06/07/2010|Universidad Nacional de Barranca
+160000016|UNIVERSIDAD NACIONAL DE CAJAMARCA|Universidad|Licenciada|Pública|Público|13/02/1962|Universidad Nacional de Cajamarca
+160000122|UNIVERSIDAD NACIONAL DE CANETE|Universidad|Licenciada|Pública|Público|22/12/2009|Universidad Nacional de Cañete
+160000025|UNIVERSIDAD NACIONAL DE EDUCACION ENRIQUE GUZMAN Y VALLE|Universidad|Licenciada|Pública|Público|23/04/1965|Universidad Nacional de Educación Enrique Guzmán y Valle
+160000106|UNIVERSIDAD NACIONAL DE FRONTERA|Universidad|Licenciada|Pública|Público|05/08/2010|Universidad Nacional de Frontera
+160000051|UNIVERSIDAD NACIONAL DE HUANCAVELICA|Universidad|Licenciada|Pública|Público|20/06/1990|Universidad Nacional de Huancavelica
+160000006|UNIVERSIDAD NACIONAL DE INGENIERIA|Universidad|Licenciada|Pública|Público|18/03/1876|Universidad Nacional de Ingeniería
+160000101|UNIVERSIDAD NACIONAL DE JAEN|Universidad|Licenciada|Pública|Público|12/12/2008|Universidad Nacional de Jaén
+160000098|UNIVERSIDAD NACIONAL DE JULIACA|Universidad|Licenciada|Pública|Público|25/07/2007|Universidad Nacional de Juliaca
+160000011|UNIVERSIDAD NACIONAL DE LA AMAZONIA PERUANA|Universidad|Licenciada|Pública|Público|14/01/1961|Universidad Nacional de la Amazonía Peruana
+160000095|UNIVERSIDAD NACIONAL DE MOQUEGUA|Universidad|Licenciada|Pública|Público|24/05/2005|Universidad Nacional de Moquegua
+160000013|UNIVERSIDAD NACIONAL DE PIURA|Universidad|Licenciada|Pública|Público|03/03/1961|Universidad Nacional de Piura
+160000005|UNIVERSIDAD NACIONAL DE SAN AGUSTIN DE AREQUIPA|Universidad|Licenciada|Pública|Público|11/11/1828|Universidad Nacional de San Agustín de Arequipa
+160000003|UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO|Universidad|Licenciada|Pública|Público|01/06/1692|Universidad Nacional de San Antonio Abad del Cusco
+160000002|UNIVERSIDAD NACIONAL DE SAN CRISTOBAL DE HUAMANGA|Universidad|Licenciada|Pública|Público|03/07/1677|Universidad Nacional de San Cristóbal de Huamanga
+160000034|UNIVERSIDAD NACIONAL DE SAN MARTIN|Universidad|Licenciada|Pública|Público|18/12/1979|Universidad Nacional de San Martín
+160000004|UNIVERSIDAD NACIONAL DE TRUJILLO|Universidad|Licenciada|Pública|Público|10/05/1824|Universidad Nacional de Trujillo
+160000041|UNIVERSIDAD NACIONAL DE TUMBES|Universidad|Licenciada|Pública|Público|23/06/1984|Universidad Nacional de Tumbes
+160000035|UNIVERSIDAD NACIONAL DE UCAYALI|Universidad|Licenciada|Pública|Público|18/12/1979|Universidad Nacional de Ucayali
+160000012|UNIVERSIDAD NACIONAL DEL ALTIPLANO|Universidad|Licenciada|Pública|Público|29/08/1856|Universidad Nacional del Altiplano
+160000027|UNIVERSIDAD NACIONAL DEL CALLAO|Universidad|Licenciada|Pública|Público|02/09/1966|Universidad Nacional del Callao
+160000010|UNIVERSIDAD NACIONAL DEL CENTRO DEL PERU|Universidad|Licenciada|Pública|Público|16/12/1959|Universidad Nacional del Centro del Perú
+160000042|UNIVERSIDAD NACIONAL DEL SANTA|Universidad|Licenciada|Pública|Público|20/12/1984|Universidad Nacional del Santa
+160000021|UNIVERSIDAD NACIONAL FEDERICO VILLARREAL|Universidad|Licenciada|Pública|Público|30/10/1963|Universidad Nacional Federico Villarreal
+160000023|UNIVERSIDAD NACIONAL HERMILIO VALDIZAN DE HUANUCO|Universidad|Licenciada|Pública|Público|21/02/1964|Universidad Nacional Hermilio Valdizán de Huánuco
+160000084|UNIVERSIDAD NACIONAL INTERCULTURAL DE LA AMAZONIA|Universidad|Licenciada|Pública|Público|10/12/1999|Universidad Nacional Intercultural de la Amazonía
+160000124|UNIVERSIDAD NACIONAL INTERCULTURAL DE LA SELVA CENTRAL JUAN SANTOS ATAHUALPA|Universidad|Licenciada|Pública|Público|17/11/2010|Universidad Nacional Intercultural de la Selva Central Juan Santos Atahualpa
+160000125|UNIVERSIDAD NACIONAL INTERCULTURAL DE QUILLABAMBA|Universidad|Licenciada|Pública|Público|30/11/2010|Universidad Nacional Intercultural de Quillabamba
+160000123|UNIVERSIDAD NACIONAL INTERCULTURAL FABIOLA SALAZAR LEGUIA DE BAGUA|Universidad|Licenciada|Pública|Público|18/11/2010|Universidad Nacional Intercultural Fabiola Salazar Leguía de Bagua
+160000032|UNIVERSIDAD NACIONAL JORGE BASADRE GROHMANN|Universidad|Licenciada|Pública|Público|26/08/1971|Universidad Nacional Jorge Basadre Grohmann
+160000028|UNIVERSIDAD NACIONAL JOSE FAUSTINO SANCHEZ CARRION|Universidad|Licenciada|Pública|Público|31/12/1968|Universidad Nacional José Faustino Sánchez Carrión
+160000089|UNIVERSIDAD NACIONAL JOSE MARIA ARGUEDAS|Universidad|Licenciada|Pública|Público|29/10/2004|Universidad Nacional José María Arguedas
+160000001|UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS|Universidad|Licenciada|Pública|Público|12/05/1551|Universidad Nacional Mayor de San Marcos
+160000077|UNIVERSIDAD NACIONAL MICAELA BASTIDAS DE APURIMAC|Universidad|Licenciada|Pública|Público|26/09/2000|Universidad Nacional Micaela Bastidas de Apurímac
+160000031|UNIVERSIDAD NACIONAL PEDRO RUIZ GALLO|Universidad|Licenciada|Pública|Público|17/03/1970|Universidad Nacional Pedro Ruiz Gallo
+160000009|UNIVERSIDAD NACIONAL SAN LUIS GONZAGA|Universidad|Licenciada|Pública|Público|20/12/1955|Universidad Nacional San Luis Gonzaga
+160000009|UNIVERSIDAD NACIONAL SAN LUIS GONZAGA DE ICA|Universidad|Licenciada|Público|Público|20/12/1955|Universidad Nacional San Luis Gonzaga de Ica
+160000033|UNIVERSIDAD NACIONAL SANTIAGO ANTUNEZ DE MAYOLO|Universidad|Licenciada|Pública|Público|24/05/1977|Universidad Nacional Santiago Antúnez de Mayolo
+16000088A|UNIVERSIDAD NACIONAL TECNOLOGICA DE LIMA SUR|Universidad|Licenciada|Pública|Público|10/01/2001|Universidad Nacional Tecnológica de Lima Sur
+160000076|UNIVERSIDAD NACIONAL TORIBIO RODRIGUEZ DE MENDOZA DE AMAZONAS|Universidad|Licenciada|Pública|Público|18/09/2000|Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas
+260000082|UNIVERSIDAD PARA EL DESARROLLO ANDINO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|12/06/2002|Universidad para el Desarrollo Andino
+260000044|UNIVERSIDAD PARTICULAR DE CHICLAYO|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado||Universidad Particular de Chiclayo
+260000114|UNIVERSIDAD PERUANA AUSTRAL DEL CUSCO S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Peruana Austral del Cusco S.A.C.
+260000014|UNIVERSIDAD PERUANA CAYETANO HEREDIA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|22/09/1961|Universidad Peruana Cayetano Heredia
+|UNIVERSIDAD PERUANA DE ARTE ORVAL S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Peruana de Arte Orval S.A.C.
+260000054|UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|05/01/1994|Universidad Peruana de Ciencias Aplicadas S.A.C.
+260000081|UNIVERSIDAD PERUANA DE CIENCIAS E INFORMATICA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Peruana de Ciencias e Informática S.A.C.
+260000093|UNIVERSIDAD PERUANA DE INTEGRACION GLOBAL S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Peruana de Integración Global S.A.C.
+260000113|UNIVERSIDAD PERUANA DE INVESTIGACION Y NEGOCIOS S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Peruana de Investigación y Negocios S.A.C.
+260000078|UNIVERSIDAD PERUANA DE LAS AMERICAS S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|14/08/2002|Universidad Peruana de las Américas S.A.C.
+260000102|UNIVERSIDAD PERUANA DEL CENTRO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|11/03/2009|Universidad Peruana del Centro
+260000094|UNIVERSIDAD PERUANA DEL ORIENTE S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Peruana del Oriente S.A.C.
+260000037|UNIVERSIDAD PERUANA LOS ANDES|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|30/12/1983|Universidad Peruana Los Andes
+260000145|UNIVERSIDAD PERUANA SANTO TOMAS DE AQUINO DE CIENCIA E INTEGRACION S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Peruana Santo Tomás de Aquino de Ciencia e Integración S.A.C.
+260000092|UNIVERSIDAD PERUANA SIMON BOLIVAR S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Peruana Simón Bolívar S.A.C.
+260000038|UNIVERSIDAD PERUANA UNION|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|30/12/1983|Universidad Peruana Unión
+26000137A|UNIVERSIDAD POLITECNICA AMAZONICA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Politécnica Amazónica S.A.C.
+260000046|UNIVERSIDAD PRIVADA ANTENOR ORREGO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|26/07/1988|Universidad Privada Antenor Orrego
+260000070|UNIVERSIDAD PRIVADA ANTONIO GUILLERMO URRELO S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Privada Antonio Guillermo Urrelo S.A.C.
+260000103|UNIVERSIDAD PRIVADA ARZOBISPO LOAYZA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Privada Arzobispo Loayza S.A.C.
+260000135|UNIVERSIDAD PRIVADA AUTONOMA DEL SUR S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Privada Autónoma del Sur S.A.C.
+260000052|UNIVERSIDAD PRIVADA CESAR VALLEJO|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|12/11/1991|Universidad Privada César Vallejo
+260000105|UNIVERSIDAD PRIVADA DE HUANCAYO FRANKLIN ROOSEVELT S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|20/11/2009|Universidad Privada de Huancayo Franklin Roosevelt S.A.C.
+26000110A|UNIVERSIDAD PRIVADA DE LA SELVA PERUANA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Privada de la Selva Peruana S.A.C.
+260000086|UNIVERSIDAD PRIVADA DE PUCALLPA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Privada de Pucallpa S.A.C.
+260000043|UNIVERSIDAD PRIVADA DE TACNA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|03/01/1985|Universidad Privada de Tacna
+260000090|UNIVERSIDAD PRIVADA DE TRUJILLO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|06/10/2011|Universidad Privada de Trujillo
+260000055|UNIVERSIDAD PRIVADA DEL NORTE S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|03/01/1994|Universidad Privada del Norte S.A.C.
+260000099|UNIVERSIDAD PRIVADA JUAN MEJIA BACA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Privada Juan Mejía Baca S.A.C.
+|UNIVERSIDAD PRIVADA JUAN PABLO II S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Privada Juan Pablo II S.A.C.
+|UNIVERSIDAD PRIVADA LEONARDO DA VINCI S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Privada Leonardo Da Vinci S.A.C.
+260000142|UNIVERSIDAD PRIVADA LIDER PERUANA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Privada Líder Peruana S.A.C.
+260000061|UNIVERSIDAD PRIVADA NORBERT WIENER S A|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|09/12/1996|Universidad Privada Norbert Wiener S.A.
+260000091|UNIVERSIDAD PRIVADA SAN CARLOS S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Privada San Carlos S.A.C.
+260000064|UNIVERSIDAD PRIVADA SAN JUAN BAUTISTA S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|19/03/1997|Universidad Privada San Juan Bautista S.A.C.
+260000085|UNIVERSIDAD PRIVADA SERGIO BERNALES S A|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Privada Sergio Bernales S.A.
+260000083|UNIVERSIDAD PRIVADA TELESUP S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Privada Telesup S.A.C.
+260000030|UNIVERSIDAD RICARDO PALMA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|01/07/1969|Universidad Ricardo Palma
+260000116|UNIVERSIDAD SAN ANDRES S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad San Andrés S.A.C.
+260000057|UNIVERSIDAD SAN IGNACIO DE LOYOLA S A|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|07/12/1995|Universidad San Ignacio de Loyola S.A.
+260000057|UNIVERSIDAD SAN IGNACIO DE LOYOLA S R L|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|07/12/1995|Universidad San Ignacio de Loyola S.R.L.
+26000045A|UNIVERSIDAD SAN PEDRO|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado||Universidad San Pedro
+260000140|UNIVERSIDAD SANTO DOMINGO DE GUZMAN S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado||Universidad Santo Domingo de Guzmán S.A.C.
+260000148|UNIVERSIDAD SEMINARIO BIBLICO ANDINO|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado||Universidad Seminario Bíblico Andino
+260000147|UNIVERSIDAD SEMINARIO EVANGELICO DE LIMA|Universidad|Licencia Denegada|Asociativa- Sin fines de lucro|Privado||Universidad Seminario Evangélico de Lima
+260000072|UNIVERSIDAD SENOR DE SIPAN S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|05/07/1999|Universidad Señor de Sipán S.A.C.
+260000040|UNIVERSIDAD TECNOLOGICA DE LOS ANDES|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|07/06/1984|Universidad Tecnológica de los Andes
+260000065|UNIVERSIDAD TECNOLOGICA DEL PERU S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|08/09/1997|Universidad Tecnológica del Perú S.A.C.
