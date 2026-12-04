@@ -42549,7 +42549,7 @@ Universidad César Vallejo S.A.C.|Privado|Masculino|78|DOCTORADO EN GESTION PUBL
 Universidad César Vallejo S.A.C.|Privado|Masculino|79|MAESTRIA EN DERECHO PENAL Y PROCESAL PENAL|Maestría|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
 Universidad César Vallejo S.A.C.|Privado|Masculino|80|MAESTRIA EN DERECHO PENAL Y PROCESAL PENAL|Maestría|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
 Universidad César Vallejo S.A.C.|Privado|Masculino||DOCTORADO EN EDUCACION|Doctorado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|33|PROGRAMA DE MAESTRIA EN DERECHO CON MENCION EN CIENCIAS PENALES|Maestría|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|33|PROGRAMA DE MAESTRIA EN DERECHO CON MENCION EN CIENCIAS PENALES|Maestría|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|47|PROGRAMA DE MAESTRIA EN CIENCIAS CONTABLES Y FINANCIERAS CON MENCION EN AUDITORIA INTEGRAL|Maestría|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|51|MAESTRIA EN ADMINISTRACION Y GESTION ESTRATEGICA CON MENCION EN GESTION EDUCATIVA|Maestría|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|54|PROGRAMA DE MAESTRIA EN CIENCIAS CON MENCION EN INGENIERIA AMBIENTAL|Maestría|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|1|Con correspondencia
@@ -43213,24 +43213,24 @@ Universidad San Ignacio de Loyola S.R.L.|Privado|Femenino|52|DOCTORADO EN NUTRIC
 Universidad San Ignacio de Loyola S.R.L.|Privado|Masculino|38|DOCTORADO EN NUTRICION Y ALIMENTOS|Doctorado|9|Salud y bienestar|918|Nutrición|1|Con correspondencia
 Universidad San Ignacio de Loyola S.R.L.|Privado|Masculino|56|DOCTORADO EN NUTRICION Y ALIMENTOS|Doctorado|9|Salud y bienestar|918|Nutrición|1|Con correspondencia
 Universidad San Ignacio de Loyola S.R.L.|Privado|Masculino|61|DOCTORADO EN NUTRICION Y ALIMENTOS|Doctorado|9|Salud y bienestar|918|Nutrición|1|Con correspondencia
-Universidad San Pedro|Privado|Femenino|38|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|131|Educación Superior y Tecnológica|2|Con correspondencia
-Universidad San Pedro|Privado|Femenino|40|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|131|Educación Superior y Tecnológica|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|38|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|124|Educación Superior y Tecnológica|2|Con correspondencia
+Universidad San Pedro|Privado|Femenino|40|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|124|Educación Superior y Tecnológica|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|41|MAESTRIA EN CIENCIAS DE LA SALUD CON MENCION EN GESTION DE LOS SERVICIOS DE SALUD|Maestría|9|Salud y bienestar|919|Otros Programas en Salud|1|Con correspondencia
-Universidad San Pedro|Privado|Femenino|42|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|131|Educación Superior y Tecnológica|1|Con correspondencia
-Universidad San Pedro|Privado|Femenino|43|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA Y GESTION DE LA CALIDAD|Maestría|1|Educación|191|Gestión y Calidad Educativa|1|Con correspondencia
-Universidad San Pedro|Privado|Femenino|44|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|131|Educación Superior y Tecnológica|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|42|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|124|Educación Superior y Tecnológica|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|43|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA Y GESTION DE LA CALIDAD|Maestría|1|Educación|141|Gestión y Calidad Educativa|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|44|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|124|Educación Superior y Tecnológica|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|45|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA E INVESTIGACION PEDAGOGICA|Maestría|1|Educación|124|Educación Superior y Tecnológica|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|47|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA E INVESTIGACION PEDAGOGICA|Maestría|1|Educación|124|Educación Superior y Tecnológica|1|Con correspondencia
-Universidad San Pedro|Privado|Femenino|47|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|131|Educación Superior y Tecnológica|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|47|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|124|Educación Superior y Tecnológica|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|50|MAESTRIA EN DERECHO CON MENCION EN DERECHO CIVIL EMPRESARIAL|Maestría|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|50|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|131|Educación Superior y Tecnológica|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|54|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA Y GESTION DE LA CALIDAD|Maestría|1|Educación|191|Gestión y Calidad Educativa|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|50|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA Y GESTION EDUCATIVA|Maestría|1|Educación|124|Educación Superior y Tecnológica|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|54|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA Y GESTION DE LA CALIDAD|Maestría|1|Educación|141|Gestión y Calidad Educativa|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|54|MAESTRIA EN GESTION PUBLICA|Maestría|4|Ciencias Administrativas y Derecho|417|Administración Pública|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|59|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA Y GESTION DE LA CALIDAD|Maestría|1|Educación|191|Gestión y Calidad Educativa|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|59|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA Y GESTION DE LA CALIDAD|Maestría|1|Educación|141|Gestión y Calidad Educativa|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|60|MAESTRIA EN EDUCACION CON MENCION EN DOCENCIA UNIVERSITARIA E INVESTIGACION PEDAGOGICA|Maestría|1|Educación|124|Educación Superior y Tecnológica|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|62|MAESTRIA EN DERECHO CON MENCION EN DERECHO PENAL Y CIENCIAS CRIMINOLOGICAS|Maestría|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|62|MAESTRIA EN DERECHO CON MENCION EN DERECHO PENAL Y CIENCIAS CRIMINOLOGICAS|Maestría|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|65|DOCTORADO EN DERECHO|Doctorado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|67|DOCTORADO EN EDUCACION CON MENCION EN GESTION Y CIENCIAS DE LA EDUCACION|Doctorado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|67|DOCTORADO EN EDUCACION CON MENCION EN GESTION Y CIENCIAS DE LA EDUCACION|Doctorado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad de Ingeniería y Tecnología|Privado|Femenino|29|MAESTRIA DE ESPECIALIZACION EN COMPUTER SCIENCE|Maestría|6|Tecnología de la Información y la Comunicación|611|Ciencias de la Computación|1|Con correspondencia
 Universidad de Ingeniería y Tecnología|Privado|Femenino|30|MAESTRIA DE ESPECIALIZACION EN COMPUTER SCIENCE|Maestría|6|Tecnología de la Información y la Comunicación|611|Ciencias de la Computación|1|Con correspondencia
 Universidad de Ingeniería y Tecnología|Privado|Masculino|25|MAESTRIA DE ESPECIALIZACION EN COMPUTER SCIENCE|Maestría|6|Tecnología de la Información y la Comunicación|611|Ciencias de la Computación|1|Con correspondencia

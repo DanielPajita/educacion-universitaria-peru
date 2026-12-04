@@ -68950,7 +68950,7 @@ Facultad de Teología Pontificia y Civil de Lima|Privado|Masculino|33|TEOLOGIA|P
 Facultad de Teología Pontificia y Civil de Lima|Privado|Masculino|34|TEOLOGIA|Pregrado|2|Arte y Humanidades|221|Religión y Teología|3|Con correspondencia
 Facultad de Teología Pontificia y Civil de Lima|Privado|Masculino|35|TEOLOGIA|Pregrado|2|Arte y Humanidades|221|Religión y Teología|2|Con correspondencia
 Facultad de Teología Pontificia y Civil de Lima|Privado|Masculino|36|TEOLOGIA|Pregrado|2|Arte y Humanidades|221|Religión y Teología|2|Con correspondencia
-Facultad de Teología Pontificia y Civil de Lima|Privado|Masculino|39|COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Facultad de Teología Pontificia y Civil de Lima|Privado|Masculino|39|COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Facultad de Teología Pontificia y Civil de Lima|Privado|Masculino|40|TEOLOGIA|Pregrado|2|Arte y Humanidades|221|Religión y Teología|2|Con correspondencia
 Facultad de Teología Pontificia y Civil de Lima|Privado|Masculino|42|TEOLOGIA|Pregrado|2|Arte y Humanidades|221|Religión y Teología|2|Con correspondencia
 Facultad de Teología Pontificia y Civil de Lima|Privado|Masculino|43|TEOLOGIA|Pregrado|2|Arte y Humanidades|221|Religión y Teología|1|Con correspondencia
@@ -69898,7 +69898,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|31|FARMACIA Y B
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|31|INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|31|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|31|INGENIERIA DE MINAS|Pregrado|7|Ingeniería, Industria y Construcción|724|Minería y Extracción|2|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|31|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación|199|Otros Programas en Educación|2|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|31|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación||Campo detallado no determinado|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|31|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|4|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|31|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|32|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|3|Con correspondencia
@@ -69917,7 +69917,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|32|ENFERMERIA|P
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|32|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|12|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|32|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|32|INGENIERIA INDUSTRIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados (excepto alimentos, textil, agro, minas y petróleo)|2|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|32|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|32|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|32|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|4|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|33|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|7|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|33|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|6|Con correspondencia
@@ -69934,8 +69934,8 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|33|EDUCACION SE
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|33|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|33|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|8|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|33|INGENIERIA INDUSTRIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados (excepto alimentos, textil, agro, minas y petróleo)|1|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|33|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|33|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|33|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|33|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|33|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|5|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|33|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|34|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|8|Con correspondencia
@@ -69967,7 +69967,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|35|EDUCACION SE
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|35|EDUCACION SECUNDARIA CON MENCION EN MATEMATICA Y FISICA|Pregrado|1|Educación|121|Educación Secundaria|6|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|35|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|35|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|6|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|35|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|35|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|35|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|36|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|5|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|36|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|5|Con correspondencia
@@ -70022,7 +70022,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|39|EDUCACION SE
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|39|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|39|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|6|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|39|INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|2|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|39|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|39|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|39|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|40|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|40|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
@@ -70059,7 +70059,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|42|EDUCACION SE
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|42|EDUCACION SECUNDARIA CON MENCION EN MATEMATICA Y FISICA|Pregrado|1|Educación|121|Educación Secundaria|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|42|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|42|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|8|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|42|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|42|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|42|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|43|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|4|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|43|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
@@ -70101,7 +70101,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|46|EDUCACION SE
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|46|EDUCACION SECUNDARIA CON MENCION EN LENGUA Y LITERATURA|Pregrado|1|Educación|113|Educación Secundaria|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|46|EDUCACION SECUNDARIA CON MENCION EN MATEMATICA Y FISICA|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|46|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|2|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|46|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|2|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|46|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|47|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|47|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Femenino|47|EDUCACION ESPECIAL|Pregrado|1|Educación|141|Educación Especial|1|Con correspondencia
@@ -70443,7 +70443,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|30|EDUCACION S
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|30|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|4|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|30|INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|30|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|8|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|30|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|30|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|30|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|31|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|4|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|31|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|3|Con correspondencia
@@ -70507,8 +70507,8 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|34|EDUCACION S
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|34|EDUCACION SECUNDARIA CON MENCION EN MATEMATICA Y FISICA|Pregrado|1|Educación|121|Educación Secundaria|10|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|34|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|34|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|3|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|34|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación|199|Otros Programas en Educación|2|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|34|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|34|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación||Campo detallado no determinado|2|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|34|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|34|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|3|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|34|TEOLOGIA|Pregrado|2|Arte y Humanidades|221|Religión y Teología|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|35|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|3|Con correspondencia
@@ -70538,7 +70538,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|36|FARMACIA Y 
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|36|INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|36|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|36|INGENIERIA DE MINAS|Pregrado|7|Ingeniería, Industria y Construcción|724|Minería y Extracción|1|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|36|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|36|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|37|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|4|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|37|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|37|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|6|Con correspondencia
@@ -70553,8 +70553,8 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|37|EDUCACION S
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|37|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|37|INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|37|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|2|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|37|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|37|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|2|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|37|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|37|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|38|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|38|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|38|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|4|Con correspondencia
@@ -70583,8 +70583,8 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|39|EDUCACION S
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|39|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|39|INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|39|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|3|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|39|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|39|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|39|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|39|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|40|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|40|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|4|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|40|EDUCACION FISICA RECREACION Y DEPORTES|Pregrado|1|Educación|151|Educación Física|11|Con correspondencia
@@ -70597,8 +70597,8 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|40|ENFERMERIA|
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|40|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|40|INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|40|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|40|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|40|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|40|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|40|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|40|TEOLOGIA|Pregrado|2|Arte y Humanidades|221|Religión y Teología|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|41|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|41|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|2|Con correspondencia
@@ -70612,7 +70612,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|41|EDUCACION S
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|41|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|41|INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|41|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|41|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación|199|Otros Programas en Educación|2|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|41|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación||Campo detallado no determinado|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|41|TEOLOGIA|Pregrado|2|Arte y Humanidades|221|Religión y Teología|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|42|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|42|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|4|Con correspondencia
@@ -70623,7 +70623,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|42|EDUCACION S
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|42|EDUCACION SECUNDARIA CON MENCION EN LENGUA Y LITERATURA|Pregrado|1|Educación|113|Educación Secundaria|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|42|EDUCACION SECUNDARIA CON MENCION EN MATEMATICA Y FISICA|Pregrado|1|Educación|121|Educación Secundaria|4|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|42|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|42|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|42|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|43|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|43|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|43|EDUCACION FISICA RECREACION Y DEPORTES|Pregrado|1|Educación|151|Educación Física|8|Con correspondencia
@@ -70633,7 +70633,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|43|EDUCACION S
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|43|EDUCACION SECUNDARIA CON MENCION EN MATEMATICA Y FISICA|Pregrado|1|Educación|121|Educación Secundaria|3|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|43|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|43|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|2|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|43|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|43|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|44|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|44|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|44|EDUCACION FISICA RECREACION Y DEPORTES|Pregrado|1|Educación|151|Educación Física|3|Con correspondencia
@@ -70657,7 +70657,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|46|EDUCACION S
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|46|EDUCACION SECUNDARIA CON MENCION EN MATEMATICA Y FISICA|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|46|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|46|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|46|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|46|PROGRAMA DE COMPLEMENTACION PEDAGOGICA PCP|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|47|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|47|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|47|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
@@ -70666,7 +70666,7 @@ Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|47|EDUCACION S
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|47|EDUCACION SECUNDARIA CON MENCION EN MATEMATICA Y FISICA|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|47|INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|47|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|2|Con correspondencia
-Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|47|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
+Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|47|PROGRAMA DE COMPLEMENTACION PEDAGOGICA Y UNIVERSITARIA PCPU|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|47|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|48|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad Católica de Trujillo Benedicto XVI|Privado|Masculino|48|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
@@ -74854,131 +74854,131 @@ Universidad Femenina del Sagrado Corazón|Privado|Femenino|22|EDUCACION ESPECIAL
 Universidad Femenina del Sagrado Corazón|Privado|Femenino|24|EDUCACION ESPECIAL|Pregrado|1|Educación|141|Educación Especial|1|Con correspondencia
 Universidad Femenina del Sagrado Corazón|Privado|Femenino|25|EDUCACION ESPECIAL|Pregrado|1|Educación|141|Educación Especial|1|Con correspondencia
 Universidad Femenina del Sagrado Corazón|Privado|Femenino|26|EDUCACION ESPECIAL|Pregrado|1|Educación|141|Educación Especial|3|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|21|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|22|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|5|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|21|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|22|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|5|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|22|CARRERA PROFESIONAL DE EDUCACION INICIAL|Pregrado|1|Educación|111|Educación Inicial|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|22|CARRERA PROFESIONAL DE PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|23|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|4|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|23|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|4|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|23|CARRERA PROFESIONAL DE INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|23|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|23|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|23|CARRERA PROFESIONAL DE PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|24|CARRERA PROFESIONAL DE CIENCIAS ADMINISTRATIVAS Y MARKETING ESTRATEGICO|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|24|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|5|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|24|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|5|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|24|CARRERA PROFESIONAL DE ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|24|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|24|CARRERA PROFESIONAL DE ODONTOLOGIA|Pregrado|9|Salud y bienestar|911|Odontología|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|25|CARRERA PROFESIONAL DE CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|25|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|26|CARRERA PROFESIONAL DE CIENCIAS ADMINISTRATIVAS Y MARKETING ESTRATEGICO|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|26|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|26|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|26|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|26|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|26|CARRERA PROFESIONAL DE PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|27|CARRERA PROFESIONAL DE ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|27|CARRERA PROFESIONAL DE CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|27|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|27|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|27|CARRERA PROFESIONAL DE INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|27|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|28|CARRERA PROFESIONAL DE CIENCIAS ADMINISTRATIVAS Y MARKETING ESTRATEGICO|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|28|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|28|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|29|CARRERA PROFESIONAL DE CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|29|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|6|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|30|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|29|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|6|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|30|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|30|CARRERA PROFESIONAL DE INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|30|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|30|CARRERA PROFESIONAL DE ODONTOLOGIA|Pregrado|9|Salud y bienestar|911|Odontología|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|31|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|31|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|31|CARRERA PROFESIONAL DE INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|32|INGENIERIA AGRONOMICA|Pregrado|8|Agricultura, Silvicultura, Pesca y Veterinaria|811|Producción Agrícola y Ganadera|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|33|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|34|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|35|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|33|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|3|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|34|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|3|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|35|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|35|CARRERA PROFESIONAL DE ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|35|CARRERA PROFESIONAL DE PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|36|CARRERA PROFESIONAL DE EDUCACION INICIAL|Pregrado|1|Educación|111|Educación Inicial|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|37|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|5|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|39|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|40|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|37|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|5|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|39|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|40|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Femenino|40|CARRERA PROFESIONAL DE ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|42|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|45|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|46|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|47|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|48|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|51|CARRERA PROFESIONAL DE CIENCIAS DE LA EDUCACION CON ESPECIALIDAD EN EDUCACION PRIMARIA|Pregrado|1|Educación|199|Otros Programas en Educación|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Femenino|51|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|22|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|7|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|42|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|45|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|46|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|47|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|48|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|51|CARRERA PROFESIONAL DE CIENCIAS DE LA EDUCACION CON ESPECIALIDAD EN EDUCACION PRIMARIA|Pregrado|1|Educación||Campo detallado no determinado|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Femenino|51|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|22|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|7|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|22|CARRERA PROFESIONAL DE PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|23|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|23|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|3|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|23|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|23|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|23|CARRERA PROFESIONAL DE INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|23|CARRERA PROFESIONAL DE ODONTOLOGIA|Pregrado|9|Salud y bienestar|911|Odontología|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|24|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|24|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|24|CARRERA PROFESIONAL DE INGENIERIA AMBIENTAL|Pregrado|5|Ciencias Naturales, Matemáticas y Estadística|521|Ecología y Medio Ambiente|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|24|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|25|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|25|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|25|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|26|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|26|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|26|CARRERA PROFESIONAL DE INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|27|CARRERA PROFESIONAL DE CIENCIAS ADMINISTRATIVAS Y MARKETING ESTRATEGICO|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|27|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|5|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|27|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|5|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|27|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|27|CARRERA PROFESIONAL DE INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|28|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|28|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|3|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|28|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|28|CARRERA PROFESIONAL DE INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|29|CARRERA PROFESIONAL DE ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|29|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|5|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|29|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|5|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|29|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|30|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|30|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|3|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|30|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|31|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|31|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|31|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|31|CARRERA PROFESIONAL DE INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|32|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|32|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|3|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|33|CARRERA PROFESIONAL DE ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|33|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|33|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|3|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|33|CARRERA PROFESIONAL DE ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|33|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|34|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|34|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|34|CARRERA PROFESIONAL DE ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|34|CARRERA PROFESIONAL DE INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|35|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|35|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|35|CARRERA PROFESIONAL DE ODONTOLOGIA|Pregrado|9|Salud y bienestar|911|Odontología|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|35|INGENIERIA AGRONOMICA|Pregrado|8|Agricultura, Silvicultura, Pesca y Veterinaria|811|Producción Agrícola y Ganadera|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|36|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|36|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|36|CARRERA PROFESIONAL DE INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|37|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|38|CARRERA PROFESIONAL DE CIENCIAS ADMINISTRATIVAS Y MARKETING ESTRATEGICO|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|38|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|39|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|38|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|39|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|39|CARRERA PROFESIONAL DE ODONTOLOGIA|Pregrado|9|Salud y bienestar|911|Odontología|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|40|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|40|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|40|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|41|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|42|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|41|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|42|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|42|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|43|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|44|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|43|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|44|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|44|INGENIERIA AGRONOMICA|Pregrado|8|Agricultura, Silvicultura, Pesca y Veterinaria|811|Producción Agrícola y Ganadera|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|45|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|46|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|4|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|47|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|45|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|46|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|4|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|47|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|48|CARRERA PROFESIONAL DE CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|48|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|48|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|50|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|50|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|50|CARRERA PROFESIONAL DE INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|51|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|53|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|51|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|53|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|54|CARRERA PROFESIONAL DE INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|56|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|58|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|60|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
-Universidad José Carlos Mariátegui|Privado|Masculino|62|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|56|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|58|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|1|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|60|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
+Universidad José Carlos Mariátegui|Privado|Masculino|62|CARRERA PROFESIONAL DE DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho|2|Con correspondencia
 Universidad José Carlos Mariátegui|Privado|Masculino|65|CARRERA PROFESIONAL DE INGENIERIA COMERCIAL|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad Le Cordon Bleu S.A.C.|Privado|Femenino|17|GESTION DE NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|1|Con correspondencia
 Universidad Le Cordon Bleu S.A.C.|Privado|Femenino|18|GESTION DE NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|1|Con correspondencia
@@ -75289,13 +75289,13 @@ Universidad Peruana Unión|Privado|Femenino|17|CONTABILIDAD Y GESTION TRIBUTARIA
 Universidad Peruana Unión|Privado|Femenino|17|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|9|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|18|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|38|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|18|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|42|Con correspondencia
-Universidad Peruana Unión|Privado|Femenino|18|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|2|Con correspondencia
+Universidad Peruana Unión|Privado|Femenino|18|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|2|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|18|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|11|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|18|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|11|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|19|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|6|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|19|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|35|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|19|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|81|Con correspondencia
-Universidad Peruana Unión|Privado|Femenino|19|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|2|Con correspondencia
+Universidad Peruana Unión|Privado|Femenino|19|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|2|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|19|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|24|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|19|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|9|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|20|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|37|Con correspondencia
@@ -75308,29 +75308,29 @@ Universidad Peruana Unión|Privado|Femenino|21|ADMINISTRACION Y NEGOCIOS INTERNA
 Universidad Peruana Unión|Privado|Femenino|21|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|1|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|21|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|39|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|21|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|115|Con correspondencia
-Universidad Peruana Unión|Privado|Femenino|21|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|2|Con correspondencia
-Universidad Peruana Unión|Privado|Femenino|21|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|1|Con correspondencia
+Universidad Peruana Unión|Privado|Femenino|21|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|2|Con correspondencia
+Universidad Peruana Unión|Privado|Femenino|21|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|1|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|21|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|15|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|21|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|8|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|22|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|50|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|22|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|2|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|22|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|22|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|22|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|95|Con correspondencia
-Universidad Peruana Unión|Privado|Femenino|22|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|2|Con correspondencia
+Universidad Peruana Unión|Privado|Femenino|22|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|2|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|22|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|9|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|22|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|2|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|23|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|31|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|23|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|3|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|23|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|14|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|23|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|60|Con correspondencia
-Universidad Peruana Unión|Privado|Femenino|23|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|1|Con correspondencia
+Universidad Peruana Unión|Privado|Femenino|23|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|1|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|23|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|7|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|23|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|4|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|24|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|14|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|24|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|5|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|24|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|10|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|24|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|49|Con correspondencia
-Universidad Peruana Unión|Privado|Femenino|24|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|1|Con correspondencia
+Universidad Peruana Unión|Privado|Femenino|24|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|1|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|24|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|1|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|24|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|5|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|25|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|9|Con correspondencia
@@ -75342,7 +75342,7 @@ Universidad Peruana Unión|Privado|Femenino|26|ADMINISTRACION Y NEGOCIOS INTERNA
 Universidad Peruana Unión|Privado|Femenino|26|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|5|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|26|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|5|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|26|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|25|Con correspondencia
-Universidad Peruana Unión|Privado|Femenino|26|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|1|Con correspondencia
+Universidad Peruana Unión|Privado|Femenino|26|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|1|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|26|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|6|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|27|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|5|Con correspondencia
 Universidad Peruana Unión|Privado|Femenino|27|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|4|Con correspondencia
@@ -75430,87 +75430,87 @@ Universidad Peruana Unión|Privado|Masculino|17|CONTABILIDAD Y GESTION TRIBUTARI
 Universidad Peruana Unión|Privado|Masculino|17|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|5|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|18|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|37|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|18|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|34|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|18|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|1|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|18|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|18|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|6|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|18|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|5|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|19|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|19|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|39|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|19|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|42|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|19|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|2|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|19|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|1|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|19|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|2|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|19|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|19|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|4|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|19|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|3|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|20|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|16|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|20|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|42|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|20|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|69|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|20|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|4|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|20|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|1|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|20|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|4|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|20|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|20|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|4|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|20|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|5|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|21|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|31|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|21|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|21|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|38|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|21|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|66|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|21|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|3|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|21|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|2|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|21|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|3|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|21|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|2|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|21|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|3|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|21|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|4|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|22|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|42|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|22|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|22|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|26|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|22|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|61|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|22|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|3|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|22|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|3|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|22|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|3|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|22|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|3|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|22|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|2|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|22|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|23|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|28|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|23|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|2|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|23|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|21|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|23|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|58|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|23|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|2|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|23|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|1|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|23|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|2|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|23|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|23|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|4|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|23|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|24|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|23|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|24|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|6|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|24|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|15|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|24|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|36|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|24|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|7|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|24|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|7|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|24|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|3|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|24|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|4|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|25|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|21|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|25|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|3|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|25|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|17|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|25|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|23|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|25|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|2|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|25|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|2|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|25|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|2|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|25|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|26|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|9|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|26|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|6|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|26|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|17|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|26|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|4|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|26|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|4|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|26|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|3|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|26|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|27|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|27|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|7|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|27|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|6|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|27|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|17|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|27|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|2|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|27|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|1|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|27|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|2|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|27|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|27|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|2|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|27|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|28|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|3|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|28|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|3|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|28|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|5|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|28|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|21|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|28|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|1|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|28|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|161|Educación Artística|1|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|28|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|1|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|28|EDUCACION ESPECIALIDAD MUSICAL Y ARTES|Pregrado|1|Educación|123|Educación Artística|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|28|EDUCACION PRIMARIA Y PEDAGOGIA TERAPEUTICA|Pregrado|1|Educación|112|Educación Primaria|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|29|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|5|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|29|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|7|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|29|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|5|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|29|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|13|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|29|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|1|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|29|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|29|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|30|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|30|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|6|Con correspondencia
@@ -75525,10 +75525,10 @@ Universidad Peruana Unión|Privado|Masculino|31|EDUCACION PRIMARIA Y PEDAGOGIA T
 Universidad Peruana Unión|Privado|Masculino|32|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|32|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|5|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|32|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|15|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|32|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|1|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|32|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|33|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|7|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|33|CONTABILIDAD Y GESTION TRIBUTARIA|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|8|Con correspondencia
-Universidad Peruana Unión|Privado|Masculino|33|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|151|Educación Física|2|Con correspondencia
+Universidad Peruana Unión|Privado|Masculino|33|EDUCACION ESPECIALIDAD EDUCACION FISICA|Pregrado|1|Educación|122|Educación Física|2|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|34|ADMINISTRACION Y NEGOCIOS INTERNACIONALES|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|34|ADMINISTRACION Y NEGOCIOS INTERNACIONALES MODALIDAD DE ESTUDIOS A DISTANCIA|Pregrado|4|Ciencias Administrativas y Derecho|416|Negocios Internacionales|2|Con correspondencia
 Universidad Peruana Unión|Privado|Masculino|34|ARQUITECTURA|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|1|Con correspondencia
@@ -76582,7 +76582,7 @@ Universidad Privada San Juan Bautista S.A.C.|Privado|Masculino|68|DERECHO|Pregra
 Universidad Privada San Juan Bautista S.A.C.|Privado|Masculino|68|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad Privada San Juan Bautista S.A.C.|Privado|Masculino|69|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
 Universidad Privada San Juan Bautista S.A.C.|Privado|Masculino|70|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad Privada de Tacna|Privado|Femenino|30|INGENIERIA DE LA PRODUCCION Y ADMINISTRACION|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados|1|Con correspondencia
+Universidad Privada de Tacna|Privado|Femenino|30|INGENIERIA DE LA PRODUCCION Y ADMINISTRACION|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados (excepto alimentos, textil, agro, minas y petróleo)|1|Con correspondencia
 Universidad Privada del Norte S.A.C.|Privado|Femenino|23|DERECHO Y CIENCIAS POLITICAS|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|14|Con correspondencia
 Universidad Privada del Norte S.A.C.|Privado|Femenino|24|DERECHO Y CIENCIAS POLITICAS|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|33|Con correspondencia
 Universidad Privada del Norte S.A.C.|Privado|Femenino|25|DERECHO Y CIENCIAS POLITICAS|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|41|Con correspondencia
@@ -76660,7 +76660,7 @@ Universidad San Pedro|Privado|Femenino|23|INGENIERIA INDUSTRIAL|Pregrado|7|Ingen
 Universidad San Pedro|Privado|Femenino|23|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|4|Con correspondencia
 Universidad San Pedro|Privado|Femenino|23|OBSTETRICIA|Pregrado|9|Salud y bienestar|914|Obstetricia|7|Con correspondencia
 Universidad San Pedro|Privado|Femenino|23|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|26|Con correspondencia
-Universidad San Pedro|Privado|Femenino|23|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|23|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|23|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|15|Con correspondencia
 Universidad San Pedro|Privado|Femenino|24|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|10|Con correspondencia
 Universidad San Pedro|Privado|Femenino|24|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|2|Con correspondencia
@@ -76668,14 +76668,14 @@ Universidad San Pedro|Privado|Femenino|24|CONTABILIDAD|Pregrado|4|Ciencias Admin
 Universidad San Pedro|Privado|Femenino|24|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|18|Con correspondencia
 Universidad San Pedro|Privado|Femenino|24|ECONOMIA Y NEGOCIOS INTERNACIONALES|Pregrado|3|Ciencias Sociales, Periodismo e Información|311|Economía|3|Con correspondencia
 Universidad San Pedro|Privado|Femenino|24|EDUCACION INICIAL|Pregrado|1|Educación|111|Educación Inicial|9|Con correspondencia
-Universidad San Pedro|Privado|Femenino|24|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE IDIOMAS CON MENCION EN INGLES FRANCES|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|24|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE IDIOMAS CON MENCION EN INGLES FRANCES|Pregrado|1|Educación|113|Educación Secundaria|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|24|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|16|Con correspondencia
 Universidad San Pedro|Privado|Femenino|24|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|3|Con correspondencia
 Universidad San Pedro|Privado|Femenino|24|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|24|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|9|Con correspondencia
 Universidad San Pedro|Privado|Femenino|24|OBSTETRICIA|Pregrado|9|Salud y bienestar|914|Obstetricia|4|Con correspondencia
 Universidad San Pedro|Privado|Femenino|24|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|17|Con correspondencia
-Universidad San Pedro|Privado|Femenino|24|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|2|Con correspondencia
+Universidad San Pedro|Privado|Femenino|24|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|24|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|11|Con correspondencia
 Universidad San Pedro|Privado|Femenino|25|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|11|Con correspondencia
 Universidad San Pedro|Privado|Femenino|25|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|3|Con correspondencia
@@ -76683,14 +76683,14 @@ Universidad San Pedro|Privado|Femenino|25|CONTABILIDAD|Pregrado|4|Ciencias Admin
 Universidad San Pedro|Privado|Femenino|25|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|20|Con correspondencia
 Universidad San Pedro|Privado|Femenino|25|ECONOMIA Y NEGOCIOS INTERNACIONALES|Pregrado|3|Ciencias Sociales, Periodismo e Información|311|Economía|3|Con correspondencia
 Universidad San Pedro|Privado|Femenino|25|EDUCACION INICIAL|Pregrado|1|Educación|111|Educación Inicial|5|Con correspondencia
-Universidad San Pedro|Privado|Femenino|25|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE IDIOMAS CON MENCION EN INGLES FRANCES|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|25|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE IDIOMAS CON MENCION EN INGLES FRANCES|Pregrado|1|Educación|113|Educación Secundaria|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|25|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|11|Con correspondencia
 Universidad San Pedro|Privado|Femenino|25|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|5|Con correspondencia
 Universidad San Pedro|Privado|Femenino|25|INGENIERIA INDUSTRIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados (excepto alimentos, textil, agro, minas y petróleo)|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|25|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|25|OBSTETRICIA|Pregrado|9|Salud y bienestar|914|Obstetricia|5|Con correspondencia
 Universidad San Pedro|Privado|Femenino|25|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|15|Con correspondencia
-Universidad San Pedro|Privado|Femenino|25|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|4|Con correspondencia
+Universidad San Pedro|Privado|Femenino|25|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|4|Con correspondencia
 Universidad San Pedro|Privado|Femenino|25|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|6|Con correspondencia
 Universidad San Pedro|Privado|Femenino|26|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|7|Con correspondencia
 Universidad San Pedro|Privado|Femenino|26|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|4|Con correspondencia
@@ -76702,7 +76702,7 @@ Universidad San Pedro|Privado|Femenino|26|INGENIERIA INDUSTRIAL|Pregrado|7|Ingen
 Universidad San Pedro|Privado|Femenino|26|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|7|Con correspondencia
 Universidad San Pedro|Privado|Femenino|26|OBSTETRICIA|Pregrado|9|Salud y bienestar|914|Obstetricia|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|26|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|12|Con correspondencia
-Universidad San Pedro|Privado|Femenino|26|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|2|Con correspondencia
+Universidad San Pedro|Privado|Femenino|26|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|26|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|5|Con correspondencia
 Universidad San Pedro|Privado|Femenino|27|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|4|Con correspondencia
 Universidad San Pedro|Privado|Femenino|27|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|2|Con correspondencia
@@ -76716,7 +76716,7 @@ Universidad San Pedro|Privado|Femenino|27|INGENIERIA INDUSTRIAL|Pregrado|7|Ingen
 Universidad San Pedro|Privado|Femenino|27|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|6|Con correspondencia
 Universidad San Pedro|Privado|Femenino|27|OBSTETRICIA|Pregrado|9|Salud y bienestar|914|Obstetricia|6|Con correspondencia
 Universidad San Pedro|Privado|Femenino|27|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|8|Con correspondencia
-Universidad San Pedro|Privado|Femenino|27|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|27|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|27|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|4|Con correspondencia
 Universidad San Pedro|Privado|Femenino|28|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|6|Con correspondencia
 Universidad San Pedro|Privado|Femenino|28|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|2|Con correspondencia
@@ -76741,7 +76741,7 @@ Universidad San Pedro|Privado|Femenino|29|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud
 Universidad San Pedro|Privado|Femenino|29|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|29|INGENIERIA INDUSTRIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados (excepto alimentos, textil, agro, minas y petróleo)|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|29|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|2|Con correspondencia
-Universidad San Pedro|Privado|Femenino|29|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|29|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|29|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|30|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|4|Con correspondencia
 Universidad San Pedro|Privado|Femenino|30|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|1|Con correspondencia
@@ -76754,7 +76754,7 @@ Universidad San Pedro|Privado|Femenino|30|INGENIERIA CIVIL|Pregrado|7|Ingenierí
 Universidad San Pedro|Privado|Femenino|30|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|30|OBSTETRICIA|Pregrado|9|Salud y bienestar|914|Obstetricia|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|30|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|3|Con correspondencia
-Universidad San Pedro|Privado|Femenino|30|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|2|Con correspondencia
+Universidad San Pedro|Privado|Femenino|30|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|30|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|3|Con correspondencia
 Universidad San Pedro|Privado|Femenino|31|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|4|Con correspondencia
 Universidad San Pedro|Privado|Femenino|31|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|3|Con correspondencia
@@ -76765,7 +76765,7 @@ Universidad San Pedro|Privado|Femenino|31|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud
 Universidad San Pedro|Privado|Femenino|31|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|31|OBSTETRICIA|Pregrado|9|Salud y bienestar|914|Obstetricia|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|31|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|10|Con correspondencia
-Universidad San Pedro|Privado|Femenino|31|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|31|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|31|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|3|Con correspondencia
 Universidad San Pedro|Privado|Femenino|32|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|32|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
@@ -76786,7 +76786,7 @@ Universidad San Pedro|Privado|Femenino|33|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud
 Universidad San Pedro|Privado|Femenino|33|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|33|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|33|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|3|Con correspondencia
-Universidad San Pedro|Privado|Femenino|33|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|33|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|33|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|5|Con correspondencia
 Universidad San Pedro|Privado|Femenino|34|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|34|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|3|Con correspondencia
@@ -76813,7 +76813,7 @@ Universidad San Pedro|Privado|Femenino|36|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud
 Universidad San Pedro|Privado|Femenino|36|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|36|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|36|TECNOLOGIA MEDICA CON MENCION EN RADIOLOGIA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
-Universidad San Pedro|Privado|Femenino|36|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|36|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|37|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|37|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|37|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|4|Con correspondencia
@@ -76829,12 +76829,12 @@ Universidad San Pedro|Privado|Femenino|38|EDUCACION INICIAL|Pregrado|1|Educació
 Universidad San Pedro|Privado|Femenino|38|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|3|Con correspondencia
 Universidad San Pedro|Privado|Femenino|38|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|5|Con correspondencia
 Universidad San Pedro|Privado|Femenino|38|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|1|Con correspondencia
-Universidad San Pedro|Privado|Femenino|38|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Femenino|38|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|39|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|39|EDUCACION INICIAL|Pregrado|1|Educación|111|Educación Inicial|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|39|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|39|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
-Universidad San Pedro|Privado|Femenino|39|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|2|Con correspondencia
+Universidad San Pedro|Privado|Femenino|39|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|39|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|3|Con correspondencia
 Universidad San Pedro|Privado|Femenino|40|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|40|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|1|Con correspondencia
@@ -76842,7 +76842,7 @@ Universidad San Pedro|Privado|Femenino|40|ENFERMERIA|Pregrado|9|Salud y bienesta
 Universidad San Pedro|Privado|Femenino|40|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|4|Con correspondencia
 Universidad San Pedro|Privado|Femenino|40|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|40|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
-Universidad San Pedro|Privado|Femenino|40|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|2|Con correspondencia
+Universidad San Pedro|Privado|Femenino|40|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|2|Con correspondencia
 Universidad San Pedro|Privado|Femenino|40|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|41|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad San Pedro|Privado|Femenino|41|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
@@ -76921,7 +76921,7 @@ Universidad San Pedro|Privado|Masculino|23|INGENIERIA INFORMATICA Y DE SISTEMAS|
 Universidad San Pedro|Privado|Masculino|23|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|3|Con correspondencia
 Universidad San Pedro|Privado|Masculino|23|OBSTETRICIA|Pregrado|9|Salud y bienestar|914|Obstetricia|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|23|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|23|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|4|Con correspondencia
+Universidad San Pedro|Privado|Masculino|23|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|4|Con correspondencia
 Universidad San Pedro|Privado|Masculino|23|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|24|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|15|Con correspondencia
 Universidad San Pedro|Privado|Masculino|24|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|1|Con correspondencia
@@ -76935,7 +76935,7 @@ Universidad San Pedro|Privado|Masculino|24|INGENIERIA INDUSTRIAL|Pregrado|7|Inge
 Universidad San Pedro|Privado|Masculino|24|INGENIERIA INFORMATICA Y DE SISTEMAS|Pregrado|6|Tecnología de la Información y la Comunicación|612|Sistemas y Cómputo|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|24|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|3|Con correspondencia
 Universidad San Pedro|Privado|Masculino|24|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|2|Con correspondencia
-Universidad San Pedro|Privado|Masculino|24|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|24|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|24|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|4|Con correspondencia
 Universidad San Pedro|Privado|Masculino|25|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|4|Con correspondencia
 Universidad San Pedro|Privado|Masculino|25|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|2|Con correspondencia
@@ -76948,28 +76948,28 @@ Universidad San Pedro|Privado|Masculino|25|INGENIERIA CIVIL|Pregrado|7|Ingenier�
 Universidad San Pedro|Privado|Masculino|25|INGENIERIA INDUSTRIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados (excepto alimentos, textil, agro, minas y petróleo)|4|Con correspondencia
 Universidad San Pedro|Privado|Masculino|25|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|6|Con correspondencia
 Universidad San Pedro|Privado|Masculino|25|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|4|Con correspondencia
-Universidad San Pedro|Privado|Masculino|25|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|5|Con correspondencia
+Universidad San Pedro|Privado|Masculino|25|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|5|Con correspondencia
 Universidad San Pedro|Privado|Masculino|25|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|3|Con correspondencia
 Universidad San Pedro|Privado|Masculino|26|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|8|Con correspondencia
 Universidad San Pedro|Privado|Masculino|26|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|26|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|4|Con correspondencia
 Universidad San Pedro|Privado|Masculino|26|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|6|Con correspondencia
 Universidad San Pedro|Privado|Masculino|26|ECONOMIA Y NEGOCIOS INTERNACIONALES|Pregrado|3|Ciencias Sociales, Periodismo e Información|311|Economía|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|26|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE IDIOMAS CON MENCION EN INGLES FRANCES|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|26|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE IDIOMAS CON MENCION EN INGLES FRANCES|Pregrado|1|Educación|113|Educación Secundaria|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|26|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|26|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|5|Con correspondencia
 Universidad San Pedro|Privado|Masculino|26|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|4|Con correspondencia
 Universidad San Pedro|Privado|Masculino|26|INGENIERIA INFORMATICA Y DE SISTEMAS|Pregrado|6|Tecnología de la Información y la Comunicación|612|Sistemas y Cómputo|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|26|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|3|Con correspondencia
 Universidad San Pedro|Privado|Masculino|26|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|5|Con correspondencia
-Universidad San Pedro|Privado|Masculino|26|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|26|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|26|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|27|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|3|Con correspondencia
 Universidad San Pedro|Privado|Masculino|27|ADMINISTRACION HOTELERA Y TURISMO|Pregrado|0|Servicios|14|Viajes, Turismo y Actividades Recreativas|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|27|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|27|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|11|Con correspondencia
 Universidad San Pedro|Privado|Masculino|27|ECONOMIA Y NEGOCIOS INTERNACIONALES|Pregrado|3|Ciencias Sociales, Periodismo e Información|311|Economía|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|27|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|121|Educación Secundaria|2|Con correspondencia
+Universidad San Pedro|Privado|Masculino|27|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|113|Educación Secundaria|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|27|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|27|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|27|INGENIERIA AGRONOMA|Pregrado|8|Agricultura, Silvicultura, Pesca y Veterinaria|811|Producción Agrícola y Ganadera|1|Con correspondencia
@@ -76991,12 +76991,12 @@ Universidad San Pedro|Privado|Masculino|28|INGENIERIA CIVIL|Pregrado|7|Ingenier�
 Universidad San Pedro|Privado|Masculino|28|INGENIERIA INFORMATICA Y DE SISTEMAS|Pregrado|6|Tecnología de la Información y la Comunicación|612|Sistemas y Cómputo|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|28|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|28|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|28|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|28|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|28|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|29|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|29|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|5|Con correspondencia
 Universidad San Pedro|Privado|Masculino|29|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|6|Con correspondencia
-Universidad San Pedro|Privado|Masculino|29|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|29|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|113|Educación Secundaria|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|29|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|29|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|29|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|9|Con correspondencia
@@ -77016,13 +77016,13 @@ Universidad San Pedro|Privado|Masculino|30|INGENIERIA CIVIL|Pregrado|7|Ingenier�
 Universidad San Pedro|Privado|Masculino|30|INGENIERIA INFORMATICA Y DE SISTEMAS|Pregrado|6|Tecnología de la Información y la Comunicación|612|Sistemas y Cómputo|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|30|INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|30|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|30|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|30|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|31|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|31|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|3|Con correspondencia
 Universidad San Pedro|Privado|Masculino|31|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|31|ECONOMIA Y NEGOCIOS INTERNACIONALES|Pregrado|3|Ciencias Sociales, Periodismo e Información|311|Economía|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|31|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|31|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|31|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|113|Educación Secundaria|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|31|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|31|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|31|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|2|Con correspondencia
@@ -77030,13 +77030,13 @@ Universidad San Pedro|Privado|Masculino|31|INGENIERIA INDUSTRIAL|Pregrado|7|Inge
 Universidad San Pedro|Privado|Masculino|31|INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|31|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|31|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|3|Con correspondencia
-Universidad San Pedro|Privado|Masculino|31|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|31|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|31|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|32|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|32|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|3|Con correspondencia
 Universidad San Pedro|Privado|Masculino|32|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|32|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
-Universidad San Pedro|Privado|Masculino|32|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|121|Educación Secundaria|2|Con correspondencia
+Universidad San Pedro|Privado|Masculino|32|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|113|Educación Secundaria|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|32|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|32|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|3|Con correspondencia
 Universidad San Pedro|Privado|Masculino|32|INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|1|Con correspondencia
@@ -77049,18 +77049,18 @@ Universidad San Pedro|Privado|Masculino|33|INGENIERIA CIVIL|Pregrado|7|Ingenier�
 Universidad San Pedro|Privado|Masculino|33|INGENIERIA INDUSTRIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados (excepto alimentos, textil, agro, minas y petróleo)|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|33|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|33|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|33|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|2|Con correspondencia
+Universidad San Pedro|Privado|Masculino|33|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|33|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|34|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|34|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
-Universidad San Pedro|Privado|Masculino|34|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|34|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|113|Educación Secundaria|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|34|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|34|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|34|INGENIERIA INDUSTRIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados (excepto alimentos, textil, agro, minas y petróleo)|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|34|INGENIERIA INFORMATICA Y DE SISTEMAS|Pregrado|6|Tecnología de la Información y la Comunicación|612|Sistemas y Cómputo|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|34|INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|34|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|2|Con correspondencia
-Universidad San Pedro|Privado|Masculino|34|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|34|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|34|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|35|ARQUITECTURA Y URBANISMO|Pregrado|7|Ingeniería, Industria y Construcción|731|Arquitectura y Urbanismo|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|35|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|8|Con correspondencia
@@ -77069,13 +77069,13 @@ Universidad San Pedro|Privado|Masculino|35|INGENIERIA AGRONOMA|Pregrado|8|Agricu
 Universidad San Pedro|Privado|Masculino|35|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|35|INGENIERIA INFORMATICA Y DE SISTEMAS|Pregrado|6|Tecnología de la Información y la Comunicación|612|Sistemas y Cómputo|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|35|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|35|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|35|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|35|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|36|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|36|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|36|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|36|EDUCACION PRIMARIA|Pregrado|1|Educación|112|Educación Primaria|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|36|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|36|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|113|Educación Secundaria|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|36|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|36|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|36|INGENIERIA AGRONOMA|Pregrado|8|Agricultura, Silvicultura, Pesca y Veterinaria|811|Producción Agrícola y Ganadera|1|Con correspondencia
@@ -77096,14 +77096,14 @@ Universidad San Pedro|Privado|Masculino|38|DERECHO|Pregrado|4|Ciencias Administr
 Universidad San Pedro|Privado|Masculino|38|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|38|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|38|INGENIERIA INFORMATICA Y DE SISTEMAS|Pregrado|6|Tecnología de la Información y la Comunicación|612|Sistemas y Cómputo|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|38|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|3|Con correspondencia
+Universidad San Pedro|Privado|Masculino|38|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|3|Con correspondencia
 Universidad San Pedro|Privado|Masculino|39|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|39|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
 Universidad San Pedro|Privado|Masculino|39|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|39|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|39|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|39|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|40|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|5|Con correspondencia
-Universidad San Pedro|Privado|Masculino|40|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE MATEMATICAS|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|40|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE MATEMATICAS|Pregrado|1|Educación|113|Educación Secundaria|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|40|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|40|INGENIERIA INDUSTRIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados (excepto alimentos, textil, agro, minas y petróleo)|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|40|INGENIERIA INFORMATICA Y DE SISTEMAS|Pregrado|6|Tecnología de la Información y la Comunicación|612|Sistemas y Cómputo|1|Con correspondencia
@@ -77115,13 +77115,13 @@ Universidad San Pedro|Privado|Masculino|41|INGENIERIA MECANICA ELECTRICA|Pregrad
 Universidad San Pedro|Privado|Masculino|41|PSICOLOGIA|Pregrado|3|Ciencias Sociales, Periodismo e Información|313|Psicología|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|41|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|42|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|42|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE HISTORIA GEOGRAFIA Y CIENCIAS SOCIALES|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|42|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE HISTORIA GEOGRAFIA Y CIENCIAS SOCIALES|Pregrado|1|Educación|113|Educación Secundaria|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|42|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|42|INGENIERIA AGRONOMA|Pregrado|8|Agricultura, Silvicultura, Pesca y Veterinaria|811|Producción Agrícola y Ganadera|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|42|INGENIERIA INDUSTRIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados (excepto alimentos, textil, agro, minas y petróleo)|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|43|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|43|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|2|Con correspondencia
-Universidad San Pedro|Privado|Masculino|43|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|43|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|44|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|3|Con correspondencia
 Universidad San Pedro|Privado|Masculino|44|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|44|INGENIERIA MECANICA ELECTRICA|Pregrado|7|Ingeniería, Industria y Construcción|713|Mecánica y Metalúrgica|1|Con correspondencia
@@ -77131,8 +77131,8 @@ Universidad San Pedro|Privado|Masculino|45|ENFERMERIA|Pregrado|9|Salud y bienest
 Universidad San Pedro|Privado|Masculino|45|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|45|INGENIERIA CIVIL|Pregrado|7|Ingeniería, Industria y Construcción|732|Construcción e Ingeniería Civil|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|45|MEDICINA|Pregrado|9|Salud y bienestar|912|Medicina|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|46|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE CIENCIA TECNOLOGIA Y AMBIENTE|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|46|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|46|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE CIENCIA TECNOLOGIA Y AMBIENTE|Pregrado|1|Educación|113|Educación Secundaria|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|46|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|113|Educación Secundaria|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|46|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE TERAPIA FISICA Y REHABILITACION|Pregrado|9|Salud y bienestar|916|Terapia y Rehabilitación|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|47|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|48|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
@@ -77141,15 +77141,15 @@ Universidad San Pedro|Privado|Masculino|49|DERECHO|Pregrado|4|Ciencias Administr
 Universidad San Pedro|Privado|Masculino|49|OBSTETRICIA|Pregrado|9|Salud y bienestar|914|Obstetricia|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|50|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|50|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|50|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|2|Con correspondencia
+Universidad San Pedro|Privado|Masculino|50|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|51|CONTABILIDAD|Pregrado|4|Ciencias Administrativas y Derecho|411|Contabilidad e Impuestos|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|52|ADMINISTRACION|Pregrado|4|Ciencias Administrativas y Derecho|413|Gestión y Administración|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|52|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|52|FARMACIA Y BIOQUIMICA|Pregrado|9|Salud y bienestar|917|Farmacia|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|53|ENFERMERIA|Pregrado|9|Salud y bienestar|913|Enfermería|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|55|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|55|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|121|Educación Secundaria|1|Con correspondencia
-Universidad San Pedro|Privado|Masculino|55|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico Médico|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|55|EDUCACION SECUNDARIA EN LA ESPECIALIDAD DE EDUCACION FISICA|Pregrado|1|Educación|113|Educación Secundaria|1|Con correspondencia
+Universidad San Pedro|Privado|Masculino|55|TECNOLOGIA MEDICA EN LA ESPECIALIDAD DE LABORATORIO CLINICO Y ANATOMIA PATOLOGICA|Pregrado|9|Salud y bienestar|915|Tecnología de Diagnóstico y Tratamiento Médico|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|56|INGENIERIA INDUSTRIAL|Pregrado|7|Ingeniería, Industria y Construcción|722|Industria y Productos Transformados (excepto alimentos, textil, agro, minas y petróleo)|1|Con correspondencia
 Universidad San Pedro|Privado|Masculino|57|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|2|Con correspondencia
 Universidad San Pedro|Privado|Masculino|61|DERECHO|Pregrado|4|Ciencias Administrativas y Derecho|421|Derecho Público|1|Con correspondencia
@@ -77254,7 +77254,7 @@ Universidad de Ciencias y Artes de América Latina S.A.C.|Privado|Masculino|24|D
 Universidad de Ciencias y Artes de América Latina S.A.C.|Privado|Masculino|25|DISENO GRAFICO ESTRATEGICO|Pregrado|2|Arte y Humanidades|211|Técnicas Audiovisuales y de Producción para Medios de Comunicación|1|Con correspondencia
 Universidad de Ciencias y Artes de América Latina S.A.C.|Privado|Masculino|26|DISENO GRAFICO ESTRATEGICO|Pregrado|2|Arte y Humanidades|211|Técnicas Audiovisuales y de Producción para Medios de Comunicación|1|Con correspondencia
 Universidad de Ciencias y Artes de América Latina S.A.C.|Privado|Masculino|39|DISENO GRAFICO ESTRATEGICO|Pregrado|2|Arte y Humanidades|211|Técnicas Audiovisuales y de Producción para Medios de Comunicación|1|Con correspondencia
-Universidad de Huánuco|Privado|Masculino|35|EDUCACION ESPECIALIDAD IDIOMA EXTRANJERO INGLES|Pregrado|1|Educación|121|Educación Secundaria|2|Con correspondencia
+Universidad de Huánuco|Privado|Masculino|35|EDUCACION ESPECIALIDAD IDIOMA EXTRANJERO INGLES|Pregrado|1|Educación||Campo detallado no determinado|2|Con correspondencia
 Universidad de Ingeniería y Tecnología|Privado|Femenino|17|CIENCIA DE DATOS|Pregrado|6|Tecnología de la Información y la Comunicación|612|Sistemas y Cómputo|7|Con correspondencia
 Universidad de Ingeniería y Tecnología|Privado|Femenino|18|CIENCIA DE DATOS|Pregrado|6|Tecnología de la Información y la Comunicación|612|Sistemas y Cómputo|7|Con correspondencia
 Universidad de Ingeniería y Tecnología|Privado|Femenino|19|CIENCIA DE DATOS|Pregrado|6|Tecnología de la Información y la Comunicación|612|Sistemas y Cómputo|7|Con correspondencia
