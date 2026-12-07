@@ -1,0 +1,400 @@
+﻿fuente|censo|codigo_universidad_censo|nombre_entidad_original|nombre_entidad|nombre_entidad_tuni|codigo_inei|tipo_entidad|tipo_constitucion|fecha_entidad|tipo_autorizacion
+TUNI||||126|126|160000027|Universidad|Público|02/09/1966|Licenciada
+TUNI||||129|129|160000034|Universidad|Público|18/12/1979|Licenciada
+TUNI||||24|24|260000043|Universidad|Asociativa- Sin fines de lucro|03/01/1985|Licenciada
+TUNI||||28|28|260000055|Universidad|Societaria- Con fines de lucro|03/01/1994|Licenciada
+TUNI||||55|55|160000128|Universidad|Público|28/01/2011|Licenciada
+TUNI||||ACADEMIA DIPLOMATICA DEL PERU JAVIER PEREZ DE CUELLAR|Academia Diplomática del Perú Javier Pérez de Cuellar|160000812|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ASOCIACION CIVIL UNIVERSIDAD DE CIENCIAS Y HUMANIDADES|Asociación Civil Universidad de Ciencias y Humanidades|260000097|Universidad|Asociativa- Sin fines de lucro|16/12/2006|Licenciada
+Censo 2010|2010|063|ASOCIACIÓN UNIVERSIDAD PRIVADA SAN JUAN BAUTISTA|ASOCIACION UNIVERSIDAD PRIVADA SAN JUAN BAUTISTA|Universidad Privada San Juan Bautista S.A.C.|260000064|Universidad|Societaria- Con fines de lucro|19/03/1997|Licenciada
+TUNI||||CENTRO DE ALTOS ESTUDIOS NACIONALES CAEN|Centro de Altos Estudios Nacionales - CAEN|160000801|Escuela Superior|Público|23/07/2006|Ley de Creación
+TUNI||||CONSERVATORIO NACIONAL DE MUSICA|Conservatorio Nacional de Música|160000805|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||CONSERVATORIO REGIONAL DE MUSICA DEL NORTE PUBLICO CARLOS VALDERRAMA|"Conservatorio Regional de Música del Norte Público ""Carlos Valderrama"""|160000819|Escuela Superior|Público|08/10/2010|Ley de Creación
+TUNI||||CONSERVATORIO REGIONAL DE MUSICA LUIS DUNCKER LAVALLE|Conservatorio Regional de Música Luis Duncker Lavalle|160000820|Escuela Superior|Público|08/10/2010|Ley de Creación
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PRIVADA CALIDAD EN REDES DE APRENDIZAJE CREA|"Escuela de Educación Superior Pedagógica Privada ""Calidad en Redes de Aprendizaje"" - CREA"||Escuela Superior|Asociativa- Sin fines de lucro||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PRIVADA ITS INNOVA TEACHING SCHOOL|"Escuela de Educación Superior Pedagógica Privada ""ITS INNOVA TEACHING SCHOOL"""||Escuela Superior|Asociativa- Sin fines de lucro||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PRIVADA MARIA MONTESSORI|"Escuela de Educación Superior Pedagógica Privada ""María Montessori"""||Escuela Superior|Otros||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PRIVADA PUKLLASUNCHIS|"Escuela de Educación Superior Pedagógica Privada ""Pukllasunchis"""||Escuela Superior|Asociativa- Sin fines de lucro||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA AREQUIPA|"Escuela de Educación Superior Pedagógica Pública ""Arequipa"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA ARISTIDES MERINO MERINO|"Escuela de Educación Superior Pedagógica Pública ""Arístides Merino Merino"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA CHIMBOTE|"Escuela de Educación Superior Pedagógica Pública ""Chimbote"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA DAVID SANCHEZ INFANTE|"Escuela de Educación Superior Pedagógica Pública ""David Sánchez Infante"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA EMILIA BARCIA BONIFFATTI|"Escuela de Educación Superior Pedagógica Pública ""Emilia Barcia Boniffatti"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA GAMANIEL BLANCO MURILLO|"Escuela de Educación Superior Pedagógica Pública ""Gamaniel Blanco Murillo"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA GENERALISIMO JOSE DE SAN MARTIN|"Escuela de Educación Superior Pedagógica Pública ""Generalísimo José de San Martín"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA IGNACIO AMADEO RAMOS OLIVERA|"Escuela de Educación Superior Pedagógica Pública ""Ignacio Amadeo Ramos Olivera"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA INDOAMERICA|"Escuela de Educación Superior Pedagógica Pública ""INDOAMÉRICA"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA JOSE JIMENEZ BORJA|"Escuela de Educación Superior Pedagógica Pública ""José Jiménez Borja"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA JOSE SALVADOR CAVERO OVALLE|"Escuela de Educación Superior Pedagógica Pública ""José Salvador Cavero Ovalle"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA JULIACA|"Escuela de Educación Superior Pedagógica Pública ""Juliaca"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA LA INMACULADA|"Escuela de Educación Superior Pedagógica Pública ""La Inmaculada"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA LA SALLE DE ABANCAY|"Escuela de Educación Superior Pedagógica Pública ""La Salle"" de Abancay"||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA LAMAS|"Escuela de Educación Superior Pedagógica Pública ""Lamas"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA LORETO|"Escuela de Educación Superior Pedagógica Pública ""Loreto"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MANUEL GONZALEZ PRADA|Escuela de Educación Superior Pedagógica Pública Manuel González Prada||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MARCOS DURAN MARTEL|"Escuela de Educación Superior Pedagógica Pública ""Marcos Durán Martel"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MERCEDES CABELLO DE CARBONERA|"Escuela de Educación Superior Pedagógica Pública ""Mercedes Cabello de Carbonera"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MONSENOR ELIAS OLAZAR|"Escuela de Educación Superior Pedagógica Pública ""Monseñor Elías Olázar"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MONSENOR FRANCISCO GONZALES BURGA|"Escuela de Educación Superior Pedagógica Pública ""Monseñor Francisco Gonzáles Burga"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA MONTERRICO|Escuela de Educación Superior Pedagógica pública “Monterrico”||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA NUESTRA SENORA DE CHOTA|"Escuela de Educación Superior Pedagógica Pública ""Nuestra Señora de Chota"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA PIURA|"Escuela de Educación Superior Pedagógica Pública ""Piura"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA SAN FRANCISCO DE ASIS|"Escuela de Educación Superior Pedagógica Pública ""San Francisco de Asis"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA SANTA ROSA|"Escuela de Educación Superior Pedagógica Pública ""Santa Rosa"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA TARAPOTO|"Escuela de Educación Superior Pedagógica Pública ""Tarapoto"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA TUPAC AMARU|"Escuela de Educación Superior Pedagógica Pública ""Túpac Amaru"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR PEDAGOGICA PUBLICA VICTOR ANDRES BELAUNDE|"Escuela de Educación Superior Pedagógica Pública ""Víctor Andrés Belaunde"""||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA CENTRO DE LA IMAGEN|"Escuela de Educación Superior Tecnológica Privada ""CENTRO DE LA IMAGEN"""||Escuela Superior|Societaria- Con fines de lucro||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA CERTUS|"Escuela de Educación Superior Tecnológica Privada ""CERTUS"""||Escuela Superior|Otros||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA CORRIENTE ALTERNA|"Escuela de Educación Superior Tecnológica Privada ""Corriente Alterna"""||Escuela Superior|Otros||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA KHIPU|"Escuela de Educación Superior Tecnológica Privada ""KHIPU"""||Escuela Superior|Societaria- Con fines de lucro||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA LA PONTIFICIA|"Escuela de Educación Superior Tecnológica Privada ""LA PONTIFICIA"""||Escuela Superior|Societaria- Con fines de lucro||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA SAN IGNACIO DE LOYOLA ESCUELA ISIL|"Escuela de Educación Superior Tecnológica Privada ""San Ignacio de Loyola - Escuela ISIL"""||Escuela Superior|Societaria- Con fines de lucro||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA TOULOUSE LAUTREC|"Escuela de Educación Superior Tecnológica Privada ""Toulouse Lautrec"""||Escuela Superior|Societaria- Con fines de lucro||Licenciada por MINEDU
+TUNI||||ESCUELA DE EDUCACION SUPERIOR TECNOLOGICA PRIVADA ZEGEL IPAE|"Escuela de Educación Superior Tecnológica Privada ""ZEGEL IPAE"""||Escuela Superior|Societaria- Con fines de lucro||Licenciada por MINEDU
+TUNI||||ESCUELA DE OFICIALES DE LA FUERZA AEREA DEL PERU|Escuela de Oficiales de la Fuerza Aérea del Perú|160000809|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA DE OFICIALES DE LA POLICIA NACIONAL DEL PERU|Escuela de Oficiales de la Policía Nacional del Perú|16000802A|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA DE POSGRADO DE LA POLICIA NACIONAL DEL PERU|Escuela de Posgrado de la Policía Nacional del Perú|16000821A|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA DE POSGRADO NEWMAN S A C|Escuela de Posgrado Newman S.A.C.|26000844A|Escuela de Posgrado|Societaria- Con fines de lucro|25/07/2012|Licenciada
+TUNI||||ESCUELA DE POSTGRADO GERENS S A|Escuela de Postgrado Gerens S.A.|260000843|Escuela de Posgrado|Societaria- Con fines de lucro|25/07/2012|Licenciada
+TUNI||||ESCUELA DE POSTGRADO NEUMANN BUSINESS SCHOOL S A C|Escuela de Postgrado Neumann Business School S.A.C.|26000844A|Escuela de Posgrado|Societaria- Con fines de lucro|25/07/2012|Licenciada
+TUNI||||ESCUELA DE POSTGRADO NEUMANN S A C|Escuela de Postgrado Neumann S.A.C.|260000844|Escuela de Posgrado|Societaria- Con fines de lucro|25/07/2012|Licenciada
+TUNI||||ESCUELA DE POSTGRADO SAN FRANCISCO XAVIER ESCUELA DE NEGOCIOS SFX S A C|Escuela de Postgrado San Francisco Xavier Escuela de Negocios SFX S.A.C.||Escuela de Posgrado|Societaria- Con fines de lucro|12/08/2011|Licencia Denegada
+TUNI||||ESCUELA INTERNACIONAL DE POSGRADO S A C|Escuela Internacional de Posgrado S.A.C.||Escuela de Posgrado|Societaria- Con fines de lucro|08/04/2010|Licencia Denegada
+TUNI||||ESCUELA MILITAR DE CHORRILLOS CORONEL FRANCISCO BOLOGNESI|Escuela Militar de Chorrillos “Coronel Francisco Bolognesi”|160000810|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA NACIONAL DE ADMINISTRACION PUBLICA ENAP|Escuela Nacional de Administración Pública (ENAP)|160000851|Escuela Superior|Público|09/07/2014|Ley de Creación
+TUNI||||ESCUELA NACIONAL DE ARTE CARLOS BACA FLOR DE AREQUIPA|Escuela Nacional de Arte Carlos Baca Flor de Arequipa|160000846|Escuela Superior|Público|14/04/2012|Ley de Creación
+TUNI||||ESCUELA NACIONAL DE CONTROL|Escuela Nacional de Control|160000853|Escuela Superior|Público|23/07/2002|Ley de Creación
+TUNI||||ESCUELA NACIONAL DE MARINA MERCANTE ALMIRANTE MIGUEL GRAU|"Escuela Nacional de Marina Mercante ""Almirante Miguel Grau"""|160000807|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA NACIONAL DE SALUD PUBLICA|Escuela Nacional de Salud Pública|16000852A|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA NACIONAL SUPERIOR AUTONOMA DE BELLAS ARTES DEL PERU|Escuela Nacional Superior Autónoma de Bellas Artes del Perú|160000803|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA NACIONAL SUPERIOR DE ARTE DRAMATICO GUILLERMO UGARTE CHAMORRO|"Escuela Nacional Superior de Arte Dramático ""Guillermo Ugarte Chamorro"""|160000825|Escuela Superior|Público|11/12/2010|Ley de Creación
+TUNI||||ESCUELA NACIONAL SUPERIOR DE BALLET|Escuela Nacional Superior de Ballet|160000838|Escuela Superior|Público|11/12/2010|Ley de Creación
+TUNI||||ESCUELA NACIONAL SUPERIOR DE FOLKLORE JOSE MARIA ARGUEDAS|Escuela Nacional Superior de Folklore José María Arguedas|160000806|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA NAVAL DEL PERU|Escuela Naval del Perú|160000808|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA SUPERIOR AUTONOMA DE BELLAS ARTES DIEGO QUISPE TITO DEL CUSCO|"Escuela Superior Autónoma de Bellas Artes ""Diego Quispe Tito"" del Cusco"|160000804|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE ARTE DRAMATICO VIRGILIO RODRIGUEZ NACHE|"Escuela Superior de Arte Dramático ""Virgilio Rodríguez Nache"""|160000817|Escuela Superior|Público|08/10/2010|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE ARTE PUBLICA IGNACIO MERINO DE PIURA|Escuela Superior de Arte Pública Ignacio Merino de Piura|160000839|Escuela Superior|Público|03/06/2011|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA CONSERVATORIO DE LIMA JOSAFAT ROEL PINEDA|Escuela Superior de Formación Artística Conservatorio de Lima Josafat Roel Pineda|160000837|Escuela Superior|Asociativa- Sin fines de lucro|27/07/2011|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA DEL DISTRITO DE SAN PEDRO DE CAJAS|Escuela Superior de Formación Artística del Distrito de San Pedro de Cajas|160000848|Escuela Superior|Público|09/07/2014|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA CONDORCUNCA DE AYACUCHO|"Escuela Superior de Formación Artística Pública ""Condorcunca de Ayacucho"""|160000835|Escuela Superior|Público|03/06/2011|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA DE ANCASH ESFAP ANCASH|Escuela Superior de Formación Artística Pública de Áncash (ESFAP-ANCASH)|160000816|Escuela Superior|Público|03/07/2010|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA DE JULIACA ESFAP JULIACA|Escuela Superior de Formación Artística Pública de Juliaca (ESFAP-Juliaca)|160000836|Escuela Superior|Público|03/06/2011|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA DE PUNO ESFAP PUNO|Escuela Superior de Formación Artística Pública de Puno (ESFAP-PUNO)|160000826|Escuela Superior|Público|03/06/2011|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA ERNESTO LOPEZ MINDREAU|"Escuela Superior de Formación Artística Pública ""Ernesto López Mindreau"""|160000832|Escuela Superior|Público|27/07/2011|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA FELIPE GUAMAN POMA DE AYALA DE AYACUCHO|"Escuela Superior de Formación Artística Pública ""Felipe Guamán Poma de Ayala de Ayacucho"""|160000830|Escuela Superior|Público|03/06/2011|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA FRANCISCO LASO DE TACNA|"Escuela Superior de Formación Artística Pública ""Francisco Laso"" de Tacna"|160000841|Escuela Superior|Público|03/06/2011|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA MACEDONIO DE LA TORRE|"Escuela Superior de Formación Artística Pública ""Macedonio de la Torre"""|160000818|Escuela Superior|Público|08/10/2010|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA MARIO URTEAGA ALVARADO DE CAJAMARCA|Escuela Superior de Formación Artística Pública Mario Urteaga Alvarado de Cajamarca|160000847|Escuela Superior|Público|09/07/2014|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA PUBLICA PILCUYO ILAVE DE PUNO|Escuela Superior de Formación Artística Pública Pilcuyo - Ilave de Puno|160000833|Escuela Superior|Público|27/07/2011|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE FORMACION ARTISTICA SERVULO GUTIERREZ ALARCON DE ICA|Escuela Superior de Formación Artística Sérvulo Gutiérrez Alarcón de Ica|160000827|Escuela Superior|Público|03/06/2011|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE GUERRA AEREA|Escuela Superior de Guerra Aérea|160000823|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE GUERRA DEL EJERCITO|Escuela Superior de Guerra del Ejército|160000824|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE GUERRA NAVAL|Escuela Superior de Guerra Naval|160000822|Escuela Superior|Público|13/12/2008|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE MUSICA PUBLICA FRANCISCO PEREZ ANAMPA|Escuela Superior de Música Pública Francisco Pérez Anampa|160000828|Escuela Superior|Público|03/06/2011|Ley de Creación
+TUNI||||ESCUELA SUPERIOR DE MUSICA PUBLICA JOSE MARIA VALLE RIESTRA DE PIURA|Escuela Superior de Música Pública José María Valle Riestra de Piura|160000840|Escuela Superior|Público|03/06/2011|Ley de Creación
+TUNI||||FACULTAD DE FILOSOFIA REDEMPTORIS MATER|Facultad de Filosofía Redemptoris Mater|260000849|Escuela Superior|Asociativa- Sin fines de lucro|09/07/2014|Ley de Creación
+Censo 2010|2010|061|FACULTAD DE TEOLOGÍA  PONTIFICIA Y CIVIL DE LIMA|FACULTAD DE TEOLOGIA PONTIFICIA Y CIVIL DE LIMA|Facultad de Teología Pontificia y Civil de Lima|26000149A|Universidad|Asociativa- Sin fines de lucro|12/05/1550|Licenciada
+TUNI||||FACULTAD DE TEOLOGIA PONTIFICIA Y CIVIL DE LIMA|Facultad de Teología Pontificia y Civil de Lima|26000149A|Universidad|Asociativa- Sin fines de lucro|12/05/1550|Licenciada
+TUNI||||FACULTAD DE TEOLOGIA REDEMPTORIS MATER|Facultad de Teología Redemptoris Mater|260000850|Escuela Superior|Asociativa- Sin fines de lucro|09/07/2014|Ley de Creación
+TUNI||||GRUPO EDUCATIVO UNIVERSIDAD PRIVADA DE ICA S A C|Grupo Educativo Universidad Privada de Ica S.A.C.|26000063A|Universidad|Societaria- Con fines de lucro|19/03/1997|Licencia Denegada
+TUNI||||INSTITUTO CIENTIFICO Y TECNOLOGICO DEL EJERCITO|Instituto Científico y Tecnológico del Ejército|160000813|Instituto|Público|23/04/1980|Ley de Creación
+TUNI||||INSTITUTO PEDAGOGICO NACIONAL DE MONTERRICO|Instituto Pedagógico Nacional de Monterrico||Escuela Superior|Público||Licenciada por MINEDU
+TUNI||||INSTITUTO SUPERIOR DE MUSICA PUBLICO ACOLLA JAUJA JUNIN|Instituto Superior de Música Público Acolla-Jauja-Junín|160000845|Instituto|Público|27/07/2011|Ley de Creación
+TUNI||||INSTITUTO SUPERIOR DE MUSICA PUBLICO DANIEL ALOMIA ROBLES DE HUANUCO|Instituto Superior de Música Público Daniel Alomía Robles de Huánuco|160000815|Instituto|Público|24/11/2009|Ley de Creación
+TUNI||||INSTITUTO SUPERIOR DE MUSICA PUBLICO LEANDRO ALVINA MIRANDA DEL CUSCO|Instituto Superior de Música Público Leandro Alviña Miranda del Cusco|160000842|Instituto|Público|03/06/2011|Ley de Creación
+Censo 1996|1996|8|PONTIFICIA UNIVERSIDAD CATOLICA DEL PERU|PONTIFICIA UNIVERSIDAD CATOLICA DEL PERU|Pontificia Universidad Católica del Perú|260000008|Universidad|Asociativa- Sin fines de lucro|24/03/1917|Licenciada
+Censo 2010|2010|048|PONTIFICIA UNIVERSIDAD CATÓLICA DEL PERÚ|PONTIFICIA UNIVERSIDAD CATOLICA DEL PERU|Pontificia Universidad Católica del Perú|260000008|Universidad|Asociativa- Sin fines de lucro|24/03/1917|Licenciada
+TUNI||||PONTIFICIA UNIVERSIDAD CATOLICA DEL PERU|Pontificia Universidad Católica del Perú|260000008|Universidad|Asociativa- Sin fines de lucro|24/03/1917|Licenciada
+Censo 2010|2010|026|UNIVERSIDAD ADA A BYRON|UNIVERSIDAD ADA A BYRON|Universidad Autónoma de Ica S.A.C.|26000087A|Universidad|Societaria- Con fines de lucro|29/05/2006|Licenciada
+Censo 2010|2010|060|UNIVERSIDAD ALAS PERUANAS|UNIVERSIDAD ALAS PERUANAS|Universidad Alas Peruanas S.A.|260000059|Universidad|Societaria- Con fines de lucro|26/04/1996|Licencia Denegada
+TUNI||||UNIVERSIDAD ALAS PERUANAS S A|Universidad Alas Peruanas S.A.|260000059|Universidad|Societaria- Con fines de lucro|26/04/1996|Licencia Denegada
+Censo 1996|1996|39|UNIVERSIDAD ANDINA DEL CUSCO|UNIVERSIDAD ANDINA DEL CUSCO|Universidad Andina del Cusco|260000039|Universidad|Asociativa- Sin fines de lucro|23/05/1984|Licenciada
+Censo 2010|2010|018|UNIVERSIDAD ANDINA DEL CUSCO|UNIVERSIDAD ANDINA DEL CUSCO|Universidad Andina del Cusco|260000039|Universidad|Asociativa- Sin fines de lucro|23/05/1984|Licenciada
+TUNI||||UNIVERSIDAD ANDINA DEL CUSCO|Universidad Andina del Cusco|260000039|Universidad|Asociativa- Sin fines de lucro|23/05/1984|Licenciada
+Censo 1996|1996|36|UNIVERSIDAD ANDINA NESTOR CACERES VELASQUEZ|UNIVERSIDAD ANDINA NESTOR CACERES VELASQUEZ|Universidad Andina Néstor Cáceres Velásquez|260000036|Universidad|Asociativa- Sin fines de lucro|28/12/1983|Licencia Denegada
+Censo 2010|2010|091|UNIVERSIDAD ANDINA NESTOR CÁCERES  VELÁSQUEZ|UNIVERSIDAD ANDINA NESTOR CACERES VELASQUEZ|Universidad Andina Néstor Cáceres Velásquez|260000036|Universidad|Asociativa- Sin fines de lucro|28/12/1983|Licencia Denegada
+TUNI||||UNIVERSIDAD ANDINA NESTOR CACERES VELASQUEZ|Universidad Andina Néstor Cáceres Velásquez|260000036|Universidad|Asociativa- Sin fines de lucro|28/12/1983|Licencia Denegada
+Censo 2010|2010|072|UNIVERSIDAD ANTONIO RUÍZ DE MONTOYA|UNIVERSIDAD ANTONIO RUIZ DE MONTOYA|Universidad Antonio Ruiz de Montoya|260000080|Universidad|Asociativa- Sin fines de lucro|05/03/2003|Licenciada
+TUNI||||UNIVERSIDAD ANTONIO RUIZ DE MONTOYA|Universidad Antonio Ruiz de Montoya|260000080|Universidad|Asociativa- Sin fines de lucro|05/03/2003|Licenciada
+TUNI||||UNIVERSIDAD AUTONOMA DE ICA S A C|Universidad Autónoma de Ica S.A.C.|26000087A|Universidad|Societaria- Con fines de lucro|29/05/2006|Licenciada
+Censo 2010|2010|077|UNIVERSIDAD AUTÓNOMA DEL PERÚ|UNIVERSIDAD AUTONOMA DEL PERU|Universidad Autónoma del Perú S.A.C.|260000096|Universidad|Societaria- Con fines de lucro|12/12/2007|Licenciada
+TUNI||||UNIVERSIDAD AUTONOMA DEL PERU S A C|Universidad Autónoma del Perú S.A.C.|260000096|Universidad|Societaria- Con fines de lucro|12/12/2007|Licenciada
+TUNI||||UNIVERSIDAD AUTONOMA SAN FRANCISCO S A C|Universidad Autónoma San Francisco S.A.C.|260000115|Universidad|Societaria- Con fines de lucro|08/04/2010|Licencia Denegada
+Censo 1996|1996|15|UNIVERSIDAD CATOLICA DE SANTA MARIA|UNIVERSIDAD CATOLICA DE SANTA MARIA|Universidad Católica de Santa María|260000015|Universidad|Asociativa- Sin fines de lucro|06/12/1961|Licenciada
+TUNI||||UNIVERSIDAD CATOLICA DE SANTA MARIA|Universidad Católica de Santa María|260000015|Universidad|Asociativa- Sin fines de lucro|06/12/1961|Licenciada
+Censo 2010|2010|035|UNIVERSIDAD CATÓLICA DE TRUJILLO|UNIVERSIDAD CATOLICA DE TRUJILLO|Universidad Católica de Trujillo Benedicto XVI|26000074A|Universidad|Asociativa- Sin fines de lucro|13/11/2000|Licenciada
+TUNI||||UNIVERSIDAD CATOLICA DE TRUJILLO BENEDICTO XVI|Universidad Católica de Trujillo Benedicto XVI|26000074A|Universidad|Asociativa- Sin fines de lucro|13/11/2000|Licenciada
+Censo 2010|2010|005|UNIVERSIDAD CATÓLICA LOS ÁNGELES DE CHIMBOTE|UNIVERSIDAD CATOLICA LOS ANGELES DE CHIMBOTE|Universidad Católica Los Ángeles de Chimbote|26000053A|Universidad|Asociativa- Sin fines de lucro|10/06/1985|Licenciada
+TUNI||||UNIVERSIDAD CATOLICA LOS ANGELES DE CHIMBOTE|Universidad Católica Los Ángeles de Chimbote|26000053A|Universidad|Asociativa- Sin fines de lucro|10/06/1985|Licenciada
+Censo 2010|2010|011|UNIVERSIDAD CATÓLICA SAN PABLO|UNIVERSIDAD CATOLICA SAN PABLO|Universidad Católica San Pablo|260000062|Universidad|Asociativa- Sin fines de lucro|10/01/1997|Licenciada
+TUNI||||UNIVERSIDAD CATOLICA SAN PABLO|Universidad Católica San Pablo|260000062|Universidad|Asociativa- Sin fines de lucro|10/01/1997|Licenciada
+Censo 2010|2010|010|UNIVERSIDAD CATÓLICA SANTA MARÍA|UNIVERSIDAD CATOLICA SANTA MARIA|Universidad Católica de Santa María|260000015|Universidad|Asociativa- Sin fines de lucro|06/12/1961|Licenciada
+Censo 2010|2010|040|UNIVERSIDAD CATÓLICA SANTO TORIBIO DE  MOGROVEJO|UNIVERSIDAD CATOLICA SANTO TORIBIO DE MOGROVEJO|Universidad Católica Santo Toribio de Mogrovejo|260000069|Universidad|Asociativa- Sin fines de lucro|14/10/1998|Licenciada
+TUNI||||UNIVERSIDAD CATOLICA SANTO TORIBIO DE MOGROVEJO|Universidad Católica Santo Toribio de Mogrovejo|260000069|Universidad|Asociativa- Sin fines de lucro|14/10/1998|Licenciada
+Censo 2010|2010|066|UNIVERSIDAD CATÓLICA SEDES SAPIENTIAE|UNIVERSIDAD CATOLICA SEDES SAPIENTIAE|Universidad Católica Sedes Sapientiae|260000071|Universidad|Asociativa- Sin fines de lucro|31/05/1998|Licenciada
+TUNI||||UNIVERSIDAD CATOLICA SEDES SAPIENTIAE|Universidad Católica Sedes Sapientiae|260000071|Universidad|Asociativa- Sin fines de lucro|31/05/1998|Licenciada
+Censo 1996|1996|52|UNIVERSIDAD CESAR VALLEJO|UNIVERSIDAD CESAR VALLEJO|Universidad César Vallejo S.A.C. / Universidad Privada César Vallejo|260000052|Universidad|Societaria- Con fines de lucro|12/11/1991|Licenciada
+TUNI||||UNIVERSIDAD CESAR VALLEJO S A C|Universidad César Vallejo S.A.C.|260000052|Universidad|Societaria- Con fines de lucro|12/11/1991|Licenciada
+TUNI||||UNIVERSIDAD CIENCIAS DE LA SALUD S A C|Universidad Ciencias de la Salud S.A.C.|260000111|Universidad|Societaria- Con fines de lucro|15/03/2010|Licencia Denegada
+Censo 2010|2010|082|UNIVERSIDAD CIENTÍFICA DEL PERÚ|UNIVERSIDAD CIENTIFICA DEL PERU|Universidad Científica del Perú|26000050A|Universidad|Asociativa- Sin fines de lucro|29/05/1990|Licencia Denegada
+TUNI||||UNIVERSIDAD CIENTIFICA DEL PERU|Universidad Científica del Perú|26000050A|Universidad|Asociativa- Sin fines de lucro|29/05/1990|Licencia Denegada
+Censo 2010|2010|065|UNIVERSIDAD CIENTÍFICA DEL SUR|UNIVERSIDAD CIENTIFICA DEL SUR|Universidad Científica del Sur S.A.C.|260000068|Universidad|Societaria- Con fines de lucro|05/02/1998|Licenciada
+TUNI||||UNIVERSIDAD CIENTIFICA DEL SUR S A C|Universidad Científica del Sur S.A.C.|260000068|Universidad|Societaria- Con fines de lucro|05/02/1998|Licenciada
+Censo 2010|2010|029|UNIVERSIDAD CONTINENTAL DE CIENCIA E INGENIERÍA|UNIVERSIDAD CONTINENTAL DE CIENCIA E INGENIERIA|Universidad Continental de Ciencia e Ingeniería / Universidad Continental S.A.C.|26000067A|Universidad|Societaria- Con fines de lucro|30/06/1998|Licenciada
+TUNI||||UNIVERSIDAD CONTINENTAL DE CIENCIA E INGENIERIA|Universidad Continental de Ciencia e Ingeniería|26000067A|Universidad|Societaria- Con fines de lucro|30/06/1998|Licenciada
+TUNI||||UNIVERSIDAD CONTINENTAL S A C|Universidad Continental S.A.C.|26000067A|Universidad|Societaria- Con fines de lucro|30/06/1998|Licenciada
+Censo 2010|2010|067|UNIVERSIDAD DE ADMINISTRACIÓN DE NEGOCIOS ESAN|UNIVERSIDAD DE ADMINISTRACION DE NEGOCIOS ESAN|Universidad ESAN|260000079|Universidad|Asociativa- Sin fines de lucro|10/07/2003|Licenciada
+TUNI||||UNIVERSIDAD DE AYACUCHO FEDERICO FROEBEL S A C|Universidad de Ayacucho Federico Froebel S.A.C.|260000112|Universidad|Societaria- Con fines de lucro|24/03/2010|Licencia Denegada
+TUNI||||UNIVERSIDAD DE CIENCIAS Y ARTES DE AMERICA LATINA S A C|Universidad de Ciencias y Artes de América Latina S.A.C.|260000108|Universidad|Societaria- Con fines de lucro|14/01/2010|Licenciada
+Censo 2010|2010|075|UNIVERSIDAD DE CIENCIAS Y HUMANIDADES|UNIVERSIDAD DE CIENCIAS Y HUMANIDADES|Asociación Civil Universidad de Ciencias y Humanidades|260000097|Universidad|Asociativa- Sin fines de lucro|16/12/2006|Licenciada
+TUNI||||UNIVERSIDAD DE HUANUCO|Universidad de Huánuco|260000047|Universidad|Asociativa- Sin fines de lucro|19/06/1989|Licenciada
+TUNI||||UNIVERSIDAD DE INGENIERIA Y TECNOLOGIA|Universidad de Ingeniería y Tecnología|260000132|Universidad|Asociativa- Sin fines de lucro|12/08/2011|Licenciada
+TUNI||||UNIVERSIDAD DE LAMBAYEQUE S A C|Universidad de Lambayeque S.A.C.|260000107|Universidad|Societaria- Con fines de lucro|14/01/2010|Licencia Denegada
+Censo 1996|1996|18|UNIVERSIDAD DE LIMA|UNIVERSIDAD DE LIMA|Universidad de Lima|260000018|Universidad|Asociativa- Sin fines de lucro|25/04/1962|Licenciada
+Censo 2010|2010|051|UNIVERSIDAD DE LIMA|UNIVERSIDAD DE LIMA|Universidad de Lima|260000018|Universidad|Asociativa- Sin fines de lucro|25/04/1962|Licenciada
+TUNI||||UNIVERSIDAD DE LIMA|Universidad de Lima|260000018|Universidad|Asociativa- Sin fines de lucro|25/04/1962|Licenciada
+Censo 1996|1996|29|UNIVERSIDAD DE PIURA|UNIVERSIDAD DE PIURA|Universidad de Piura|260000029|Universidad|Asociativa- Sin fines de lucro|02/06/1968|Licenciada
+Censo 2010|2010|089|UNIVERSIDAD DE PIURA|UNIVERSIDAD DE PIURA|Universidad de Piura|260000029|Universidad|Asociativa- Sin fines de lucro|02/06/1968|Licenciada
+TUNI||||UNIVERSIDAD DE PIURA|Universidad de Piura|260000029|Universidad|Asociativa- Sin fines de lucro|02/06/1968|Licenciada
+Censo 1996|1996|19|UNIVERSIDAD DE SAN MARTIN DE PORRES|UNIVERSIDAD DE SAN MARTIN DE PORRES|Universidad de San Martín de Porres|260000019|Universidad|Asociativa- Sin fines de lucro|17/05/1962|Licenciada
+Censo 2010|2010|052|UNIVERSIDAD DE SAN MARTÍN DE PORRES|UNIVERSIDAD DE SAN MARTIN DE PORRES|Universidad de San Martín de Porres|260000019|Universidad|Asociativa- Sin fines de lucro|17/05/1962|Licenciada
+TUNI||||UNIVERSIDAD DE SAN MARTIN DE PORRES|Universidad de San Martín de Porres|260000019|Universidad|Asociativa- Sin fines de lucro|17/05/1962|Licenciada
+Censo 1996|1996|43|UNIVERSIDAD DE TACNA|UNIVERSIDAD DE TACNA|24 / Universidad Privada de Tacna|260000043|Universidad|Asociativa- Sin fines de lucro|03/01/1985|Licenciada
+Censo 2010|2010|096|UNIVERSIDAD DE TACNA|UNIVERSIDAD DE TACNA|24 / Universidad Privada de Tacna|260000043|Universidad|Asociativa- Sin fines de lucro|03/01/1985|Licenciada
+Censo 1996|1996|17|UNIVERSIDAD DEL PACIFICO|UNIVERSIDAD DEL PACIFICO|Universidad del Pacífico|260000017|Universidad|Asociativa- Sin fines de lucro|28/02/1962|Licenciada
+Censo 2010|2010|050|UNIVERSIDAD DEL PACÍFICO|UNIVERSIDAD DEL PACIFICO|Universidad del Pacífico|260000017|Universidad|Asociativa- Sin fines de lucro|28/02/1962|Licenciada
+TUNI||||UNIVERSIDAD DEL PACIFICO|Universidad del Pacífico|260000017|Universidad|Asociativa- Sin fines de lucro|28/02/1962|Licenciada
+TUNI||||UNIVERSIDAD ESAN|Universidad ESAN|260000079|Universidad|Asociativa- Sin fines de lucro|10/07/2003|Licenciada
+Censo 1996|1996|20|UNIVERSIDAD FEMENINA DEL SAGRADO CORAZON|UNIVERSIDAD FEMENINA DEL SAGRADO CORAZON|Universidad Femenina del Sagrado Corazón|260000020|Universidad|Asociativa- Sin fines de lucro|24/12/1962|Licenciada
+Censo 2010|2010|053|UNIVERSIDAD FEMENINA DEL SAGRADO CORAZÓN|UNIVERSIDAD FEMENINA DEL SAGRADO CORAZON|Universidad Femenina del Sagrado Corazón|260000020|Universidad|Asociativa- Sin fines de lucro|24/12/1962|Licenciada
+TUNI||||UNIVERSIDAD FEMENINA DEL SAGRADO CORAZON|Universidad Femenina del Sagrado Corazón|260000020|Universidad|Asociativa- Sin fines de lucro|24/12/1962|Licenciada
+TUNI||||UNIVERSIDAD GLOBAL DEL CUSCO S A C|Universidad Global del Cusco S.A.C.|260000144|Universidad|Societaria- Con fines de lucro|25/07/2012|Licencia Denegada
+Censo 1996|1996|24|UNIVERSIDAD INCA GARCILASO DE LA VEGA|UNIVERSIDAD INCA GARCILASO DE LA VEGA|Universidad Inca Garcilaso de la Vega Asociación Civil|260000024|Universidad|Asociativa- Sin fines de lucro|21/12/1964|Licencia Denegada
+Censo 2010|2010|054|UNIVERSIDAD INCA GARCILASO DE LA VEGA|UNIVERSIDAD INCA GARCILASO DE LA VEGA|Universidad Inca Garcilaso de la Vega Asociación Civil|260000024|Universidad|Asociativa- Sin fines de lucro|21/12/1964|Licencia Denegada
+TUNI||||UNIVERSIDAD INCA GARCILASO DE LA VEGA ASOCIACION CIVIL|Universidad Inca Garcilaso de la Vega Asociación Civil|260000024|Universidad|Asociativa- Sin fines de lucro|21/12/1964|Licencia Denegada
+TUNI||||UNIVERSIDAD INTERAMERICANA PARA EL DESARROLLO S A C|Universidad Interamericana para el Desarrollo S.A.C.|260000117|Universidad|Societaria- Con fines de lucro|08/04/2010|Licenciada
+Censo 2010|2010|078|UNIVERSIDAD JAIME BAUSATE Y MEZA|UNIVERSIDAD JAIME BAUSATE Y MEZA|Universidad Jaime Bausate y Meza|26000100A|Universidad|Asociativa- Sin fines de lucro|13/11/2008|Licenciada
+TUNI||||UNIVERSIDAD JAIME BAUSATE Y MEZA|Universidad Jaime Bausate y Meza|26000100A|Universidad|Asociativa- Sin fines de lucro|13/11/2008|Licenciada
+Censo 2010|2010|085|UNIVERSIDAD JOSÉ CARLOS MARIÁTEGUI|UNIVERSIDAD JOSE CARLOS MARIATEGUI|Universidad José Carlos Mariátegui|26000048A|Universidad|Asociativa- Sin fines de lucro|24/12/1989|Licenciada
+TUNI||||UNIVERSIDAD JOSE CARLOS MARIATEGUI|Universidad José Carlos Mariátegui|26000048A|Universidad|Asociativa- Sin fines de lucro|24/12/1989|Licenciada
+TUNI||||UNIVERSIDAD LA SALLE|Universidad La Salle|260000133|Universidad|Asociativa- Sin fines de lucro|12/08/2011|Licenciada
+TUNI||||UNIVERSIDAD LATINOAMERICANA CIMA S A C|Universidad Latinoamericana CIMA S.A.C.|260000134|Universidad|Societaria- Con fines de lucro|22/09/2011|Licencia Denegada
+Censo 2010|2010|080|UNIVERSIDAD LE CORDON BLEU|UNIVERSIDAD LE CORDON BLEU|Universidad Le Cordon Bleu S.A.C.|260000104|Universidad|Societaria- Con fines de lucro|08/05/2009|Licenciada
+TUNI||||UNIVERSIDAD LE CORDON BLEU S A C|Universidad Le Cordon Bleu S.A.C.|260000104|Universidad|Societaria- Con fines de lucro|08/05/2009|Licenciada
+TUNI||||UNIVERSIDAD MARCELINO CHAMPAGNAT|Universidad Marcelino Champagnat|260000049|Universidad|Asociativa- Sin fines de lucro|05/01/1990|Licenciada
+TUNI||||UNIVERSIDAD MARIA AUXILIADORA S A C|Universidad María Auxiliadora S.A.C.|260000136|Universidad|Societaria- Con fines de lucro|22/12/2011|Licenciada
+TUNI||||UNIVERSIDAD MARITIMA DEL PERU S A C|Universidad Marítima del Perú S.A.C.|260000141|Universidad|Societaria- Con fines de lucro|25/07/2012|Licencia Denegada
+Censo 1996|1996|22|UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA|UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA|Universidad Nacional Agraria de la Selva|160000022|Universidad|Público|17/02/1964|Licenciada
+Censo 2010|2010|021|UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA|UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA|Universidad Nacional Agraria de la Selva|160000022|Universidad|Público|17/02/1964|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA|Universidad Nacional Agraria de la Selva|160000022|Universidad|Público|17/02/1964|Licenciada
+Censo 1996|1996|7|UNIVERSIDAD NACIONAL AGRARIA LA MOLINA|UNIVERSIDAD NACIONAL AGRARIA LA MOLINA|Universidad Nacional Agraria La Molina|160000007|Universidad|Público|08/04/1960|Licenciada
+Censo 2010|2010|044|UNIVERSIDAD NACIONAL AGRARIA LA MOLINA|UNIVERSIDAD NACIONAL AGRARIA LA MOLINA|Universidad Nacional Agraria La Molina|160000007|Universidad|Público|08/04/1960|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL AGRARIA LA MOLINA|Universidad Nacional Agraria La Molina|160000007|Universidad|Público|08/04/1960|Licenciada
+Censo 2010|2010|084|UNIVERSIDAD NACIONAL AMAZÓNICA DE MADRE DE DIOS|UNIVERSIDAD NACIONAL AMAZONICA DE MADRE DE DIOS|Universidad Nacional Amazónica de Madre de Dios|160000075|Universidad|Público|05/07/2000|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL AMAZONICA DE MADRE DE DIOS|Universidad Nacional Amazónica de Madre de Dios|160000075|Universidad|Público|05/07/2000|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL AUTONOMA ALTOANDINA DE TARMA|Universidad Nacional Autónoma Altoandina de Tarma|160000127|Universidad|Público|14/01/2011|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL AUTONOMA DE ALTO AMAZONAS|Universidad Nacional Autónoma de Alto Amazonas|160000126|Universidad|Público|11/01/2011|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL AUTONOMA DE CHOTA|Universidad Nacional Autónoma de Chota|160000120|Universidad|Público|11/05/2010|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL AUTONOMA DE HUANTA|Universidad Nacional Autónoma de Huanta|160000128|Universidad|Público|28/01/2011|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL AUTONOMA DE TAYACAJA DANIEL HERNANDEZ MORILLO|Universidad Nacional Autónoma de Tayacaja Daniel Hernández Morillo|160000138|Universidad|Público|22/06/2011|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL CIRO ALEGRIA|Universidad Nacional Ciro Alegría|160000139|Universidad|Público|17/07/2011|Licenciada
+Censo 1996|1996|26|UNIVERSIDAD NACIONAL DANIEL ALCIDES CARRION|UNIVERSIDAD NACIONAL DANIEL ALCIDES CARRION|Universidad Nacional Daniel Alcides Carrión|160000026|Universidad|Público|23/04/1965|Licenciada
+Censo 2010|2010|087|UNIVERSIDAD NACIONAL DANIEL ALCIDES CARRIÓN|UNIVERSIDAD NACIONAL DANIEL ALCIDES CARRION|Universidad Nacional Daniel Alcides Carrión|160000026|Universidad|Público|23/04/1965|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DANIEL ALCIDES CARRION|Universidad Nacional Daniel Alcides Carrión|160000026|Universidad|Público|23/04/1965|Licenciada
+Censo 1996|1996|33|UNIVERSIDAD NACIONAL DE ANCASH SANTIAGO ANTUNEZ DE MAYOLO|UNIVERSIDAD NACIONAL DE ANCASH SANTIAGO ANTUNEZ DE MAYOLO|Universidad Nacional Santiago Antúnez de Mayolo|160000033|Universidad|Público|24/05/1977|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE BARRANCA|Universidad Nacional de Barranca|160000121|Universidad|Público|06/07/2010|Licenciada
+Censo 1996|1996|16|UNIVERSIDAD NACIONAL DE CAJAMARCA|UNIVERSIDAD NACIONAL DE CAJAMARCA|Universidad Nacional de Cajamarca|160000016|Universidad|Público|13/02/1962|Licenciada
+Censo 2010|2010|013|UNIVERSIDAD NACIONAL DE CAJAMARCA|UNIVERSIDAD NACIONAL DE CAJAMARCA|Universidad Nacional de Cajamarca|160000016|Universidad|Público|13/02/1962|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE CAJAMARCA|Universidad Nacional de Cajamarca|160000016|Universidad|Público|13/02/1962|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE CANETE|Universidad Nacional de Cañete|160000122|Universidad|Público|22/12/2009|Licenciada
+Censo 1996|1996|25|UNIVERSIDAD NACIONAL DE EDUCACION ENRIQUE GUZMAN Y VALLE|UNIVERSIDAD NACIONAL DE EDUCACION ENRIQUE GUZMAN Y VALLE|Universidad Nacional de Educación Enrique Guzmán y Valle|160000025|Universidad|Público|23/04/1965|Licenciada
+Censo 2010|2010|046|UNIVERSIDAD NACIONAL DE EDUCACIÓN ENRIQUE GUZMAN Y VALLE|UNIVERSIDAD NACIONAL DE EDUCACION ENRIQUE GUZMAN Y VALLE|Universidad Nacional de Educación Enrique Guzmán y Valle|160000025|Universidad|Público|23/04/1965|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE EDUCACION ENRIQUE GUZMAN Y VALLE|Universidad Nacional de Educación Enrique Guzmán y Valle|160000025|Universidad|Público|23/04/1965|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE FRONTERA|Universidad Nacional de Frontera|160000106|Universidad|Público|05/08/2010|Licenciada
+Censo 1996|1996|51|UNIVERSIDAD NACIONAL DE HUANCAVELICA|UNIVERSIDAD NACIONAL DE HUANCAVELICA|Universidad Nacional de Huancavelica|160000051|Universidad|Público|20/06/1990|Licenciada
+Censo 2010|2010|019|UNIVERSIDAD NACIONAL DE HUANCAVELICA|UNIVERSIDAD NACIONAL DE HUANCAVELICA|Universidad Nacional de Huancavelica|160000051|Universidad|Público|20/06/1990|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE HUANCAVELICA|Universidad Nacional de Huancavelica|160000051|Universidad|Público|20/06/1990|Licenciada
+Censo 1996|1996|6|UNIVERSIDAD NACIONAL DE INGENIERIA|UNIVERSIDAD NACIONAL DE INGENIERIA|Universidad Nacional de Ingeniería|160000006|Universidad|Público|18/03/1876|Licenciada
+Censo 2010|2010|043|UNIVERSIDAD NACIONAL DE INGENIERÍA|UNIVERSIDAD NACIONAL DE INGENIERIA|Universidad Nacional de Ingeniería|160000006|Universidad|Público|18/03/1876|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE INGENIERIA|Universidad Nacional de Ingeniería|160000006|Universidad|Público|18/03/1876|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE JAEN|Universidad Nacional de Jaén|160000101|Universidad|Público|12/12/2008|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE JULIACA|Universidad Nacional de Juliaca|160000098|Universidad|Público|25/07/2007|Licenciada
+Censo 1996|1996|11|UNIVERSIDAD NACIONAL DE LA AMAZONIA PERUANA|UNIVERSIDAD NACIONAL DE LA AMAZONIA PERUANA|Universidad Nacional de la Amazonía Peruana|160000011|Universidad|Público|14/01/1961|Licenciada
+Censo 2010|2010|081|UNIVERSIDAD NACIONAL DE LA AMAZONÍA PERUANA|UNIVERSIDAD NACIONAL DE LA AMAZONIA PERUANA|Universidad Nacional de la Amazonía Peruana|160000011|Universidad|Público|14/01/1961|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE LA AMAZONIA PERUANA|Universidad Nacional de la Amazonía Peruana|160000011|Universidad|Público|14/01/1961|Licenciada
+Censo 2010|2010|086|UNIVERSIDAD NACIONAL DE MOQUEGUA|UNIVERSIDAD NACIONAL DE MOQUEGUA|Universidad Nacional de Moquegua|160000095|Universidad|Público|24/05/2005|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE MOQUEGUA|Universidad Nacional de Moquegua|160000095|Universidad|Público|24/05/2005|Licenciada
+Censo 1996|1996|13|UNIVERSIDAD NACIONAL DE PIURA|UNIVERSIDAD NACIONAL DE PIURA|Universidad Nacional de Piura|160000013|Universidad|Público|03/03/1961|Licenciada
+Censo 2010|2010|088|UNIVERSIDAD NACIONAL DE PIURA|UNIVERSIDAD NACIONAL DE PIURA|Universidad Nacional de Piura|160000013|Universidad|Público|03/03/1961|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE PIURA|Universidad Nacional de Piura|160000013|Universidad|Público|03/03/1961|Licenciada
+Censo 1996|1996|5|UNIVERSIDAD NACIONAL DE SAN AGUSTIN|UNIVERSIDAD NACIONAL DE SAN AGUSTIN|Universidad Nacional de San Agustín de Arequipa|160000005|Universidad|Público|11/11/1828|Licenciada
+Censo 2010|2010|009|UNIVERSIDAD NACIONAL DE SAN AGUSTÍN|UNIVERSIDAD NACIONAL DE SAN AGUSTIN|Universidad Nacional de San Agustín de Arequipa|160000005|Universidad|Público|11/11/1828|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE SAN AGUSTIN DE AREQUIPA|Universidad Nacional de San Agustín de Arequipa|160000005|Universidad|Público|11/11/1828|Licenciada
+Censo 2010|2010|017|UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD|UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD|Universidad Nacional de San Antonio Abad del Cusco|160000003|Universidad|Público|01/06/1692|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO|Universidad Nacional de San Antonio Abad del Cusco|160000003|Universidad|Público|01/06/1692|Licenciada
+Censo 1996|1996|3|UNIVERSIDAD NACIONAL DE SAN ANTONIO DE ABAD DEL CUSCO|UNIVERSIDAD NACIONAL DE SAN ANTONIO DE ABAD DEL CUSCO|Universidad Nacional de San Antonio Abad del Cusco|160000003|Universidad|Público|01/06/1692|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE SAN CRISTOBAL DE HUAMANGA|Universidad Nacional de San Cristóbal de Huamanga|160000002|Universidad|Público|03/07/1677|Licenciada
+Censo 1996|1996|34|UNIVERSIDAD NACIONAL DE SAN MARTIN|UNIVERSIDAD NACIONAL DE SAN MARTIN|129 / Universidad Nacional de San Martín|160000034|Universidad|Público|18/12/1979|Licenciada
+Censo 2010|2010|094|UNIVERSIDAD NACIONAL DE SAN MARTÍN|UNIVERSIDAD NACIONAL DE SAN MARTIN|129 / Universidad Nacional de San Martín|160000034|Universidad|Público|18/12/1979|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE SAN MARTIN|Universidad Nacional de San Martín|160000034|Universidad|Público|18/12/1979|Licenciada
+Censo 1996|1996|4|UNIVERSIDAD NACIONAL DE TRUJILLO|UNIVERSIDAD NACIONAL DE TRUJILLO|Universidad Nacional de Trujillo|160000004|Universidad|Público|10/05/1824|Licenciada
+Censo 2010|2010|031|UNIVERSIDAD NACIONAL DE TRUJILLO|UNIVERSIDAD NACIONAL DE TRUJILLO|Universidad Nacional de Trujillo|160000004|Universidad|Público|10/05/1824|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE TRUJILLO|Universidad Nacional de Trujillo|160000004|Universidad|Público|10/05/1824|Licenciada
+Censo 1996|1996|41|UNIVERSIDAD NACIONAL DE TUMBES|UNIVERSIDAD NACIONAL DE TUMBES|Universidad Nacional de Tumbes|160000041|Universidad|Público|23/06/1984|Licenciada
+Censo 2010|2010|097|UNIVERSIDAD NACIONAL DE TUMBES|UNIVERSIDAD NACIONAL DE TUMBES|Universidad Nacional de Tumbes|160000041|Universidad|Público|23/06/1984|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE TUMBES|Universidad Nacional de Tumbes|160000041|Universidad|Público|23/06/1984|Licenciada
+Censo 1996|1996|35|UNIVERSIDAD NACIONAL DE UCAYALI|UNIVERSIDAD NACIONAL DE UCAYALI|Universidad Nacional de Ucayali|160000035|Universidad|Público|18/12/1979|Licenciada
+Censo 2010|2010|099|UNIVERSIDAD NACIONAL DE UCAYALI|UNIVERSIDAD NACIONAL DE UCAYALI|Universidad Nacional de Ucayali|160000035|Universidad|Público|18/12/1979|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DE UCAYALI|Universidad Nacional de Ucayali|160000035|Universidad|Público|18/12/1979|Licenciada
+Censo 1996|1996|12|UNIVERSIDAD NACIONAL DEL ALTIPLANO|UNIVERSIDAD NACIONAL DEL ALTIPLANO|Universidad Nacional del Altiplano|160000012|Universidad|Público|29/08/1856|Licenciada
+Censo 2010|2010|090|UNIVERSIDAD NACIONAL DEL ALTIPLANO|UNIVERSIDAD NACIONAL DEL ALTIPLANO|Universidad Nacional del Altiplano|160000012|Universidad|Público|29/08/1856|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DEL ALTIPLANO|Universidad Nacional del Altiplano|160000012|Universidad|Público|29/08/1856|Licenciada
+Censo 1996|1996|27|UNIVERSIDAD NACIONAL DEL CALLAO|UNIVERSIDAD NACIONAL DEL CALLAO|126 / Universidad Nacional del Callao|160000027|Universidad|Público|02/09/1966|Licenciada
+Censo 2010|2010|016|UNIVERSIDAD NACIONAL DEL CALLAO|UNIVERSIDAD NACIONAL DEL CALLAO|126 / Universidad Nacional del Callao|160000027|Universidad|Público|02/09/1966|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DEL CALLAO|Universidad Nacional del Callao|160000027|Universidad|Público|02/09/1966|Licenciada
+Censo 1996|1996|10|UNIVERSIDAD NACIONAL DEL CENTRO DEL PERU|UNIVERSIDAD NACIONAL DEL CENTRO DEL PERU|Universidad Nacional del Centro del Perú|160000010|Universidad|Público|16/12/1959|Licenciada
+Censo 2010|2010|027|UNIVERSIDAD NACIONAL DEL CENTRO DEL PERU|UNIVERSIDAD NACIONAL DEL CENTRO DEL PERU|Universidad Nacional del Centro del Perú|160000010|Universidad|Público|16/12/1959|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DEL CENTRO DEL PERU|Universidad Nacional del Centro del Perú|160000010|Universidad|Público|16/12/1959|Licenciada
+Censo 1996|1996|42|UNIVERSIDAD NACIONAL DEL SANTA|UNIVERSIDAD NACIONAL DEL SANTA|Universidad Nacional del Santa|160000042|Universidad|Público|20/12/1984|Licenciada
+Censo 2010|2010|003|UNIVERSIDAD NACIONAL DEL SANTA|UNIVERSIDAD NACIONAL DEL SANTA|Universidad Nacional del Santa|160000042|Universidad|Público|20/12/1984|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL DEL SANTA|Universidad Nacional del Santa|160000042|Universidad|Público|20/12/1984|Licenciada
+Censo 1996|1996|21|UNIVERSIDAD NACIONAL FEDERICO VILLARREAL|UNIVERSIDAD NACIONAL FEDERICO VILLARREAL|Universidad Nacional Federico Villarreal|160000021|Universidad|Público|30/10/1963|Licenciada
+Censo 2010|2010|045|UNIVERSIDAD NACIONAL FEDERICO VILLARREAL|UNIVERSIDAD NACIONAL FEDERICO VILLARREAL|Universidad Nacional Federico Villarreal|160000021|Universidad|Público|30/10/1963|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL FEDERICO VILLARREAL|Universidad Nacional Federico Villarreal|160000021|Universidad|Público|30/10/1963|Licenciada
+Censo 1996|1996|23|UNIVERSIDAD NACIONAL HERMILIO VALDIZAN|UNIVERSIDAD NACIONAL HERMILIO VALDIZAN|Universidad Nacional Hermilio Valdizán de Huánuco|160000023|Universidad|Público|21/02/1964|Licenciada
+Censo 2010|2010|022|UNIVERSIDAD NACIONAL HERMILIO VALDIZÁN|UNIVERSIDAD NACIONAL HERMILIO VALDIZAN|Universidad Nacional Hermilio Valdizán de Huánuco|160000023|Universidad|Público|21/02/1964|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL HERMILIO VALDIZAN DE HUANUCO|Universidad Nacional Hermilio Valdizán de Huánuco|160000023|Universidad|Público|21/02/1964|Licenciada
+Censo 2010|2010|098|UNIVERSIDAD NACIONAL INTERCULTURAL DE LA AMAZONÍA|UNIVERSIDAD NACIONAL INTERCULTURAL DE LA AMAZONIA|Universidad Nacional Intercultural de la Amazonía|160000084|Universidad|Público|10/12/1999|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL INTERCULTURAL DE LA AMAZONIA|Universidad Nacional Intercultural de la Amazonía|160000084|Universidad|Público|10/12/1999|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL INTERCULTURAL DE LA SELVA CENTRAL JUAN SANTOS ATAHUALPA|Universidad Nacional Intercultural de la Selva Central Juan Santos Atahualpa|160000124|Universidad|Público|17/11/2010|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL INTERCULTURAL DE QUILLABAMBA|Universidad Nacional Intercultural de Quillabamba|160000125|Universidad|Público|30/11/2010|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL INTERCULTURAL FABIOLA SALAZAR LEGUIA DE BAGUA|Universidad Nacional Intercultural Fabiola Salazar Leguía de Bagua|160000123|Universidad|Público|18/11/2010|Licenciada
+Censo 1996|1996|32|UNIVERSIDAD NACIONAL JORGE BASADRE GROHMANN|UNIVERSIDAD NACIONAL JORGE BASADRE GROHMANN|Universidad Nacional Jorge Basadre Grohmann|160000032|Universidad|Público|26/08/1971|Licenciada
+Censo 2010|2010|095|UNIVERSIDAD NACIONAL JORGE BASADRE GROHMANN|UNIVERSIDAD NACIONAL JORGE BASADRE GROHMANN|Universidad Nacional Jorge Basadre Grohmann|160000032|Universidad|Público|26/08/1971|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL JORGE BASADRE GROHMANN|Universidad Nacional Jorge Basadre Grohmann|160000032|Universidad|Público|26/08/1971|Licenciada
+Censo 1996|1996|28|UNIVERSIDAD NACIONAL JOSE FAUSTINO SANCHEZ CARRION|UNIVERSIDAD NACIONAL JOSE FAUSTINO SANCHEZ CARRION|Universidad Nacional José Faustino Sánchez Carrión|160000028|Universidad|Público|31/12/1968|Licenciada
+Censo 2010|2010|047|UNIVERSIDAD NACIONAL JOSÉ FAUSTINO  SÁNCHEZ CARRIÓN|UNIVERSIDAD NACIONAL JOSE FAUSTINO SANCHEZ CARRION|Universidad Nacional José Faustino Sánchez Carrión|160000028|Universidad|Público|31/12/1968|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL JOSE FAUSTINO SANCHEZ CARRION|Universidad Nacional José Faustino Sánchez Carrión|160000028|Universidad|Público|31/12/1968|Licenciada
+Censo 2010|2010|008|UNIVERSIDAD NACIONAL JOSÉ MARÍA ARGUEDAS|UNIVERSIDAD NACIONAL JOSE MARIA ARGUEDAS|Universidad Nacional José María Arguedas|160000089|Universidad|Público|29/10/2004|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL JOSE MARIA ARGUEDAS|Universidad Nacional José María Arguedas|160000089|Universidad|Público|29/10/2004|Licenciada
+Censo 1996|1996|1|UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS|UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS|Universidad Nacional Mayor de San Marcos|160000001|Universidad|Público|12/05/1551|Licenciada
+Censo 2010|2010|042|UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS|UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS|Universidad Nacional Mayor de San Marcos|160000001|Universidad|Público|12/05/1551|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS|Universidad Nacional Mayor de San Marcos|160000001|Universidad|Público|12/05/1551|Licenciada
+Censo 2010|2010|007|UNIVERSIDAD NACIONAL MICAELA BASTIDAS DE APURÍMAC|UNIVERSIDAD NACIONAL MICAELA BASTIDAS DE APURIMAC|Universidad Nacional Micaela Bastidas de Apurímac|160000077|Universidad|Público|26/09/2000|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL MICAELA BASTIDAS DE APURIMAC|Universidad Nacional Micaela Bastidas de Apurímac|160000077|Universidad|Público|26/09/2000|Licenciada
+Censo 1996|1996|31|UNIVERSIDAD NACIONAL PEDRO RUIZ GALLO|UNIVERSIDAD NACIONAL PEDRO RUIZ GALLO|Universidad Nacional Pedro Ruiz Gallo|160000031|Universidad|Público|17/03/1970|Licenciada
+Censo 2010|2010|037|UNIVERSIDAD NACIONAL PEDRO RUÍZ GALLO|UNIVERSIDAD NACIONAL PEDRO RUIZ GALLO|Universidad Nacional Pedro Ruiz Gallo|160000031|Universidad|Público|17/03/1970|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL PEDRO RUIZ GALLO|Universidad Nacional Pedro Ruiz Gallo|160000031|Universidad|Público|17/03/1970|Licenciada
+Censo 1996|1996|2|UNIVERSIDAD NACIONAL SAN CRISTOBAL DE HUAMANGA|UNIVERSIDAD NACIONAL SAN CRISTOBAL DE HUAMANGA|Universidad Nacional de San Cristóbal de Huamanga|160000002|Universidad|Público|03/07/1677|Licenciada
+Censo 2010|2010|012|UNIVERSIDAD NACIONAL SAN CRISTOBAL DE HUAMANGA|UNIVERSIDAD NACIONAL SAN CRISTOBAL DE HUAMANGA|Universidad Nacional de San Cristóbal de Huamanga|160000002|Universidad|Público|03/07/1677|Licenciada
+Censo 1996|1996|9|UNIVERSIDAD NACIONAL SAN LUIS GONZAGA|UNIVERSIDAD NACIONAL SAN LUIS GONZAGA|Universidad Nacional San Luis Gonzaga / Universidad Nacional San Luis Gonzaga de Ica|160000009|Universidad|Público|20/12/1955|Licenciada
+Censo 2010|2010|024|UNIVERSIDAD NACIONAL SAN LUIS GONZAGA|UNIVERSIDAD NACIONAL SAN LUIS GONZAGA|Universidad Nacional San Luis Gonzaga / Universidad Nacional San Luis Gonzaga de Ica|160000009|Universidad|Público|20/12/1955|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL SAN LUIS GONZAGA|Universidad Nacional San Luis Gonzaga|160000009|Universidad|Público|20/12/1955|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL SAN LUIS GONZAGA DE ICA|Universidad Nacional San Luis Gonzaga de Ica|160000009|Universidad|Público|20/12/1955|Licenciada
+Censo 2010|2010|002|UNIVERSIDAD NACIONAL SANTIAGO ANTÚNEZ DE MAYOLO|UNIVERSIDAD NACIONAL SANTIAGO ANTUNEZ DE MAYOLO|Universidad Nacional Santiago Antúnez de Mayolo|160000033|Universidad|Público|24/05/1977|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL SANTIAGO ANTUNEZ DE MAYOLO|Universidad Nacional Santiago Antúnez de Mayolo|160000033|Universidad|Público|24/05/1977|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL TECNOLOGICA DE LIMA SUR|Universidad Nacional Tecnológica de Lima Sur|16000088A|Universidad|Público|10/01/2001|Licenciada
+Censo 2010|2010|069|UNIVERSIDAD NACIONAL TECNOLÓGICA DEL CONO SUR DE LIMA|UNIVERSIDAD NACIONAL TECNOLOGICA DEL CONO SUR DE LIMA|Universidad Nacional Tecnológica de Lima Sur|16000088A|Universidad|Público|10/01/2001|Licenciada
+Censo 2010|2010|001|UNIVERSIDAD NACIONAL TORIBIO RODRIGUEZ DE MENDOZA DE AMAZONAS|UNIVERSIDAD NACIONAL TORIBIO RODRIGUEZ DE MENDOZA DE AMAZONAS|Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas|160000076|Universidad|Público|18/09/2000|Licenciada
+TUNI||||UNIVERSIDAD NACIONAL TORIBIO RODRIGUEZ DE MENDOZA DE AMAZONAS|Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas|160000076|Universidad|Público|18/09/2000|Licenciada
+Censo 2010|2010|020|UNIVERSIDAD PARA EL DESARROLLO ANDINO|UNIVERSIDAD PARA EL DESARROLLO ANDINO|Universidad para el Desarrollo Andino|260000082|Universidad|Asociativa- Sin fines de lucro|12/06/2002|Licenciada
+TUNI||||UNIVERSIDAD PARA EL DESARROLLO ANDINO|Universidad para el Desarrollo Andino|260000082|Universidad|Asociativa- Sin fines de lucro|12/06/2002|Licenciada
+Censo 1996|1996|44|UNIVERSIDAD PARTICULAR DE CHICLAYO|UNIVERSIDAD PARTICULAR DE CHICLAYO|Universidad Particular de Chiclayo|260000044|Universidad|Asociativa- Sin fines de lucro|11/01/1985|Licencia Denegada
+Censo 2010|2010|038|UNIVERSIDAD PARTICULAR DE CHICLAYO|UNIVERSIDAD PARTICULAR DE CHICLAYO|Universidad Particular de Chiclayo|260000044|Universidad|Asociativa- Sin fines de lucro|11/01/1985|Licencia Denegada
+TUNI||||UNIVERSIDAD PARTICULAR DE CHICLAYO|Universidad Particular de Chiclayo|260000044|Universidad|Asociativa- Sin fines de lucro|11/01/1985|Licencia Denegada
+Censo 1996|1996|50|UNIVERSIDAD PARTICULAR DE IQUITOS|UNIVERSIDAD PARTICULAR DE IQUITOS|Universidad Científica del Perú|26000050A|Universidad|Asociativa- Sin fines de lucro|29/05/1990|Licencia Denegada
+Censo 1996|1996|49|UNIVERSIDAD PARTICULAR MARCELINO CHAMPAGNAT|UNIVERSIDAD PARTICULAR MARCELINO CHAMPAGNAT|Universidad Marcelino Champagnat|260000049|Universidad|Asociativa- Sin fines de lucro|05/01/1990|Licenciada
+Censo 1996|1996|40|UNIVERSIDAD PARTICULAR TECNOLOGICA DE LOS ANDES|UNIVERSIDAD PARTICULAR TECNOLOGICA DE LOS ANDES|Universidad Tecnológica de los Andes|260000040|Universidad|Asociativa- Sin fines de lucro|07/06/1984|Licenciada
+TUNI||||UNIVERSIDAD PERUANA AUSTRAL DEL CUSCO S A C|Universidad Peruana Austral del Cusco S.A.C.|260000114|Universidad|Societaria- Con fines de lucro|08/04/2010|Licencia Denegada
+Censo 1996|1996|14|UNIVERSIDAD PERUANA CAYETANO HEREDIA|UNIVERSIDAD PERUANA CAYETANO HEREDIA|Universidad Peruana Cayetano Heredia|260000014|Universidad|Asociativa- Sin fines de lucro|22/09/1961|Licenciada
+Censo 2010|2010|049|UNIVERSIDAD PERUANA CAYETANO HEREDIA|UNIVERSIDAD PERUANA CAYETANO HEREDIA|Universidad Peruana Cayetano Heredia|260000014|Universidad|Asociativa- Sin fines de lucro|22/09/1961|Licenciada
+TUNI||||UNIVERSIDAD PERUANA CAYETANO HEREDIA|Universidad Peruana Cayetano Heredia|260000014|Universidad|Asociativa- Sin fines de lucro|22/09/1961|Licenciada
+TUNI||||UNIVERSIDAD PERUANA DE ARTE ORVAL S A C|Universidad Peruana de Arte Orval S.A.C.||Universidad|Societaria- Con fines de lucro|29/01/2010|Licencia Denegada
+Censo 1996|1996|54|UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS|UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS|Universidad Peruana de Ciencias Aplicadas S.A.C.|260000054|Universidad|Societaria- Con fines de lucro|05/01/1994|Licenciada
+Censo 2010|2010|058|UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS|UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS|Universidad Peruana de Ciencias Aplicadas S.A.C.|260000054|Universidad|Societaria- Con fines de lucro|05/01/1994|Licenciada
+TUNI||||UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS S A C|Universidad Peruana de Ciencias Aplicadas S.A.C.|260000054|Universidad|Societaria- Con fines de lucro|05/01/1994|Licenciada
+Censo 2010|2010|070|UNIVERSIDAD PERUANA DE CIENCIAS E INFORMÁTICA|UNIVERSIDAD PERUANA DE CIENCIAS E INFORMATICA|Universidad Peruana de Ciencias e Informática S.A.C.|260000081|Universidad|Societaria- Con fines de lucro|19/07/2002|Licencia Denegada
+TUNI||||UNIVERSIDAD PERUANA DE CIENCIAS E INFORMATICA S A C|Universidad Peruana de Ciencias e Informática S.A.C.|260000081|Universidad|Societaria- Con fines de lucro|19/07/2002|Licencia Denegada
+Censo 2010|2010|076|UNIVERSIDAD PERUANA DE INTEGRACIÓN GLOBAL|UNIVERSIDAD PERUANA DE INTEGRACION GLOBAL|Universidad Peruana de Integración Global S.A.C.|260000093|Universidad|Societaria- Con fines de lucro|29/03/2007|Licencia Denegada
+TUNI||||UNIVERSIDAD PERUANA DE INTEGRACION GLOBAL S A C|Universidad Peruana de Integración Global S.A.C.|260000093|Universidad|Societaria- Con fines de lucro|29/03/2007|Licencia Denegada
+TUNI||||UNIVERSIDAD PERUANA DE INVESTIGACION Y NEGOCIOS S A C|Universidad Peruana de Investigación y Negocios S.A.C.|260000113|Universidad|Societaria- Con fines de lucro|08/04/2010|Licencia Denegada
+Censo 2010|2010|068|UNIVERSIDAD PERUANA DE LAS AMÉRICAS|UNIVERSIDAD PERUANA DE LAS AMERICAS|Universidad Peruana de las Américas S.A.C.|260000078|Universidad|Societaria- Con fines de lucro|14/08/2002|Licenciada
+TUNI||||UNIVERSIDAD PERUANA DE LAS AMERICAS S A C|Universidad Peruana de las Américas S.A.C.|260000078|Universidad|Societaria- Con fines de lucro|14/08/2002|Licenciada
+Censo 2010|2010|030|UNIVERSIDAD PERUANA DEL CENTRO|UNIVERSIDAD PERUANA DEL CENTRO|Universidad Peruana del Centro|260000102|Universidad|Asociativa- Sin fines de lucro|11/03/2009|Licenciada
+TUNI||||UNIVERSIDAD PERUANA DEL CENTRO|Universidad Peruana del Centro|260000102|Universidad|Asociativa- Sin fines de lucro|11/03/2009|Licenciada
+Censo 2010|2010|083|UNIVERSIDAD PERUANA DEL ORIENTE|UNIVERSIDAD PERUANA DEL ORIENTE|Universidad Peruana del Oriente S.A.C.|260000094|Universidad|Societaria- Con fines de lucro|15/12/2006|Licencia Denegada
+TUNI||||UNIVERSIDAD PERUANA DEL ORIENTE S A C|Universidad Peruana del Oriente S.A.C.|260000094|Universidad|Societaria- Con fines de lucro|15/12/2006|Licencia Denegada
+Censo 1996|1996|37|UNIVERSIDAD PERUANA LOS ANDES|UNIVERSIDAD PERUANA LOS ANDES|Universidad Peruana Los Andes|260000037|Universidad|Asociativa- Sin fines de lucro|30/12/1983|Licenciada
+Censo 2010|2010|028|UNIVERSIDAD PERUANA  LOS ANDES|UNIVERSIDAD PERUANA LOS ANDES|Universidad Peruana Los Andes|260000037|Universidad|Asociativa- Sin fines de lucro|30/12/1983|Licenciada
+TUNI||||UNIVERSIDAD PERUANA LOS ANDES|Universidad Peruana Los Andes|260000037|Universidad|Asociativa- Sin fines de lucro|30/12/1983|Licenciada
+TUNI||||UNIVERSIDAD PERUANA SANTO TOMAS DE AQUINO DE CIENCIA E INTEGRACION S A C|Universidad Peruana Santo Tomás de Aquino de Ciencia e Integración S.A.C.|260000145|Universidad|Societaria- Con fines de lucro|25/07/2012|Licencia Denegada
+Censo 2010|2010|074|UNIVERSIDAD PERUANA SIMÓN BOLIVAR|UNIVERSIDAD PERUANA SIMON BOLIVAR|Universidad Peruana Simón Bolívar S.A.C.|260000092|Universidad|Societaria- Con fines de lucro|25/10/2006|Licencia Denegada
+TUNI||||UNIVERSIDAD PERUANA SIMON BOLIVAR S A C|Universidad Peruana Simón Bolívar S.A.C.|260000092|Universidad|Societaria- Con fines de lucro|25/10/2006|Licencia Denegada
+Censo 1996|1996|38|UNIVERSIDAD PERUANA UNION|UNIVERSIDAD PERUANA UNION|Universidad Peruana Unión|260000038|Universidad|Asociativa- Sin fines de lucro|30/12/1983|Licenciada
+Censo 2010|2010|056|UNIVERSIDAD PERUANA UNIÓN|UNIVERSIDAD PERUANA UNION|Universidad Peruana Unión|260000038|Universidad|Asociativa- Sin fines de lucro|30/12/1983|Licenciada
+TUNI||||UNIVERSIDAD PERUANA UNION|Universidad Peruana Unión|260000038|Universidad|Asociativa- Sin fines de lucro|30/12/1983|Licenciada
+TUNI||||UNIVERSIDAD POLITECNICA AMAZONICA S A C|Universidad Politécnica Amazónica S.A.C.|26000137A|Universidad|Societaria- Con fines de lucro|22/12/2011|Licencia Denegada
+Censo 1996|1996|46|UNIVERSIDAD PRIVADA ANTENOR ORREGO|UNIVERSIDAD PRIVADA ANTENOR ORREGO|Universidad Privada Antenor Orrego|260000046|Universidad|Asociativa- Sin fines de lucro|26/07/1988|Licenciada
+Censo 2010|2010|032|UNIVERSIDAD PRIVADA ANTENOR ORREGO|UNIVERSIDAD PRIVADA ANTENOR ORREGO|Universidad Privada Antenor Orrego|260000046|Universidad|Asociativa- Sin fines de lucro|26/07/1988|Licenciada
+TUNI||||UNIVERSIDAD PRIVADA ANTENOR ORREGO|Universidad Privada Antenor Orrego|260000046|Universidad|Asociativa- Sin fines de lucro|26/07/1988|Licenciada
+Censo 2010|2010|014|UNIVERSIDAD PRIVADA ANTONIO GUILLERMO URRELO|UNIVERSIDAD PRIVADA ANTONIO GUILLERMO URRELO|Universidad Privada Antonio Guillermo Urrelo S.A.C.|260000070|Universidad|Societaria- Con fines de lucro|19/11/1998|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA ANTONIO GUILLERMO URRELO S A C|Universidad Privada Antonio Guillermo Urrelo S.A.C.|260000070|Universidad|Societaria- Con fines de lucro|19/11/1998|Licencia Denegada
+Censo 2010|2010|079|UNIVERSIDAD PRIVADA ARZOBISPO LOAYZA|UNIVERSIDAD PRIVADA ARZOBISPO LOAYZA|Universidad Privada Arzobispo Loayza S.A.C.|260000103|Universidad|Societaria- Con fines de lucro|12/03/2009|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA ARZOBISPO LOAYZA S A C|Universidad Privada Arzobispo Loayza S.A.C.|260000103|Universidad|Societaria- Con fines de lucro|12/03/2009|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA AUTONOMA DEL SUR S A C|Universidad Privada Autónoma del Sur S.A.C.|260000135|Universidad|Societaria- Con fines de lucro|06/10/2011|Licencia Denegada
+Censo 2010|2010|033|UNIVERSIDAD PRIVADA CÉSAR VALLEJO|UNIVERSIDAD PRIVADA CESAR VALLEJO|Universidad César Vallejo S.A.C. / Universidad Privada César Vallejo|260000052|Universidad|Societaria- Con fines de lucro|12/11/1991|Licenciada
+TUNI||||UNIVERSIDAD PRIVADA CESAR VALLEJO|Universidad Privada César Vallejo|260000052|Universidad|Societaria- Con fines de lucro|12/11/1991|Licenciada
+Censo 1996|1996|56|UNIVERSIDAD PRIVADA DE CIENCIA Y TECNOLOGIA|UNIVERSIDAD PRIVADA DE CIENCIA Y TECNOLOGIA|||Universidad|Asociativa- Sin fines de lucro|03/01/1994|
+Censo 2010|2010|101|UNIVERSIDAD PRIVADA DE HUANCAYO|UNIVERSIDAD PRIVADA DE HUANCAYO|Universidad Privada de Huancayo Franklin Roosevelt S.A.C.|260000105|Universidad|Societaria- Con fines de lucro|20/11/2009|Licenciada
+TUNI||||UNIVERSIDAD PRIVADA DE HUANCAYO FRANKLIN ROOSEVELT S A C|Universidad Privada de Huancayo Franklin Roosevelt S.A.C.|260000105|Universidad|Societaria- Con fines de lucro|20/11/2009|Licenciada
+Censo 1996|1996|47|UNIVERSIDAD PRIVADA DE HUANUCO|UNIVERSIDAD PRIVADA DE HUANUCO|Universidad de Huánuco|260000047|Universidad|Asociativa- Sin fines de lucro|19/06/1989|Licenciada
+Censo 2010|2010|023|UNIVERSIDAD PRIVADA DE HUÁNUCO|UNIVERSIDAD PRIVADA DE HUANUCO|Universidad de Huánuco|260000047|Universidad|Asociativa- Sin fines de lucro|19/06/1989|Licenciada
+Censo 2010|2010|025|UNIVERSIDAD PRIVADA DE ICA|UNIVERSIDAD PRIVADA DE ICA|Grupo Educativo Universidad Privada de Ica S.A.C.|26000063A|Universidad|Societaria- Con fines de lucro|19/03/1997|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA DE LA SELVA PERUANA S A C|Universidad Privada de la Selva Peruana S.A.C.|26000110A|Universidad|Societaria- Con fines de lucro|15/03/2010|Licencia Denegada
+Censo 2010|2010|102|UNIVERSIDAD PRIVADA DE LAMBAYEQUE|UNIVERSIDAD PRIVADA DE LAMBAYEQUE|Universidad de Lambayeque S.A.C.|260000107|Universidad|Societaria- Con fines de lucro|14/01/2010|Licencia Denegada
+Censo 1996|1996|53|UNIVERSIDAD PRIVADA DE LOS ANGELES|UNIVERSIDAD PRIVADA DE LOS ANGELES|Universidad Católica Los Ángeles de Chimbote|26000053A|Universidad|Asociativa- Sin fines de lucro|10/06/1985|Licenciada
+Censo 1996|1996|48|UNIVERSIDAD PRIVADA DE MOQUEGUA|UNIVERSIDAD PRIVADA DE MOQUEGUA|Universidad José Carlos Mariátegui|26000048A|Universidad|Asociativa- Sin fines de lucro|24/12/1989|Licenciada
+Censo 2010|2010|100|UNIVERSIDAD PRIVADA DE PUCALLPA|UNIVERSIDAD PRIVADA DE PUCALLPA|Universidad Privada de Pucallpa S.A.C.|260000086|Universidad|Societaria- Con fines de lucro|15/03/2005|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA DE PUCALLPA S A C|Universidad Privada de Pucallpa S.A.C.|260000086|Universidad|Societaria- Con fines de lucro|15/03/2005|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA DE TACNA|Universidad Privada de Tacna|260000043|Universidad|Asociativa- Sin fines de lucro|03/01/1985|Licenciada
+Censo 2010|2010|036|UNIVERSIDAD PRIVADA DE TRUJILLO|UNIVERSIDAD PRIVADA DE TRUJILLO|Universidad Privada de Trujillo|260000090|Universidad|Asociativa- Sin fines de lucro|06/10/2011|Licenciada
+TUNI||||UNIVERSIDAD PRIVADA DE TRUJILLO|Universidad Privada de Trujillo|260000090|Universidad|Asociativa- Sin fines de lucro|06/10/2011|Licenciada
+Censo 1996|1996|55|UNIVERSIDAD PRIVADA DEL NORTE|UNIVERSIDAD PRIVADA DEL NORTE|28 / Universidad Privada del Norte S.A.C.|260000055|Universidad|Societaria- Con fines de lucro|03/01/1994|Licenciada
+Censo 2010|2010|034|UNIVERSIDAD PRIVADA DEL NORTE|UNIVERSIDAD PRIVADA DEL NORTE|28 / Universidad Privada del Norte S.A.C.|260000055|Universidad|Societaria- Con fines de lucro|03/01/1994|Licenciada
+TUNI||||UNIVERSIDAD PRIVADA DEL NORTE S A C|Universidad Privada del Norte S.A.C.|260000055|Universidad|Societaria- Con fines de lucro|03/01/1994|Licenciada
+Censo 2010|2010|041|UNIVERSIDAD PRIVADA JUAN MEJÍA BACA|UNIVERSIDAD PRIVADA JUAN MEJIA BACA|Universidad Privada Juan Mejía Baca S.A.C.|260000099|Universidad|Societaria- Con fines de lucro|19/12/2008|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA JUAN MEJIA BACA S A C|Universidad Privada Juan Mejía Baca S.A.C.|260000099|Universidad|Societaria- Con fines de lucro|19/12/2008|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA JUAN PABLO II S A C|Universidad Privada Juan Pablo II S.A.C.||Universidad|Societaria- Con fines de lucro|08/04/2010|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA LEONARDO DA VINCI S A C|Universidad Privada Leonardo Da Vinci S.A.C.||Universidad|Societaria- Con fines de lucro|08/04/2010|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA LIDER PERUANA S A C|Universidad Privada Líder Peruana S.A.C.|260000142|Universidad|Societaria- Con fines de lucro|25/07/2012|Licencia Denegada
+Censo 2010|2010|057|UNIVERSIDAD PRIVADA MARCELINO CHAMPAGNAT|UNIVERSIDAD PRIVADA MARCELINO CHAMPAGNAT|Universidad Marcelino Champagnat|260000049|Universidad|Asociativa- Sin fines de lucro|05/01/1990|Licenciada
+Censo 2010|2010|062|UNIVERSIDAD PRIVADA NORBERT WIENER|UNIVERSIDAD PRIVADA NORBERT WIENER|Universidad Privada Norbert Wiener S.A.|260000061|Universidad|Societaria- Con fines de lucro|09/12/1996|Licenciada
+TUNI||||UNIVERSIDAD PRIVADA NORBERT WIENER S A|Universidad Privada Norbert Wiener S.A.|260000061|Universidad|Societaria- Con fines de lucro|09/12/1996|Licenciada
+Censo 2010|2010|093|UNIVERSIDAD PRIVADA SAN CARLOS|UNIVERSIDAD PRIVADA SAN CARLOS|Universidad Privada San Carlos S.A.C.|260000091|Universidad|Societaria- Con fines de lucro|25/10/2006|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA SAN CARLOS S A C|Universidad Privada San Carlos S.A.C.|260000091|Universidad|Societaria- Con fines de lucro|25/10/2006|Licencia Denegada
+Censo 1996|1996|57|UNIVERSIDAD PRIVADA SAN IGNACIO DE LOYOLA|UNIVERSIDAD PRIVADA SAN IGNACIO DE LOYOLA|Universidad San Ignacio de Loyola S.A. / Universidad San Ignacio de Loyola S.R.L.|260000057|Universidad|Societaria- Con fines de lucro|07/12/1995|Licenciada
+Censo 2010|2010|059|UNIVERSIDAD PRIVADA SAN IGNACIO DE LOYOLA|UNIVERSIDAD PRIVADA SAN IGNACIO DE LOYOLA|Universidad San Ignacio de Loyola S.A. / Universidad San Ignacio de Loyola S.R.L.|260000057|Universidad|Societaria- Con fines de lucro|07/12/1995|Licenciada
+TUNI||||UNIVERSIDAD PRIVADA SAN JUAN BAUTISTA S A C|Universidad Privada San Juan Bautista S.A.C.|260000064|Universidad|Societaria- Con fines de lucro|19/03/1997|Licenciada
+Censo 1996|1996|45|UNIVERSIDAD PRIVADA SAN PEDRO|UNIVERSIDAD PRIVADA SAN PEDRO|Universidad San Pedro|26000045A|Universidad|Asociativa- Sin fines de lucro|25/06/1988|Licencia Denegada
+Censo 2010|2010|004|UNIVERSIDAD PRIVADA SAN PEDRO|UNIVERSIDAD PRIVADA SAN PEDRO|Universidad San Pedro|26000045A|Universidad|Asociativa- Sin fines de lucro|25/06/1988|Licencia Denegada
+Censo 2010|2010|039|UNIVERSIDAD PRIVADA SEÑOR DE SIPAN|UNIVERSIDAD PRIVADA SENOR DE SIPAN|Universidad Señor de Sipán S.A.C.|260000072|Universidad|Societaria- Con fines de lucro|05/07/1999|Licenciada
+Censo 2010|2010|071|UNIVERSIDAD PRIVADA SERGIO BERNALES|UNIVERSIDAD PRIVADA SERGIO BERNALES|Universidad Privada Sergio Bernales S.A.|260000085|Universidad|Societaria- Con fines de lucro|26/07/2002|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA SERGIO BERNALES S A|Universidad Privada Sergio Bernales S.A.|260000085|Universidad|Societaria- Con fines de lucro|26/07/2002|Licencia Denegada
+Censo 2010|2010|073|UNIVERSIDAD PRIVADA TELESUP|UNIVERSIDAD PRIVADA TELESUP|Universidad Privada Telesup S.A.C.|260000083|Universidad|Societaria- Con fines de lucro|19/02/2004|Licencia Denegada
+TUNI||||UNIVERSIDAD PRIVADA TELESUP S A C|Universidad Privada Telesup S.A.C.|260000083|Universidad|Societaria- Con fines de lucro|19/02/2004|Licencia Denegada
+Censo 1996|1996|30|UNIVERSIDAD RICARDO PALMA|UNIVERSIDAD RICARDO PALMA|Universidad Ricardo Palma|260000030|Universidad|Asociativa- Sin fines de lucro|01/07/1969|Licenciada
+Censo 2010|2010|055|UNIVERSIDAD RICARDO PALMA|UNIVERSIDAD RICARDO PALMA|Universidad Ricardo Palma|260000030|Universidad|Asociativa- Sin fines de lucro|01/07/1969|Licenciada
+TUNI||||UNIVERSIDAD RICARDO PALMA|Universidad Ricardo Palma|260000030|Universidad|Asociativa- Sin fines de lucro|01/07/1969|Licenciada
+TUNI||||UNIVERSIDAD SAN ANDRES S A C|Universidad San Andrés S.A.C.|260000116|Universidad|Societaria- Con fines de lucro|08/04/2010|Licencia Denegada
+TUNI||||UNIVERSIDAD SAN IGNACIO DE LOYOLA S A|Universidad San Ignacio de Loyola S.A.|260000057|Universidad|Societaria- Con fines de lucro|07/12/1995|Licenciada
+TUNI||||UNIVERSIDAD SAN IGNACIO DE LOYOLA S R L|Universidad San Ignacio de Loyola S.R.L.|260000057|Universidad|Societaria- Con fines de lucro|07/12/1995|Licenciada
+TUNI||||UNIVERSIDAD SAN PEDRO|Universidad San Pedro|26000045A|Universidad|Asociativa- Sin fines de lucro|25/06/1988|Licencia Denegada
+TUNI||||UNIVERSIDAD SANTO DOMINGO DE GUZMAN S A C|Universidad Santo Domingo de Guzmán S.A.C.|260000140|Universidad|Societaria- Con fines de lucro|25/07/2012|Licencia Denegada
+TUNI||||UNIVERSIDAD SEMINARIO BIBLICO ANDINO|Universidad Seminario Bíblico Andino|260000148|Universidad|Asociativa- Sin fines de lucro|09/07/2014|Licencia Denegada
+TUNI||||UNIVERSIDAD SEMINARIO EVANGELICO DE LIMA|Universidad Seminario Evangélico de Lima|260000147|Universidad|Asociativa- Sin fines de lucro|09/07/2014|Licencia Denegada
+TUNI||||UNIVERSIDAD SENOR DE SIPAN S A C|Universidad Señor de Sipán S.A.C.|260000072|Universidad|Societaria- Con fines de lucro|05/07/1999|Licenciada
+Censo 2010|2010|006|UNIVERSIDAD TECNOLÓGICA DE LOS ANDES|UNIVERSIDAD TECNOLOGICA DE LOS ANDES|Universidad Tecnológica de los Andes|260000040|Universidad|Asociativa- Sin fines de lucro|07/06/1984|Licenciada
+TUNI||||UNIVERSIDAD TECNOLOGICA DE LOS ANDES|Universidad Tecnológica de los Andes|260000040|Universidad|Asociativa- Sin fines de lucro|07/06/1984|Licenciada
+Censo 2010|2010|064|UNIVERSIDAD TECNOLÓGICA DEL PERU|UNIVERSIDAD TECNOLOGICA DEL PERU|Universidad Tecnológica del Perú S.A.C.|260000065|Universidad|Societaria- Con fines de lucro|08/09/1997|Licenciada
+TUNI||||UNIVERSIDAD TECNOLOGICA DEL PERU S A C|Universidad Tecnológica del Perú S.A.C.|260000065|Universidad|Societaria- Con fines de lucro|08/09/1997|Licenciada
