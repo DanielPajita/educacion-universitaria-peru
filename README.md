@@ -19,7 +19,7 @@ La comparación histórica considera tres cortes separados por intervalos de 14 
 ## Dimensiones de análisis
 
 1. **Institucional:** evolución de la matrícula en universidades públicas y privadas.
-2. **Académica:** distribución de la matrícula por campos de formación según la Clasificación Internacional Normalizada de la Educación (CINE).
+2. **Académica:** distribución de la matrícula por campos de formación según el Clasificador Nacional de Programas e Instituciones de Educación Superior y Técnico Productiva del INEI (2022).
 3. **Demográfica:** composición de los estudiantes por sexo y edad.
 4. **Territorial:** distribución de la matrícula según departamento de estudios.
 5. **Movilidad territorial:** comparación entre el departamento de nacimiento y el departamento de estudios, como aproximación a la migración educativa.
