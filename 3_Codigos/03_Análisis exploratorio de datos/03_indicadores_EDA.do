@@ -72,11 +72,7 @@ foreach anio in 1996 2010 2024 {
 	
 ** 01. Institucional x Académica
 *========================================*
-
 {
-** 01. Institucional x Académica
-*========================================*
-
 
 ** Índice de Herfindahl-Hirschman (IHH)
 {
@@ -89,7 +85,7 @@ foreach g in 1 3 {
 
 
 	* Identificar registros válidos
-gen byte `valido' = !missing(anio, nivel_academico, codigo_inei, codigo_grupo_`g', nombre_grupo_`g', matriculados) & matriculados > 0
+	gen byte `valido' = !missing(anio, nivel_academico, codigo_inei, codigo_grupo_`g', nombre_grupo_`g', matriculados) & matriculados > 0
 
 	* Excluir campos de educación sin clasificación
 	replace `valido' = 0 if ustrlower(ustrtrim(nombre_grupo_`g')) == "sin clasificación"
@@ -97,7 +93,6 @@ gen byte `valido' = !missing(anio, nivel_academico, codigo_inei, codigo_grupo_`g
 	* Excluir niveles académicos sin información
 	replace `valido' = 0 if ustrlower(ustrtrim(nivel_academico)) == "sin información"
 		
-	
 	
     * Matrícula por universidad y campo de educación
     bysort anio nivel_academico codigo_inei codigo_grupo_`g': egen double `matricula_celda' = total(matriculados) if `valido'
@@ -171,18 +166,11 @@ restore
 
 ** Tabla 2: IHH institucional por campo amplio
 preserve
-	collapse (firstnm) ihh_institucional_g1, by(anio nivel_academico codigo_grupo_1)
-	table anio nivel_academico, stat(mean ihh_institucional_g1) nformat(%5.3f)
+    keep if !missing(ihh_institucional_g1)
+    collapse (firstnm) ihh_institucional_g1, by(anio nivel_academico codigo_grupo_1)
+    table anio nivel_academico, stat(mean ihh_institucional_g1) nformat(%5.3f) nototals
 restore
 
-
-** Tabla 2.1: IHH institucional por campo amplio
-preserve
-    keep if nivel_academico == "Pregrado"
-    drop if nombre_grupo_1 == "Sin clasificación"
-    collapse (firstnm) ihh_institucional_g1, by(anio codigo_grupo_1)
-    table anio, stat(mean ihh_institucional_g1) stat(count ihh_institucional_g1) nformat(%5.3f) nototals
-restore
 
 
 
