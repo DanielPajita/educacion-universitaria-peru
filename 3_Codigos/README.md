@@ -8,7 +8,7 @@ Los notebooks se organizan mediante una numeración inicial que identifica cuatr
 
 | Numeración | Etapa | Descripción |
 |------------|-------|-------------|
-| 01 | Exploración de fuentes | Identificación y caracterización de las fuentes de información, exploración de la población universitaria y construcción de catálogos de entidades universitarias y programas académicos. |
-| 02 | Armonización de información | Establecimiento de correspondencias entre entidades universitarias y clasificación de programas académicos mediante técnicas de procesamiento de lenguaje natural, aprendizaje automático y revisión manual. |
-| 03 | Preparación de bases de datos | Procesamiento, depuración, estandarización e integración de la información de pregrado y posgrado para la construcción de bases de análisis comparables entre los periodos de estudio. |
-| 04 | Análisis de resultados | Construcción de indicadores y análisis de las transformaciones de la población universitaria peruana desde una perspectiva institucional, académica, demográfica y territorial. |
+| 01 | Exploración de fuentes y generación de insumos | Exploración y caracterización de las fuentes de información y generación de los insumos necesarios para su armonización. |
+| 02 | Armonización de información | Armonización de la información institucional y académica entre las distintas fuentes y periodos de estudio, para la construcción de bases de datos comparables. |
+| 03 | Análisis exploratorio de datos (EDA) | Construcción de indicadores, análisis descriptivo y exploración de patrones y cambios en la composición institucional, académica, demográfica y territorial de la población universitaria. |
+| 04 | Modelamiento y análisis avanzado | Aplicación de métodos estadísticos, econométricos y de aprendizaje automático para profundizar en el análisis de las transformaciones de la población universitaria. |
