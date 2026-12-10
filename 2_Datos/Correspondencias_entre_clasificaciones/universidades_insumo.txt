@@ -358,8 +358,8 @@ Censo 1996|1996|48|UNIVERSIDAD PRIVADA DE MOQUEGUA|UNIVERSIDAD PRIVADA DE MOQUEG
 Censo 2010|2010|100|UNIVERSIDAD PRIVADA DE PUCALLPA|UNIVERSIDAD PRIVADA DE PUCALLPA|Universidad Privada de Pucallpa S.A.C.|260000086|Universidad|Societaria- Con fines de lucro|15/03/2005|Licencia Denegada
 TUNI||||UNIVERSIDAD PRIVADA DE PUCALLPA S A C|Universidad Privada de Pucallpa S.A.C.|260000086|Universidad|Societaria- Con fines de lucro|15/03/2005|Licencia Denegada
 TUNI||||UNIVERSIDAD PRIVADA DE TACNA|Universidad Privada de Tacna|260000043|Universidad|Asociativa- Sin fines de lucro|03/01/1985|Licenciada
-Censo 2010|2010|036|UNIVERSIDAD PRIVADA DE TRUJILLO|UNIVERSIDAD PRIVADA DE TRUJILLO|Universidad Privada de Trujillo|260000090|Universidad|Asociativa- Sin fines de lucro|06/10/2011|Licenciada
-TUNI||||UNIVERSIDAD PRIVADA DE TRUJILLO|Universidad Privada de Trujillo|260000090|Universidad|Asociativa- Sin fines de lucro|06/10/2011|Licenciada
+Censo 2010|2010|036|UNIVERSIDAD PRIVADA DE TRUJILLO|UNIVERSIDAD PRIVADA DE TRUJILLO|Universidad Privada de Trujillo|260000090|Universidad|Asociativa- Sin fines de lucro|11/10/2006|Licenciada
+TUNI||||UNIVERSIDAD PRIVADA DE TRUJILLO|Universidad Privada de Trujillo|260000090|Universidad|Asociativa- Sin fines de lucro|11/10/2006|Licenciada
 Censo 1996|1996|55|UNIVERSIDAD PRIVADA DEL NORTE|UNIVERSIDAD PRIVADA DEL NORTE|28 / Universidad Privada del Norte S.A.C.|260000055|Universidad|Societaria- Con fines de lucro|03/01/1994|Licenciada
 Censo 2010|2010|034|UNIVERSIDAD PRIVADA DEL NORTE|UNIVERSIDAD PRIVADA DEL NORTE|28 / Universidad Privada del Norte S.A.C.|260000055|Universidad|Societaria- Con fines de lucro|03/01/1994|Licenciada
 TUNI||||UNIVERSIDAD PRIVADA DEL NORTE S A C|Universidad Privada del Norte S.A.C.|260000055|Universidad|Societaria- Con fines de lucro|03/01/1994|Licenciada
