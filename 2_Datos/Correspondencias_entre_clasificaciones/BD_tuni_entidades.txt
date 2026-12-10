@@ -219,7 +219,7 @@
 26000110A|UNIVERSIDAD PRIVADA DE LA SELVA PERUANA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|15/03/2010|Universidad Privada de la Selva Peruana S.A.C.
 260000086|UNIVERSIDAD PRIVADA DE PUCALLPA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|15/03/2005|Universidad Privada de Pucallpa S.A.C.
 260000043|UNIVERSIDAD PRIVADA DE TACNA|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|03/01/1985|Universidad Privada de Tacna
-260000090|UNIVERSIDAD PRIVADA DE TRUJILLO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|06/10/2011|Universidad Privada de Trujillo
+260000090|UNIVERSIDAD PRIVADA DE TRUJILLO|Universidad|Licenciada|Asociativa- Sin fines de lucro|Privado|11/10/2006|Universidad Privada de Trujillo
 260000055|UNIVERSIDAD PRIVADA DEL NORTE S A C|Universidad|Licenciada|Societaria- Con fines de lucro|Privado|03/01/1994|Universidad Privada del Norte S.A.C.
 260000099|UNIVERSIDAD PRIVADA JUAN MEJIA BACA S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|19/12/2008|Universidad Privada Juan Mejía Baca S.A.C.
 |UNIVERSIDAD PRIVADA JUAN PABLO II S A C|Universidad|Licencia Denegada|Societaria- Con fines de lucro|Privado|08/04/2010|Universidad Privada Juan Pablo II S.A.C.

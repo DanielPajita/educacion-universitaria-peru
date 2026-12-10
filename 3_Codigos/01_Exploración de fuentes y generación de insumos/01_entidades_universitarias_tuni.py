@@ -384,6 +384,14 @@ historial_entidades["fecha_entidad"] = (
     .replace("", pd.NA)
 )
 
+# Corregir fechas de entidades universitarias
+# Universidad Privada de Trujillo
+historial_entidades.loc[
+    historial_entidades["codigo_inei"].eq("260000090")
+    & historial_entidades["fecha_entidad"].eq("06/10/2011"),
+    "fecha_entidad",
+] = "11/10/2006"
+
 
 def obtener_fecha_informada(fechas):
     fechas = fechas.dropna().drop_duplicates()
@@ -649,8 +657,25 @@ display(
 )
 
 
+## Verificar la corrección de la Universidad Privada de Trujillo
+codigo_consulta = "260000090"
 
-# Exportar el catálogo y el historial de entidades
+for nombre_base, datos in [
+    ("Catálogo", catalogo_entidades),
+    ("Historial", historial_entidades),
+]:
+    print(f"\nVerificación: {nombre_base}")
+
+    print(
+        datos.loc[
+            datos["codigo_inei"].eq(codigo_consulta),
+            ["codigo_inei", "nombre_entidad", "fecha_entidad"],
+        ].drop_duplicates().to_string(index=False)
+    )
+    
+    
+    
+## Exportar el catálogo y el historial de entidades
 catalogo_entidades.to_csv(
     SALIDA / "BD_tuni_entidades.txt",
     sep="|",
