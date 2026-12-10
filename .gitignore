@@ -15,3 +15,6 @@ Thumbs.db
 !/2_Datos/Censo_2010/*.txt
 !/2_Datos/TUNI_2020_2025/*.txt
 .Rproj.user
+
+# Notebooks locales de exploración y generación de insumos
+/3_Codigos/01_Exploración de fuentes y generación de insumos/**/*.ipynb
