@@ -70,127 +70,111 @@ foreach anio in 1996 2010 2024 {
 ** Construcción de Indicadores
 {
 	
+
 ** 01. Institucional x Académica
 *========================================*
 {
 
 ** Índice de Herfindahl-Hirschman (IHH)
 {
-foreach g in 1 3 {
-
     * Variables temporales
     tempvar valido matricula_celda marca
     tempvar total_universidad total_campo
     tempvar aporte_academico aporte_institucional
 
+    * Identificar registros válidos
+    gen byte `valido' = !missing(anio, nivel_academico, codigo_inei, codigo_grupo_3, matriculados) & matriculados > 0
 
-	* Identificar registros válidos
-	gen byte `valido' = !missing(anio, nivel_academico, codigo_inei, codigo_grupo_`g', nombre_grupo_`g', matriculados) & matriculados > 0
+    replace `valido' = 0 if nombre_grupo_1  == "Sin clasificación"
+    replace `valido' = 0 if nombre_grupo_3  == "Sin clasificación"
+    replace `valido' = 0 if nivel_academico == "Sin información"
 
-	* Excluir campos de educación sin clasificación
-	replace `valido' = 0 if ustrlower(ustrtrim(nombre_grupo_`g')) == "sin clasificación"
+    * Matrícula por universidad y campo detallado
+    bysort anio nivel_academico codigo_inei codigo_grupo_3: egen double `matricula_celda' = total(matriculados) if `valido'
 
-	* Excluir niveles académicos sin información
-	replace `valido' = 0 if ustrlower(ustrtrim(nivel_academico)) == "sin información"
-		
-	
-    * Matrícula por universidad y campo de educación
-    bysort anio nivel_academico codigo_inei codigo_grupo_`g': egen double `matricula_celda' = total(matriculados) if `valido'
+    * Identificar una observación por universidad y campo detallado
+    egen byte `marca' = tag(anio nivel_academico codigo_inei codigo_grupo_3) if `valido'
 
-    * Identificar una observación por universidad y campo
-    egen byte `marca' = tag(anio nivel_academico codigo_inei codigo_grupo_`g') if `valido'
-	
-	
+
     ** IHH académico
     *----------------------------------------*
-
+	{
     * Matrícula total de la universidad
     bysort anio nivel_academico codigo_inei: egen double `total_universidad' = total(matriculados) if `valido'
 
-    * Participación al cuadrado de cada campo de educación
-    gen double `aporte_academico' = (`matricula_celda' / `total_universidad')^2  if `marca' == 1 & `valido'
+    * Participación al cuadrado de cada campo detallado
+    gen double `aporte_academico' = (`matricula_celda' / `total_universidad')^2 if `marca' == 1
 
     * Índice de concentración académica
-    bysort anio nivel_academico codigo_inei: egen double ihh_academico_g`g' = total(`aporte_academico') if `valido'
-	
-	
+    bysort anio nivel_academico codigo_inei: egen double ihh_academico = total(`aporte_academico') if `valido'
+	}
+
     ** IHH institucional
     *----------------------------------------*
-
-    * Matrícula total del campo de educación
-    bysort anio nivel_academico codigo_grupo_`g': egen double `total_campo' = total(matriculados) if `valido'
+	{
+    * Matrícula total del campo detallado
+    bysort anio nivel_academico codigo_grupo_3: egen double `total_campo' = total(matriculados) if `valido'
 
     * Participación al cuadrado de cada universidad
-    gen double `aporte_institucional' = (`matricula_celda' / `total_campo')^2 if `marca' == 1 & `valido'
+    gen double `aporte_institucional' = (`matricula_celda' / `total_campo')^2 if `marca' == 1
 
-	* Índice de concentración institucional
-	bysort anio nivel_academico codigo_grupo_`g': egen double ihh_institucional_g`g' = total(`aporte_institucional') if `valido'
+    * Índice de concentración institucional
+    bysort anio nivel_academico codigo_grupo_3: egen double ihh_institucional = total(`aporte_institucional') if `valido'
 
     * Eliminar variables temporales
     drop `valido' `matricula_celda' `marca' `total_universidad' `total_campo' `aporte_academico' `aporte_institucional'
+	}
+	
 }
 
 
-** Tabla 1: IHH académico entre universidades
+** Tabla 1: IHH académico promedio nacional
 preserve
-	collapse (firstnm) ihh_academico_g1 ihh_academico_g3, by(anio nivel_academico codigo_inei)
-	table anio nivel_academico, stat(mean ihh_academico_g1) stat(mean ihh_academico_g3) nformat(%5.3f)
+    keep if !missing(ihh_academico)
+    collapse (firstnm) ihh_academico, by(anio nivel_academico codigo_inei)
+    table anio nivel_academico, stat(mean ihh_academico) nformat(%5.3f) nototals
 restore
 
 
 ** Tabla 1.1: IHH académico por tipo de constitución
 preserve
-	collapse (firstnm) ihh_academico_g1 ihh_academico_g3, by(anio nivel_academico tipo_constitucion codigo_inei)
-	table (anio tipo_constitucion) (nivel_academico), stat(mean ihh_academico_g1) stat(mean ihh_academico_g3) nformat(%5.3f)
+    keep if !missing(ihh_academico)
+    collapse (firstnm) ihh_academico, by(anio nivel_academico codigo_inei tipo_constitucion)
+    table (anio tipo_constitucion) (nivel_academico), stat(mean ihh_academico) nformat(%5.3f) nototals
 restore
 
 
-** Tabla 1.2: Número de universidades consideradas en el IHH
+** Tabla 1.2: IHH académico por universidad
 preserve
-    collapse (firstnm) ihh_academico_g1 ihh_academico_g3, by(anio nivel_academico tipo_constitucion codigo_inei)
-    table (anio tipo_constitucion) (nivel_academico), stat(count ihh_academico_g1) stat(count ihh_academico_g3)
+    keep if !missing(ihh_academico)
+    collapse (firstnm) ihh_academico, by(anio nivel_academico codigo_inei nombre_universidad)
+    table (nivel_academico nombre_universidad) (anio), stat(mean ihh_academico) nformat(%5.3f) nototals
 restore
 
 
-** Tabla 1.3: Universidades societarias en 1996
+** Tabla 2: IHH institucional promedio nacional
 preserve
-    keep if anio == 1996 & nivel_academico == "Pregrado"
-    keep if strpos(ustrlower(tipo_constitucion), "societaria") > 0
-    keep if !missing(ihh_academico_g1)
-    bysort codigo_inei: keep if _n == 1
-    list codigo_inei nombre_universidad fecha_entidad tipo_constitucion ihh_academico_g1 ihh_academico_g3, noobs
+    keep if !missing(ihh_institucional)
+    collapse (firstnm) ihh_institucional, by(anio nivel_academico codigo_grupo_3)
+    table anio nivel_academico, stat(mean ihh_institucional) nformat(%5.3f) nototals
 restore
 
 
-
-
-** Tabla 2: IHH institucional por campo amplio
+** Tabla 2.1: IHH institucional por campo amplio
 preserve
-    keep if !missing(ihh_institucional_g1)
-    collapse (firstnm) ihh_institucional_g1, by(anio nivel_academico codigo_grupo_1)
-    table anio nivel_academico, stat(mean ihh_institucional_g1) nformat(%5.3f) nototals
+    keep if !missing(ihh_institucional)
+    collapse (firstnm) ihh_institucional, by(anio nivel_academico codigo_grupo_1 nombre_grupo_1 codigo_grupo_3)
+    table (nivel_academico nombre_grupo_1) (anio), stat(mean ihh_institucional) nformat(%5.3f) nototals
 restore
 
 
-
-
-** Tabla 3: IHH institucional por campo detallado
+** Tabla 2.2: IHH institucional por campo detallado
 preserve
-	collapse (firstnm) ihh_institucional_g3, by(anio nivel_academico codigo_grupo_3)
-	table anio nivel_academico, stat(mean ihh_institucional_g3) nformat(%5.3f)
+    keep if !missing(ihh_institucional)
+    collapse (firstnm) ihh_institucional, by(anio nivel_academico codigo_grupo_3 nombre_grupo_3)
+    table (nivel_academico nombre_grupo_3) (anio), stat(mean ihh_institucional) nformat(%5.3f) nototals
 restore
 
-
-
-
-}
-
-
-
-
-
-	
-	
 }
 
 
@@ -199,56 +183,42 @@ restore
 *========================================*
 
 
-
 ** 03. Académica x Territorial
 *========================================*
-
 
 
 ** 04. Académica x Demográfica
 *========================================*
 
 
-
-
 ** 05. Institucional x Demográfica
 *========================================*
-
-
 
 
 ** 06. Demográfica x Territorial
 *========================================*
 
 
-
-
 ** 07. Institucional x Trayectoria
 *========================================*
-
-
 
 
 ** 08. Académica x Trayectoria
 *========================================*
 
 
-
-
-
 ** 09. Demográfica x Trayectoria
 *========================================*
 
 
-
-
-
 ** 10. Territorial x Trayectoria
 *========================================*
-	
-	
+
+
 	
 }
+
+
 
 
 ** Etiquetar variables
@@ -275,10 +245,10 @@ lab var anios_desde_ingreso      "Años transcurridos desde el ingreso"
 lab var grupo_anios_desde_ingreso "Grupo de años transcurridos desde el ingreso"
 lab var matriculados             "Número de estudiantes matriculados"
 
-lab var ihh_academico_g1     "IHH académico por campo amplio"
-lab var ihh_academico_g3     "IHH académico por campo detallado"
-lab var ihh_institucional_g1 "IHH institucional por campo amplio"
-lab var ihh_institucional_g3 "IHH institucional por campo detallado"
+lab var ihh_academico     "IHH de concentración académica de la matrícula"
+lab var ihh_institucional "IHH de concentración institucional de la matrícula"
+
+
 
 }
 	
